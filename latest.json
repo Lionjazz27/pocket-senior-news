@@ -1,13 +1,13 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T05:42:41.761Z",
-  "generator": "rules",
+  "updated": "2026-12-05T05:55:54.738Z",
+  "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-05-1",
       "headline": "Supreme Court constitutes 5-judge Constitution Bench to decide validity of Election Commissioner Appointments Act",
-      "summary": "The Supreme Court has constituted a five-judge Constitution Bench to determine the validity of the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act,",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "The Supreme Court constituted a 5-judge Constitution Bench led by Justice MM Sundresh to hear the validity of the CEC and Other Election Commissioners Act, 2023, on December 8, 2026.",
+      "why": "It tests the constitutional validity of the ECI appointment law and the exclusion of the CJI from the selection panel.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -23,8 +23,8 @@
     {
       "id": "n-2026-12-05-2",
       "headline": "Supreme Court Refuses To Reopen SIT Clean Chit To Vantara, Refers Wildlife Import Law Question To Larger Bench",
-      "summary": "The Court allowed Vantara to cite the SIT report before foreign Courts, and warned that filing fresh cases on the same issue may be contempt.",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "The Supreme Court refused to reopen an SIT clean chit given to Vantara and referred a wildlife import law question to a larger bench, warning against fresh inquiries.",
+      "why": "It clarifies the finality of SIT clean chits and bars repeated litigation on settled matters.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -36,8 +36,8 @@
     {
       "id": "n-2026-12-05-3",
       "headline": "Bilkis Bano Moves Supreme Court, Says Convicts Granted Bail Without Hearing Her",
-      "summary": "Bilkis Bano says the Supreme Court suspended the life sentences of two convicts in her case without calling her or hearing her, and that this is the second time. Here's what happened as she has now...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "Bilkis Bano moved the Supreme Court by filing applications after life sentences of two convicts were suspended without hearing her for the second time.",
+      "why": "It highlights procedural rights of crime victims to be heard in sentence suspension appeals.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -48,9 +48,26 @@
     },
     {
       "id": "n-2026-12-05-4",
+      "headline": "Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi Movie",
+      "summary": "Salman Khan Films filed a Supreme Court SLP challenging a Punjab and Haryana High Court order that barred the song 'Madirapan' in the movie Maatrubhumi.",
+      "why": "It addresses judicial censorship and freedom of expression in cinematic works.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/salman-khan-films-moves-supreme-court-against-high-court-order-barring-madirapan-song-in-maatrubhumi-movie-561307"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/salman-khan-films-moves-supreme-court-against-high-court-order-barring-madirapan-song-in-maatrubhumi-movie"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-05-5",
       "headline": "Calcutta High Court Orders Action Against Judicial Officer For 'Complete Abdication Of Duty' Over Copying Earlier Judgment",
-      "summary": "The Calcutta High Court on Friday recommended action against a judicial officer for passing a decree that was found to be a verbatim reproduction of an earlier decree passed by the same court in the same case (M/S Andama",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Calcutta High Court set aside a ₹28 crore compensation award by a Port Blair court, ordering action against a judicial officer for wholesale copying of a prior judgment.",
+      "why": "It addresses judicial accountability and the legal consequences of copying judgments.",
       "category": "High Courts",
       "sources": [
         {
@@ -64,10 +81,36 @@
       ]
     },
     {
-      "id": "n-2026-12-05-5",
+      "id": "n-2026-12-05-6",
+      "headline": "'Lokayukta Has No Statutory Authority To Direct Salary Or Pension Deductions For Maintenance': Patna High Court",
+      "summary": "The Patna High Court quashed a Lokayukta order directing salary and pension deductions for maintenance, holding it has no statutory authority over matrimonial disputes.",
+      "why": "It defines the jurisdictional limits of the Lokayukta under the Bihar Lokayukta Act, 2011.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/patna-high-court/patna-high-court-lokayukta-statutory-authority-direct-salary-pension-deductions-maintenance-561312"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-05-7",
+      "headline": "God resides in hearts, not bricks: Delhi High Court orders removal of Laxmi Narayan deity, temple",
+      "summary": "The Delhi High Court ordered the removal of the deity Shri Laxmi Narayan and temple encroachment in Laxmi Nagar, stating God resides in hearts, not bricks.",
+      "why": "It balances public land encroachment removal against religious claims on public property.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/god-resides-in-hearts-not-bricks-delhi-high-court-orders-removal-of-laxmi-narayan-deity-temple"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-05-8",
       "headline": "Telangana High Court Summons Jangaon Collector For Passing Revenue Order Allegedly Using Artificial Intelligence",
-      "summary": "The Telangana High Court summoned Jangaon District Collector, remarking that the court had repeatedly noticed that orders passed by the official in various cases appeared to have been passed using the...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Telangana High Court summoned the Jangaon District Collector for issuing revenue orders relying entirely on Artificial Intelligence instead of independent application of mind.",
+      "why": "It sets limits on AI use by quasi-judicial authorities and mandates independent application of mind.",
       "category": "High Courts",
       "sources": [
         {
@@ -77,10 +120,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-6",
+      "id": "n-2026-12-05-9",
       "headline": "Christian Cross On Government Land Is Encroachment, Authorities Not Taking Action Out Of Fear Of Offending Minority: Madras High Court",
-      "summary": "The Madras High Court recently ordered the removal of a cross unauthorisedly put up on Lingamalai Hill in Pudukottai. The bench of Justice GR Swaminathan and Justice MD Sumathi noted that the...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Madras High Court ordered the removal of an unauthorized Christian cross on government land in Pudukottai, noting authorities failed to act due to minority fears.",
+      "why": "It addresses state inaction against unauthorized religious structures on public land.",
       "category": "High Courts",
       "sources": [
         {
@@ -90,10 +133,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-7",
+      "id": "n-2026-12-05-10",
       "headline": "Mess: Allahabad High Court sets aside State decision to raise SC/ST reservation to 78% in 4 medical colleges",
-      "summary": "The Allahabad High Court on Friday upheld a ruling that had declared excessive reservation for Scheduled Caste (SC) candidates under State quota in four government medical colleges illegal [State of UP v Sabra Ahmad]. A ",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Allahabad High Court set aside a State decision raising SC/ST reservation to 78.82% in four medical colleges, ruling there was no extraordinary situation to breach the 50% cap.",
+      "why": "It enforces the 50 percent quota cap on state reservations in medical admissions.",
       "category": "High Courts",
       "sources": [
         {
@@ -103,62 +146,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-8",
-      "headline": "Telangana High Court Quashes Case Against Four Over Pro-Palestine Protest; Says FIR, Cognizance Order Were Without Jurisdiction",
-      "summary": "The Telangana High Court has recently quashed proceedings against four individuals over their alleged actions during a pro-Palestine protest back in October 2025.The single judge bench of Justice J....",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-quashes-case-youth-pro-palestine-protest-disruptions-561294"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-05-9",
-      "headline": "Parties To Specific Performance Suit Referred To Lok Adalat Entitled To Challenge Award: AP High Court",
-      "summary": "The Andhra Pradesh High Court has held that only parties to a specific performance suit referred to Lok Adalat can challenge the award and third parties who were not part of the proceedings cannot...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-lok-adalat-award-challenged-settlement-parties-561260"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-05-10",
-      "headline": "Annual Increment Earned Over Year Can't Be Denied Because Date Falls Post-Retirement: Uttarakhand High Court",
-      "summary": "A Division Bench of the Uttarakhand High Court comprising Acting Chief Justice Manoj Kumar Tiwari and Justice Pankaj Purohit held that a Government employee who completes one year of unblemished...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/uttarakhand-high-court/annual-increment-earned-over-year-cant-be-denied-because-date-falls-post-retirement-uttarakhand-high-court-561284"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-05-11",
-      "headline": "NEET-UG 2026",
-      "summary": "High Court directed suo motu contempt proceedings against former Principal Secretary Amit Kumar Ghosh.",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-neet-ug-2026-91-percent-reservation-up-medical-colleges-561282"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-05-12",
       "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
-      "summary": "Bolton, speaking in court ahead of the sentence, expressed “deep remorse” for his actions",
-      "why": "International developments come up in GK rounds, interviews and treaty questions.",
+      "summary": "Former Trump adviser John Bolton was sentenced to six months in prison for unlawfully retaining classified information for his memoir.",
+      "why": "It highlights criminal penalties for unauthorized retention of classified government records.",
       "category": "World",
       "sources": [
         {
@@ -168,6 +159,23 @@
         {
           "name": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-05-12",
+      "headline": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
+      "summary": "The Reserve Bank of India hiked the repo rate by 50 basis points to 6% on December 5 to combat surging inflation and rising retail prices.",
+      "why": "It increases borrowing costs and loan EMIs across the financial system.",
+      "category": "Business",
+      "sources": [
+        {
+          "name": "Indian Express",
+          "url": "https://indianexpress.com/article/business/economy/rbi-hikes-repo-rate-by-50-bps-to-6-in-fight-against-inflation-10992302/"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece"
         }
       ]
     }
