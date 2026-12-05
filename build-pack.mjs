@@ -79,6 +79,9 @@ async function articleText(url) {
 }
 
 // ---------- optional AI polish (one call per run; free tier is plenty) ----------
+// Never let the key reach a log line, even if an error message were to echo it back.
+const redact = s => String(s).split(TOKEN || '\u0000').join('[hidden]').replace(/AIza[0-9A-Za-z_-]{20,}/g, '[hidden]')
+
 async function ask(system, user, maxTokens = 3000) {
   for (const model of MODELS) {
     try {
@@ -92,10 +95,10 @@ async function ask(system, user, maxTokens = 3000) {
       })
       const body = await r.text()
       // 429 = free limit reached: stop (never retry into a paid tier; a no-billing key can't be charged anyway)
-      if (!r.ok) { console.log(`AI ${model} ${r.status}: ${body.slice(0, 200)}`); if (r.status === 429) return null; continue }
+      if (!r.ok) { console.log(redact(`AI ${model} ${r.status}: ${body.slice(0, 200)}`)); if (r.status === 429) return null; continue }
       const text = JSON.parse(body).choices[0].message.content
       return JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1))
-    } catch (e) { console.log(`AI ${model} error: ${e.message}`) }
+    } catch (e) { console.log(redact(`AI ${model} error: ${e.message}`)) }
   }
   return null
 }

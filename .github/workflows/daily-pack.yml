@@ -1,6 +1,13 @@
 name: News pack
-# Free: GitHub Actions on a public repo + RSS feeds, no AI needed. No Claude usage.
-# Optional upgrade: add repo secret AI_KEY (e.g. a Google AI Studio Gemini key) for richer cards + a Judgment of the Day.
+# Free: GitHub Actions on a public repo + RSS feeds. No Claude usage.
+# Optional AI polish uses the repo secret AI_KEY (a no-billing Gemini key, so it can never be charged).
+#
+# Keeping AI_KEY secret:
+# - It lives only in GitHub's encrypted secrets. It is never written to a file, and GitHub masks it in logs.
+# - Only the "Build pack" step receives it. The script redacts it from every log line as a second guard.
+# - A leak check scans everything about to be committed and fails the run if the key (or any Google key) shows up.
+# - Triggers are schedule + manual only. Never add pull_request_target: that could hand secrets to outside code.
+# - Third-party code is limited to GitHub's own actions, pinned to exact commits.
 on:
   schedule:
     - cron: '30 1 * * *'    # 07:00 IST
@@ -13,11 +20,12 @@ permissions:
 concurrency: daily-pack
 jobs:
   build:
+    if: github.repository == 'Lionjazz27/pocket-senior-news'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 20
       - name: Build pack
@@ -28,6 +36,16 @@ jobs:
         run: |
           d=$(TZ=Asia/Kolkata date +%F)
           if [ -f "packs/$d.json" ]; then node check-content.mjs "packs/$d.json"; else echo "No pack today"; fi
+      - name: Leak check
+        env:
+          AI_KEY: ${{ secrets.AI_KEY }}
+        run: |
+          git add -A packs latest.json
+          files=$(git diff --cached --name-only)
+          [ -z "$files" ] && { echo "Nothing staged"; exit 0; }
+          if [ -n "$AI_KEY" ] && grep -rqF -- "$AI_KEY" $files; then echo "::error::Secret found in output. Not publishing."; exit 1; fi
+          if grep -rqE 'AIza[0-9A-Za-z_-]{20,}' $files; then echo "::error::A Google API key pattern was found in output. Not publishing."; exit 1; fi
+          echo "Clean"
       - name: Publish
         run: |
           d=$(TZ=Asia/Kolkata date +%F)
