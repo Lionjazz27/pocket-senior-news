@@ -8,7 +8,7 @@
 import { writeFileSync, mkdirSync } from 'node:fs'
 
 const TOKEN = process.env.AI_KEY
-const AI_URL = (process.env.AI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta/openai').replace(/\/$/, '') + '/chat/completions'
+const AI_BASE = 'https://generativelanguage.googleapis.com/v1beta'
 const MODELS = (process.env.AI_MODEL || 'gemini-3.8-flash,gemini-3.5-flash-lite').split(',')
 const UA = 'Mozilla/5.0 (compatible; PocketSeniorNews/1.0; personal study app)'
 const HOURS = 24
@@ -82,21 +82,25 @@ async function articleText(url) {
 // Never let the key reach a log line, even if an error message were to echo it back.
 const redact = s => String(s).split(TOKEN || '\u0000').join('[hidden]').replace(/AIza[0-9A-Za-z_-]{20,}/g, '[hidden]')
 
-async function ask(system, user, maxTokens = 3000) {
+async function ask(system, user, maxTokens = 8000) {
   for (const model of MODELS) {
     try {
-      const r = await fetch(AI_URL, {
+      // Native Gemini API: the key goes in a header (never the URL), and JSON mode guarantees parseable output.
+      const r = await fetch(`${AI_BASE}/models/${encodeURIComponent(model)}:generateContent`, {
         method: 'POST',
-        headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' },
-        // no response_format: Gemini's OpenAI layer doesn't document json_object; the prompt asks for JSON instead
-        body: JSON.stringify({ model, temperature: 0.2, max_tokens: maxTokens,
-          messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }),
+        headers: { 'x-goog-api-key': TOKEN, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: system }] },
+          contents: [{ role: 'user', parts: [{ text: user }] }],
+          generationConfig: { temperature: 0.2, maxOutputTokens: maxTokens, responseMimeType: 'application/json' },
+        }),
         signal: AbortSignal.timeout(90000),
       })
       const body = await r.text()
       // 429 = free limit reached: stop (never retry into a paid tier; a no-billing key can't be charged anyway)
       if (!r.ok) { console.log(redact(`AI ${model} ${r.status}: ${body.slice(0, 200)}`)); if (r.status === 429) return null; continue }
-      const text = JSON.parse(body).choices[0].message.content
+      const text = (JSON.parse(body).candidates?.[0]?.content?.parts ?? []).map(p => p.text ?? '').join('')
+      console.log(`AI ${model}: ok`)
       return JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1))
     } catch (e) { console.log(redact(`AI ${model} error: ${e.message}`)) }
   }
@@ -108,7 +112,12 @@ Use ONLY the text given. Never add facts from memory. If sources disagree on a d
 Plain English, short sentences. Reply with JSON only.`
 
 async function aiPolish(brief, chosen) {
-  const jIdx = brief.findIndex(c => c.category === 'Supreme Court' || c.category === 'High Courts')
+  // Judgment of the Day = a story where a court actually decided something (SC first), not just listed or heard a case
+  const RULED = /\b(holds?|held|rules?|ruled|quash(es|ed)?|upholds?|upheld|sets? aside|dismiss(es|ed)?|refuses?|allows?|directs?|strikes? down|struck down|grants?|acquits?|convicts?|orders?|declares?)\b/i
+  const isCourt = c => c.category === 'Supreme Court' || c.category === 'High Courts'
+  let jIdx = brief.findIndex(c => c.category === 'Supreme Court' && RULED.test(c.headline))
+  if (jIdx < 0) jIdx = brief.findIndex(c => isCourt(c) && RULED.test(c.headline))
+  if (jIdx < 0) jIdx = brief.findIndex(isCourt)
   const block = brief.map((c, k) => `### ${k} [${c.category}] ${c.headline}\n${chosen[k].text.slice(0, k === jIdx ? 1800 : 800)}`).join('\n\n')
   const out = await ask(EDITOR, `${block}
 

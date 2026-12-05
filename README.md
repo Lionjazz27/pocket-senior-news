@@ -9,8 +9,9 @@ It reads RSS feeds from LiveLaw, Bar & Bench, The Hindu, Indian Express and BBC 
 keys, no Claude usage. Links always come from the feeds. JOB.md's rules are enforced in code: court stories need a law
 reporter, other stories need two outlets, and fewer than 3 cards means no pack.
 
-Optional: add a repo secret `AI_KEY` (any OpenAI-compatible API; defaults to Gemini's endpoint, override with
-`AI_BASE_URL` / `AI_MODEL`). It then makes ONE call per run to rewrite the summaries and add a Judgment of the Day, and falls
+Optional: add a repo secret `AI_KEY` (a Gemini API key from Google AI Studio; models can be overridden with `AI_MODEL`). It then makes ONE call per run to rewrite the summaries and add a Judgment of the Day, and falls
 back to rules if the call fails or hits the free limit. Use a key from a Google project with no billing set up, so it can never be charged.
 
 Run it by hand from the Actions tab ("Run workflow").
+
+The key is only ever stored as a GitHub Actions secret. The workflow redacts it from logs and refuses to publish if it appears in any output.
