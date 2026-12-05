@@ -1,0 +1,36 @@
+name: Daily news pack
+# Free: GitHub Actions on a public repo + GitHub Models via the built-in token. No Claude usage.
+on:
+  schedule:
+    - cron: '15 23 * * *'   # 04:45 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+  models: read
+concurrency: daily-pack
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build pack
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node build-pack.mjs
+      - name: Validate
+        run: |
+          d=$(TZ=Asia/Kolkata date +%F)
+          if [ -f "packs/$d.json" ]; then node check-content.mjs "packs/$d.json"; else echo "No pack today"; fi
+      - name: Publish
+        run: |
+          d=$(TZ=Asia/Kolkata date +%F)
+          git add -A packs latest.json
+          if git diff --cached --quiet; then echo "Nothing to publish"; exit 0; fi
+          git config user.name "pocket-senior-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "pack $d"
+          git push
