@@ -1,12 +1,12 @@
 name: Daily news pack
-# Free: GitHub Actions on a public repo + GitHub Models via the built-in token. No Claude usage.
+# Free: GitHub Actions on a public repo + RSS feeds, no AI needed. No Claude usage.
+# Optional upgrade: add repo secret AI_KEY (e.g. a Google AI Studio Gemini key) for richer cards + a Judgment of the Day.
 on:
   schedule:
     - cron: '15 23 * * *'   # 04:45 IST
   workflow_dispatch:
 permissions:
   contents: write
-  models: read
 concurrency: daily-pack
 jobs:
   build:
@@ -19,7 +19,7 @@ jobs:
           node-version: 20
       - name: Build pack
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AI_KEY: ${{ secrets.AI_KEY }}
         run: node build-pack.mjs
       - name: Validate
         run: |

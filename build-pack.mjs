@@ -1,13 +1,16 @@
 // Free daily news pack builder. Runs in GitHub Actions (no Claude usage).
 // 1. Reads RSS feeds from credible outlets (last 30 h).
-// 2. GitHub Models (free with the repo's GITHUB_TOKEN) picks stories, then writes cards + quiz from the article text.
-// 3. Source links always come from the feeds, never from the model. Rules from JOB.md are enforced in code:
-//    court/law stories need a law reporter; every other story needs 2 different outlets.
-// Usage: GITHUB_TOKEN=... node build-pack.mjs   (writes packs/<date>.json + latest.json, or exits 0 with a note)
+// 2. Rules mode (default, no AI, no keys): cards come straight from the feeds; quiz items are made by rules.
+//    AI mode (optional): if AI_KEY is set, an OpenAI-compatible API (AI_BASE_URL, AI_MODEL) writes cards + quiz
+//    from the article text; if it fails, rules mode runs instead.
+// 3. Source links always come from the feeds. Rules from JOB.md are enforced in code:
+//    court/law stories need a law reporter; every other story needs 2 different outlets; < 3 cards = no pack.
+// Usage: node build-pack.mjs   (writes packs/<date>.json + latest.json, or exits 0 with a note)
 import { writeFileSync, mkdirSync } from 'node:fs'
 
-const TOKEN = process.env.GITHUB_TOKEN
-const MODELS = ['openai/gpt-4.1', 'openai/gpt-4.1-mini']
+const TOKEN = process.env.AI_KEY
+const AI_URL = (process.env.AI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta/openai').replace(/\/$/, '') + '/chat/completions'
+const MODELS = (process.env.AI_MODEL || 'gemini-2.5-flash').split(',')
 const UA = 'Mozilla/5.0 (compatible; PocketSeniorNews/1.0; personal study app)'
 const HOURS = 30
 
@@ -35,7 +38,7 @@ const DATE = process.env.PACK_DATE || istDate()
 const decode = s => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'")
   .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
-const strip = s => decode(decode(s ?? '')).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
+const strip = s => decode(decode(s ?? '')).replace(/[​-‏⁠-⁯﻿]/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
 const tag = (x, t) => { const m = x.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`)); return m ? m[1] : '' }
 
 async function get(url, ms = 20000) {
@@ -68,9 +71,11 @@ async function readFeeds() {
 
 async function articleText(url) {
   try {
-    const html = await get(url, 15000)
-    const paras = [...html.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(m => strip(m[1])).filter(p => p.length > 60)
-    return paras.join('\n').slice(0, 2600)
+    const html = (await get(url, 15000)).replace(/<(script|style|noscript)[\s\S]*?<\/\1>/gi, ' ')
+    const meta = html.match(/<meta[^>]+(?:property="og:description"|name="description")[^>]+content="([^"]{60,})"/i)?.[1]
+    const paras = [...html.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(m => strip(m[1]))
+      .filter(p => p.length > 60 && !/function\s*\(|\bvar\s|window\.|subscribe|cookie|copyright/i.test(p))
+    return [meta ? strip(meta) : '', ...paras].filter(Boolean).join('\n').slice(0, 2600)
   } catch { return '' }
 }
 
@@ -78,7 +83,7 @@ async function articleText(url) {
 async function ask(system, user, maxTokens = 3500) {
   for (const model of MODELS) {
     try {
-      const r = await fetch('https://models.github.ai/inference/chat/completions', {
+      const r = await fetch(AI_URL, {
         method: 'POST',
         headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({ model, temperature: 0.2, max_tokens: maxTokens, response_format: { type: 'json_object' },
@@ -116,12 +121,7 @@ function validItem(it) {
 }
 
 // ---------- main ----------
-async function main() {
-  if (!TOKEN) throw new Error('GITHUB_TOKEN missing')
-  const pool = await readFeeds()
-  console.log(`pool: ${pool.length} stories from the last ${HOURS} h`)
-  if (pool.length < 5) return console.log('Too few feed items; not publishing.')
-
+async function aiPack(pool) {
   // 1) pick stories
   const list = pool.map((x, i) => `[${i}] (${x.outlet}) ${x.title}${x.snippet ? ' — ' + x.snippet.slice(0, 140) : ''}`).join('\n')
   const pick = await ask(EDITOR, `Today is ${DATE}. Here are headlines from credible outlets:\n${list}
@@ -144,7 +144,7 @@ JSON: {"stories":[{"ids":[0,5],"category":"one of ${CATS.join(' | ')}"}],"judgme
     ids.forEach(i => used.add(i))
     return { ids, category: s.category }
   }).filter(Boolean).slice(0, 8)
-  if (stories.length < 3) return console.log(`Only ${stories.length} stories passed the rules; not publishing.`)
+  if (stories.length < 3) { console.log(`AI: only ${stories.length} stories passed the rules`); return null }
 
   // 2) write cards + judgment from article text (first two sources per story)
   for (const s of stories) {
@@ -171,7 +171,7 @@ JSON: {"cards":[{"story":0,"headline":"","summary":"","why":"","skip":false}],"j
     brief.push({ id: `n-${DATE}-${brief.length + 1}`, headline: clip(c.headline, 90), summary: clip(c.summary, 320), why: clip(c.why, 200),
       category: s.category, sources: s.ids.slice(0, 3).map(i => ({ name: pool[i].outlet, url: pool[i].link })) })
   }
-  if (brief.length < 3) return console.log(`Only ${brief.length} cards written; not publishing.`)
+  if (brief.length < 3) { console.log(`AI: only ${brief.length} cards written`); return null }
 
   let judgment
   const j = written.judgment
@@ -206,12 +206,108 @@ JSON: {"items":[...]}`, 3800)
       : { ...base, statement: it.statement, answer: it.answer })
   }
 
-  const pack = { date: DATE, generator: 'github-actions', brief, ...(judgment ? { judgment } : {}), items }
+  return { date: DATE, generator: 'ai', brief, ...(judgment ? { judgment } : {}), items }
+}
+
+// ---------- rules mode (no AI) ----------
+const STOP = new Set('that this with from have will into over after says said were been their about which while under what when where more than amid also court high supreme order orders news india indian state states government'.split(' '))
+const words = s => new Set(s.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length >= 4 && !STOP.has(w)))
+function same(a, b) {
+  const A = words(a.title + ' ' + a.snippet.slice(0, 120)), B = words(b.title + ' ' + b.snippet.slice(0, 120))
+  let n = 0; for (const w of A) if (B.has(w)) n++
+  return n >= 3 && n / Math.min(A.size, B.size) >= 0.4
+}
+const LAWISH = /court|\bhc\b|\bsc\b|cji|bench|judge|justice|tribunal|nclt|nclat|\bngt\b|bail|\bact\b|bill|ordinance|notification|\bbns\b|bnss|\bbsa\b|constitution|petition|plea/i
+const lawCat = t => /high court|\bhc\b|tribunal|nclt|nclat|\bngt\b/i.test(t) ? 'High Courts' : /supreme court|cji/i.test(t) ? 'Supreme Court' : /court/i.test(t) ? 'High Courts' : 'New law'
+const WHY = {
+  'Supreme Court': 'Supreme Court rulings bind every court in India (Art. 141). Expect to see this cited in arguments.',
+  'High Courts': 'High Court rulings bind the courts below them in that state and are persuasive everywhere else.',
+  'New law': 'New laws, bills and notifications change what you plead and argue from the day they apply.',
+  Politics: 'Governance decisions often end up challenged in court. Know the background before the case arrives.',
+  World: 'International developments come up in GK rounds, interviews and treaty or extradition questions.',
+  Business: 'Corporate and market news feeds commercial litigation, insolvency and regulatory work.',
+  Science: 'Science and tech stories raise new questions of regulation, privacy and liability.',
+}
+const KIND_CAT = { national: 'Politics', world: 'World', business: 'Business', science: 'Science' }
+const COURT_RE = /Supreme Court|(?:Punjab (?:and|&) Haryana|Jammu (?:and|&) Kashmir(?: and Ladakh)?|Himachal Pradesh|Madhya Pradesh|Andhra Pradesh|Andhra|Delhi|Bombay|Madras|Calcutta|Allahabad|Kerala|Karnataka|Gujarat|Rajasthan|Patna|Orissa|Gauhati|Telangana|Uttarakhand|Jharkhand|Chhattisgarh|Sikkim|Tripura|Manipur|Meghalaya) High Court/
+const COURTS = ['Supreme Court', 'Delhi High Court', 'Bombay High Court', 'Madras High Court', 'Calcutta High Court', 'Allahabad High Court',
+  'Kerala High Court', 'Karnataka High Court', 'Gujarat High Court', 'Punjab and Haryana High Court', 'Rajasthan High Court', 'Patna High Court', 'Telangana High Court']
+const pickN = (arr, n) => [...arr].sort(() => Math.random() - 0.5).slice(0, n)
+const firstSentences = (t, n) => { if (t.length <= n) return t; const cut = t.slice(0, n); const i = cut.lastIndexOf('. '); return i > 80 ? cut.slice(0, i + 1) : clip(t, n) }
+
+async function rulesPack(pool) {
+  // law: one story per event, LiveLaw/B&B only; merge the two reporters when they cover the same event
+  const law = []
+  for (const x of pool.filter(x => x.kind === 'law' && LAWISH.test(x.title))) {
+    const hit = law.find(c => c.some(y => same(x, y)))
+    if (hit) { if (!hit.some(y => y.outlet === x.outlet)) hit.push(x) } else law.push([x])
+  }
+  const score = c => (c.length > 1 ? 4 : 0) + (/supreme court|cji/i.test(c[0].title) ? 3 : 0) + (/high court/i.test(c[0].title) ? 1 : 0)
+  law.sort((a, b) => score(b) - score(a) || b[0].when - a[0].when)
+  // everything else: only events reported by two different outlets
+  const other = []
+  for (const kind of ['national', 'world', 'business', 'science']) {
+    const xs = pool.filter(x => x.kind === kind)
+    for (const x of xs) {
+      const twin = xs.find(y => y.outlet !== x.outlet && same(x, y))
+      if (twin && !other.some(c => c.includes(x) || c.includes(twin))) { other.push([x, twin]); break }
+    }
+  }
+  const chosen = [...law.slice(0, 8 - other.length).map(c => ({ c, cat: lawCat(c[0].title) })), ...other.map(c => ({ c, cat: KIND_CAT[c[0].kind] }))]
+  if (chosen.length < 3) { console.log(`Rules: only ${chosen.length} stories passed`); return null }
+
+  const brief = []
+  for (const { c, cat } of chosen) {
+    let summary = c.map(x => x.snippet).find(t => t.length >= 60) || ''
+    if (summary.length < 60) {
+      const t = await articleText(c[0].link)
+      summary = t.split('\n').find(p => p.length > 80) || c[0].snippet
+    }
+    if (!summary) continue
+    brief.push({ id: `n-${DATE}-${brief.length + 1}`, headline: clip(c[0].title.replace(/^BREAKING\s*\|\s*/i, '').split(/\s*\|\s*/)[0], 140), summary: firstSentences(summary, 320),
+      why: WHY[cat], category: cat, sources: c.slice(0, 3).map(x => ({ name: x.outlet, url: x.link })) })
+  }
+  if (brief.length < 3) { console.log(`Rules: only ${brief.length} cards`); return null }
+
+  const items = []
+  const add = (card, it) => items.push({ id: `news-${DATE}-${String(items.length + 1).padStart(2, '0')}`, subject: 'News', topic: card.category,
+    difficulty: 2, source: `${card.sources[0].name}, ${DATE}`, keep: card.category === 'Supreme Court' || card.category === 'New law', ...it })
+  for (const card of brief) {
+    const h = card.headline, court = h.match(COURT_RE)?.[0]
+    const num = h.match(/(?<![\w.])(\d{1,3}(?:,\d{3})*(?:\.\d+)?)(%?)(?![\w.])/)
+    if (court) {
+      const wrong = pickN(COURTS.filter(x => x !== court), 3)
+      add(card, shuffleMcq({ type: 'mcq', q: clip(`Which court? "${h.replace(court, '____')}"`, 250), options: [court, ...wrong], answer: 0,
+        verdict: `The ${court}.`, explain: clip(card.summary, 600) }))
+      add(card, { type: 'tf', statement: clip(h.replace(court, wrong[0]), 250), answer: false,
+        verdict: `False. It was the ${court}, not the ${wrong[0]}.`, explain: clip(`${h}. ${card.summary}`, 600) })
+    } else if (num && !/^(19|20)\d\d$/.test(num[1])) {
+      const n = parseFloat(num[1].replace(/,/g, '')), fmt = v => (Number.isInteger(n) ? Math.round(v).toLocaleString('en-IN') : v.toFixed(1)) + num[2]
+      const opts = [...new Set([num[1] + num[2], fmt(n * 2), fmt(n / 2), fmt(n * 1.5)])]
+      if (opts.length === 4) add(card, shuffleMcq({ type: 'mcq', q: clip(`Fill the blank: "${h.replace(num[0], '____')}"`, 250), options: opts, answer: 0,
+        verdict: `${num[1]}${num[2]}.`, explain: clip(card.summary, 600) }))
+      add(card, { type: 'tf', statement: clip(h, 250), answer: true, verdict: 'True. This was in today\'s brief.', explain: clip(card.summary, 600) })
+    } else {
+      add(card, { type: 'tf', statement: clip(h, 250), answer: true, verdict: 'True. This was in today\'s brief.', explain: clip(card.summary, 600) })
+    }
+  }
+  return { date: DATE, generator: 'rules', brief, items }
+}
+
+// ---------- main ----------
+async function main() {
+  const pool = await readFeeds()
+  console.log(`pool: ${pool.length} stories from the last ${HOURS} h`)
+  if (pool.length < 5) return console.log('Too few feed items; not publishing.')
+  let pack = null
+  if (TOKEN) pack = await aiPack(pool).catch(e => { console.log('AI mode failed, using rules:', e.message); return null })
+  pack ??= await rulesPack(pool)
+  if (!pack) return console.log('Fewer than 3 cards passed the rules; not publishing. Yesterday\'s latest.json stays.')
   mkdirSync('packs', { recursive: true })
   const json = JSON.stringify(pack, null, 2) + '\n'
   writeFileSync(`packs/${DATE}.json`, json)
   writeFileSync('latest.json', json)
-  console.log(`wrote packs/${DATE}.json: ${brief.length} cards, ${items.length} items, judgment: ${judgment?.title ?? 'none'}`)
+  console.log(`wrote packs/${DATE}.json (${pack.generator}): ${pack.brief.length} cards, ${pack.items.length} items, judgment: ${pack.judgment?.title ?? 'none'}`)
 }
 
 main().catch(e => { console.error(e); process.exit(1) })
