@@ -1,9 +1,12 @@
-name: Daily news pack
+name: News pack
 # Free: GitHub Actions on a public repo + RSS feeds, no AI needed. No Claude usage.
 # Optional upgrade: add repo secret AI_KEY (e.g. a Google AI Studio Gemini key) for richer cards + a Judgment of the Day.
 on:
   schedule:
-    - cron: '15 23 * * *'   # 04:45 IST
+    - cron: '30 1 * * *'    # 07:00 IST
+    - cron: '30 7 * * *'    # 13:00 IST
+    - cron: '30 12 * * *'   # 18:00 IST
+    - cron: '30 17 * * *'   # 23:00 IST
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,5 +35,5 @@ jobs:
           if git diff --cached --quiet; then echo "Nothing to publish"; exit 0; fi
           git config user.name "pocket-senior-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "pack $d"
+          git commit -m "news $d $(TZ=Asia/Kolkata date +%H:%M)"
           git push
