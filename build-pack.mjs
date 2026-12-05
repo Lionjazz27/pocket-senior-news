@@ -122,7 +122,7 @@ async function aiPolish(brief, chosen) {
   const out = await ask(EDITOR, `${block}
 
 For each story write: summary (2-3 sentences, ≤ 300 chars: who, what, which court/body, when) and why (1 sentence, ≤ 170 chars: why it matters to a lawyer or citizen).
-${jIdx >= 0 ? `Story ${jIdx} is also the Judgment of the Day: title (case name if stated, else short description), court, date (YYYY-MM-DD only if stated, else ""), facts, issue, holding, why (each ≤ 400 chars, only from the text). If the text doesn't say what was held, set "judgment": null.` : 'Set "judgment": null.'}
+${jIdx >= 0 ? `Story ${jIdx} is also the Judgment of the Day: title (case name if stated, else short description), court, date (the day the court passed the order or judgment, YYYY-MM-DD, only if the text states it; NOT the date of the news report; else ""), facts, issue, holding, why (each ≤ 400 chars, only from the text). If the text doesn't say what was held, set "judgment": null.` : 'Set "judgment": null.'}
 JSON: {"cards":[{"n":0,"summary":"","why":""}],"judgment":{"title":"","court":"","date":"","facts":"","issue":"","holding":"","why":""}}`)
   if (!out) return null
   for (const c of out.cards ?? []) {
@@ -134,7 +134,7 @@ JSON: {"cards":[{"n":0,"summary":"","why":""}],"judgment":{"title":"","court":""
   const j = out.judgment
   if (jIdx < 0 || !j?.title || !j?.holding) return {}
   return { judgment: { title: clip(j.title, 160), court: clip(j.court || brief[jIdx].category, 60),
-    date: /^\d{4}-\d{2}-\d{2}$/.test(j.date) ? j.date : DATE, facts: clip(j.facts, 450), issue: clip(j.issue, 450),
+    date: /^\d{4}-\d{2}-\d{2}$/.test(j.date) ? j.date : `reported ${DATE}`, facts: clip(j.facts, 450), issue: clip(j.issue, 450),
     holding: clip(j.holding, 450), why: clip(j.why, 450), sources: brief[jIdx].sources.slice(0, 2) } }
 }
 
