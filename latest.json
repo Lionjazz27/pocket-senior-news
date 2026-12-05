@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-05",
-  "updated": "2026-12-05T16:30:06.717Z",
+  "date": "2026-12-06",
+  "updated": "2026-12-05T20:49:13.466Z",
   "generator": "ai",
   "brief": [
     {
-      "id": "n-2026-12-05-1",
+      "id": "n-2026-12-06-1",
       "headline": "Absolute Immunity From Eviction Can't Be Read Into Statute; Perpetual Occupancy Must Be Expressly Granted In Lease Deed : Supreme Court",
-      "summary": "The Supreme Court held that statutory provisions do not provide a tenant with blanket immunity from eviction. Justice Vikram Nath and Justice Sandeep Mehta observed that perpetual occupancy must be expressly granted in the lease deed.",
-      "why": "It clarifies that lease rights and lessor protections depend strictly on express lease terms rather than implied statutory immunity.",
+      "summary": "The Supreme Court held that statutory provisions do not provide tenants absolute immunity from eviction. The Court ordered BPCL's eviction, noting perpetual occupancy must be expressly granted.",
+      "why": "It clarifies that statutory leases do not inherently grant perpetual occupancy rights without express lease terms.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +17,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-2",
+      "id": "n-2026-12-06-2",
       "headline": "Supreme Court Rejects Claim Of Company In Liquidation For Perpetual Lease Rights Through Unregistered Assignment Deed",
-      "summary": "The Supreme Court held that a company undergoing liquidation cannot claim perpetual lease rights merely based on an unregistered assignment deed from the original lessee. The bench of Justice J.B. Pardiwala and Justice K. Vinod Chandran heard the matter.",
-      "why": "It reinforces that unregistered assignment deeds cannot override statutory or formal requirements for claiming perpetual property rights.",
+      "summary": "The Supreme Court held that a company in liquidation cannot claim perpetual lease rights based solely on an unregistered assignment deed from the original lessee.",
+      "why": "It highlights the legal limits of unregistered assignment deeds for companies undergoing liquidation.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +30,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-3",
+      "id": "n-2026-12-06-3",
       "headline": "Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission Appointments Act",
-      "summary": "The Supreme Court constituted a five-judge Constitution Bench led by Justice MM Sundresh to hear challenges to the 2023 Election Commission Appointments Act. The matter is scheduled for December 8, 2026.",
-      "why": "It sets up a major constitutional review of statutory appointment procedures for key election commissioners.",
+      "summary": "The Supreme Court constituted a 5-judge Constitution Bench headed by Justice MM Sundresh to examine the validity of the 2023 Election Commission Appointments Act.",
+      "why": "It sets up a major constitutional challenge regarding the appointment and terms of election commissioners.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-4",
+      "id": "n-2026-12-06-4",
       "headline": "Modification Of Tender Conditions Can't Be Presumed To Be Malicious Per Se : Supreme Court",
-      "summary": "The Supreme Court ruled that modifications of tender conditions or policy decisions by a tendering authority cannot be presumed to be malicious per se. Justice MM Sundresh and Justice Prasanna B. Varale emphasized that administrative actions carry a presumption of correctness.",
-      "why": "It sets a high threshold for challengers alleging mala fides in administrative tender modifications.",
+      "summary": "The Supreme Court observed that flexibility to modify tender conditions does not automatically prove malice unless mala fides are established. Administrative actions carry a presumption of correctness.",
+      "why": "It defines the threshold for challenging administrative policy decisions and tender modifications.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -56,10 +56,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-5",
+      "id": "n-2026-12-06-5",
       "headline": "Telangana High Court Asks MLC To Approach Supreme Court To Bring Council Members Under MP/MLA Special Courts",
-      "summary": "The Telangana High Court granted liberty to MLC Chinthapandu Naveen Kumar to approach the Supreme Court. The petitioner sought to include MLCs within the purview of designated Special MP/MLA courts.",
-      "why": "It highlights jurisdictional boundaries and litigant pathways for expanding special court coverage to legislative council members.",
+      "summary": "The Telangana High Court granted a Member of Legislative Council liberty to approach the Supreme Court to include MLC cases in special MP/MLA courts.",
+      "why": "It guides litigants on the proper forum to seek the extension of special court jurisdictions.",
       "category": "High Courts",
       "sources": [
         {
@@ -69,10 +69,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-6",
+      "id": "n-2026-12-06-6",
       "headline": "Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi Movie",
-      "summary": "Salman Khan Ventures Private Limited approached the Supreme Court against a Punjab and Haryana High Court interim order. The High Court had restrained the exhibition of the movie 'Maatrubhumi' unless the song 'Madirapan' was removed.",
-      "why": "It addresses free speech limits, artistic expression, and judicial intervention regarding depictions of armed forces.",
+      "summary": "Salman Khan Films approached the Supreme Court against a Punjab and Haryana High Court interim order restraining the 'Madirapan' song in the movie Maatrubhumi.",
+      "why": "It tests judicial censorship and restraint of film content depicting armed forces.",
       "category": "High Courts",
       "sources": [
         {
@@ -82,10 +82,23 @@
       ]
     },
     {
-      "id": "n-2026-12-05-7",
+      "id": "n-2026-12-06-7",
+      "headline": "Punjab & Haryana High Court Bar Association Withdraws Show Cause Notice Over Senior Advocates Association's Invite To CJI & SC Judges",
+      "summary": "The Punjab & Haryana High Court Bar Association withdrew a show cause notice issued on December 1 regarding an event invite for the CJI and Supreme Court judges.",
+      "why": "It reflects the resolution of administrative and professional tensions within the high court bar.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-bar-association-withdraws-show-cause-notice-to-senior-advocates-over-event-with-cji-561318"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-06-8",
       "headline": "MP High Court Quashes Successive Forest Offence Cases Against 'Wildlife SOS' Head Over Allegations Of Leopard Poaching",
-      "summary": "The Madhya Pradesh High Court quashed two successive forest offence cases against a wildlife conservation head. The Court found the investigations overlapping and that the State failed to prove distinct transactions.",
-      "why": "It protects individuals from successive and overlapping criminal prosecutions for the same underlying transaction.",
+      "summary": "The Madhya Pradesh High Court quashed successive forest offence cases against a wildlife conservation head regarding leopard poaching due to overlapping investigations.",
+      "why": "It protects individuals from successive, overlapping prosecutions for the same transaction.",
       "category": "High Courts",
       "sources": [
         {
@@ -95,23 +108,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-8",
-      "headline": "Win for Vapi Municipal Corporation as Gujarat High Court says no to arbitration in lake lease case against contractor",
-      "summary": "The Gujarat High Court set aside the appointment of a sole arbitrator in a lake lease dispute between Vapi Municipal Corporation and Shashijit Infra Projects Ltd. Justice Nikhil S Kariel held that parties cannot unilaterally appoint a sole arbitrator.",
-      "why": "It reinforces the principle that unilateral appointment of sole arbitrators is impermissible under arbitration law.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/win-for-vapi-municipal-corporation-as-gujarat-high-court-says-no-to-arbitration-in-lake-lease-case-against-contractor"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-05-9",
+      "id": "n-2026-12-06-9",
       "headline": "Rajasthan High Court Full Bench Rejects 2016 Reference By Division Bench Citing Absence Of Specific Question Of Law",
-      "summary": "The Rajasthan High Court Full Bench declined to exercise reference jurisdiction regarding a 2016 division bench reference. The Court held that framing a specific question of law is a mandatory prerequisite for a reference.",
-      "why": "It clarifies procedural prerequisites for referring legal matters to larger benches in High Courts.",
+      "summary": "The Rajasthan High Court Full Bench rejected a 2016 reference by a division bench because no specific question of law was formulated.",
+      "why": "It reinforces the procedural prerequisite of framing specific questions of law for references.",
       "category": "High Courts",
       "sources": [
         {
@@ -121,10 +121,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-10",
+      "id": "n-2026-12-06-10",
       "headline": "Telangana High Court Quashes Compulsory Retirement Of Power Company Staff Over Bringing Coconut-Cutting Knife To Work",
-      "summary": "The Telangana High Court set aside the compulsory retirement of a TSGENCO employee on December 3, 2026. The employee was penalized for carrying a coconut-cutting knife to work after the disciplinary authority ignored his candid explanation.",
-      "why": "It checks arbitrary administrative punishments and reinforces the requirement for fair departmental inquiries.",
+      "summary": "The Telangana High Court set aside the compulsory retirement of a TSGENCO employee who brought a coconut-cutting knife to work, noting a one-sided decision process.",
+      "why": "It highlights judicial scrutiny over arbitrary disciplinary actions and non-application of mind.",
       "category": "High Courts",
       "sources": [
         {
@@ -134,10 +134,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-11",
+      "id": "n-2026-12-06-11",
       "headline": "Calcutta High Court Directs Police To Add Robbery, Hurt For Extortion Charges In FIR Over Alleged 'Gunda Tax' Demand",
-      "summary": "The Calcutta High Court directed the West Bengal Police to add robbery and hurt for extortion charges to an FIR. The case involved 'gunda tax' demands and the assault of a businessman who refused to pay.",
-      "why": "It prevents police from selectively ignoring serious cognizable offences in criminal complaints.",
+      "summary": "The Calcutta High Court directed police to add robbery and hurt for extortion charges to an FIR involving a 'gunda tax' demand against a businessman.",
+      "why": "It prevents police from selectively ignoring serious criminal allegations in an FIR.",
       "category": "High Courts",
       "sources": [
         {
@@ -147,10 +147,10 @@
       ]
     },
     {
-      "id": "n-2026-12-05-12",
+      "id": "n-2026-12-06-12",
       "headline": "Bombay High Court Restrains Meta From Deleting, Suspending Instagram Handle Of World Hindu Congress",
-      "summary": "The Bombay High Court passed an interim order on December 5, 2026, restraining Meta from suspending or deleting the Instagram handle of the World Hindu Congress. Justice Arif S Doctor heard the World Hindu Foundation's plea.",
-      "why": "It highlights digital rights and judicial protection against arbitrary content moderation or account suspension.",
+      "summary": "The Bombay High Court passed an interim order on December 5 restraining Meta from deleting or suspending the Instagram handle of the World Hindu Congress.",
+      "why": "It protects digital expression and social media accounts of event organizers from arbitrary removal.",
       "category": "High Courts",
       "sources": [
         {
@@ -160,5 +160,20 @@
       ]
     }
   ],
+  "judgment": {
+    "title": "Salman Khan Films v. Pandit Rao Dharennavar",
+    "court": "Punjab and Haryana High Court",
+    "date": "2025-12-04",
+    "facts": "A public interest litigation was filed by a sociology professor challenging the song 'Madirapan' in the movie Maatrubhumi. The petitioner alleged the song glorifies alcohol consumption by depicting uniformed soldiers drinking and dancing.",
+    "issue": "Whether the song 'Madirapan' in the movie Maatrubhumi should be restrained from public exhibition for allegedly belittling soldiers.",
+    "holding": "The High Court restrained producers from displaying the song on any platform and directed that the movie should not be exhibited until the song was removed or edited.",
+    "why": "It demonstrates how courts exercise interim powers in PILs concerning public morality, respect for armed forces, and film censorship.",
+    "sources": [
+      {
+        "name": "LiveLaw",
+        "url": "https://www.livelaw.in/top-stories/salman-khan-films-moves-supreme-court-against-high-court-order-barring-madirapan-song-in-maatrubhumi-movie-561307"
+      }
+    ]
+  },
   "items": []
 }
