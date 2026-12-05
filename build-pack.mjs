@@ -9,7 +9,7 @@ import { writeFileSync, mkdirSync } from 'node:fs'
 
 const TOKEN = process.env.AI_KEY
 const AI_URL = (process.env.AI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta/openai').replace(/\/$/, '') + '/chat/completions'
-const MODELS = (process.env.AI_MODEL || 'gemini-2.5-flash,gemini-2.5-flash-lite').split(',')
+const MODELS = (process.env.AI_MODEL || 'gemini-3.8-flash,gemini-3.5-flash-lite').split(',')
 const UA = 'Mozilla/5.0 (compatible; PocketSeniorNews/1.0; personal study app)'
 const HOURS = 24
 
@@ -85,13 +85,16 @@ async function ask(system, user, maxTokens = 3000) {
       const r = await fetch(AI_URL, {
         method: 'POST',
         headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model, temperature: 0.2, max_tokens: maxTokens, response_format: { type: 'json_object' },
+        // no response_format: Gemini's OpenAI layer doesn't document json_object; the prompt asks for JSON instead
+        body: JSON.stringify({ model, temperature: 0.2, max_tokens: maxTokens,
           messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }),
         signal: AbortSignal.timeout(90000),
       })
       const body = await r.text()
+      // 429 = free limit reached: stop (never retry into a paid tier; a no-billing key can't be charged anyway)
       if (!r.ok) { console.log(`AI ${model} ${r.status}: ${body.slice(0, 200)}`); if (r.status === 429) return null; continue }
-      return JSON.parse(JSON.parse(body).choices[0].message.content.replace(/^```(?:json)?\s*|\s*```$/g, ''))
+      const text = JSON.parse(body).choices[0].message.content
+      return JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1))
     } catch (e) { console.log(`AI ${model} error: ${e.message}`) }
   }
   return null
