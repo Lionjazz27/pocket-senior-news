@@ -1,19 +1,41 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T05:57:28.873Z",
+  "updated": "2026-12-05T16:30:06.717Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-05-1",
-      "headline": "Supreme Court constitutes 5-judge Constitution Bench to decide validity of Election Commissioner Appointments Act",
-      "summary": "The Supreme Court set up a five-judge Constitution Bench led by Justice MM Sundresh to test the validity of the 2023 Election Commissioner Appointments Act. The bench will begin hearings on December 8, following a September 2026 split verdict.",
-      "why": "It examines the constitutional validity of executive appointments to the Election Commission, directly impacting electoral integrity.",
+      "headline": "Absolute Immunity From Eviction Can't Be Read Into Statute; Perpetual Occupancy Must Be Expressly Granted In Lease Deed : Supreme Court",
+      "summary": "The Supreme Court held that statutory provisions do not provide a tenant with blanket immunity from eviction. Justice Vikram Nath and Justice Sandeep Mehta observed that perpetual occupancy must be expressly granted in the lease deed.",
+      "why": "It clarifies that lease rights and lessor protections depend strictly on express lease terms rather than implied statutory immunity.",
       "category": "Supreme Court",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/supreme-court-constitutes-5-judge-constitution-bench-to-decide-validity-of-election-commissioner-appointments-act"
-        },
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/absolute-immunity-from-eviction-cant-be-read-into-statute-perpetual-occupancy-must-be-expressly-granted-in-lease-deed-supreme-court-561363"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-05-2",
+      "headline": "Supreme Court Rejects Claim Of Company In Liquidation For Perpetual Lease Rights Through Unregistered Assignment Deed",
+      "summary": "The Supreme Court held that a company undergoing liquidation cannot claim perpetual lease rights merely based on an unregistered assignment deed from the original lessee. The bench of Justice J.B. Pardiwala and Justice K. Vinod Chandran heard the matter.",
+      "why": "It reinforces that unregistered assignment deeds cannot override statutory or formal requirements for claiming perpetual property rights.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/supreme-court-rejects-claim-of-company-in-liquidation-for-perpetual-lease-rights-through-unregistered-assignment-deed-561356"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-05-3",
+      "headline": "Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission Appointments Act",
+      "summary": "The Supreme Court constituted a five-judge Constitution Bench led by Justice MM Sundresh to hear challenges to the 2023 Election Commission Appointments Act. The matter is scheduled for December 8, 2026.",
+      "why": "It sets up a major constitutional review of statutory appointment procedures for key election commissioners.",
+      "category": "Supreme Court",
+      "sources": [
         {
           "name": "LiveLaw",
           "url": "https://www.livelaw.in/top-stories/supreme-court-constitutes-5-judge-constitution-bench-to-hear-challenge-to-election-commission-appointments-act-561278"
@@ -21,175 +43,122 @@
       ]
     },
     {
-      "id": "n-2026-12-05-2",
-      "headline": "Supreme Court Refuses To Reopen SIT Clean Chit To Vantara, Refers Wildlife Import Law Question To Larger Bench",
-      "summary": "On December 3, the Supreme Court refused to reopen an SIT clean chit granted to Reliance-backed Vantara. A bench of Justices Prashant Kumar Mishra and N.V. Anjaria ruled that concluded inquiries cannot be reopened and allowed Vantara to cite the court's findings abroad.",
-      "why": "It highlights finality in judicial inquiries and clarifies that domestic court orders can be relied upon as evidence before foreign forums.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-valid-foreign-export-permit-bar-scrutiny-animal-imports-wild-life-act-561286"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-05-3",
-      "headline": "Bilkis Bano Moves Supreme Court, Says Convicts Granted Bail Without Hearing Her",
-      "summary": "Bilkis Bano moved the Supreme Court after it suspended the life sentences of two convicts in her case without hearing her. She filed applications to become a party to their appeals and sought copies of the appeal papers.",
-      "why": "It underscores a victim's right to notice and to be heard before sentences are suspended or bail is granted to convicts in appellate proceedings.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/videos/bilkis-bano-supreme-court-remission-gujarat-riots-india-news-legal-upsc-judiciary-gujarat-561272"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-05-4",
-      "headline": "Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi Movie",
-      "summary": "Salman Khan Ventures Private Limited moved the Supreme Court on December 5 against a Punjab and Haryana High Court order. The High Court had restrained the filmmakers from featuring the song 'Madirapan' in the movie Maatrubhumi.",
-      "why": "Demonstrates fast-tracked appellate challenges via Special Leave Petitions against judicial injunctions restricting cinematic content.",
-      "category": "High Courts",
+      "headline": "Modification Of Tender Conditions Can't Be Presumed To Be Malicious Per Se : Supreme Court",
+      "summary": "The Supreme Court ruled that modifications of tender conditions or policy decisions by a tendering authority cannot be presumed to be malicious per se. Justice MM Sundresh and Justice Prasanna B. Varale emphasized that administrative actions carry a presumption of correctness.",
+      "why": "It sets a high threshold for challengers alleging mala fides in administrative tender modifications.",
+      "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/salman-khan-films-moves-supreme-court-against-high-court-order-barring-madirapan-song-in-maatrubhumi-movie-561307"
-        },
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/salman-khan-films-moves-supreme-court-against-high-court-order-barring-madirapan-song-in-maatrubhumi-movie"
+          "url": "https://www.livelaw.in/supreme-court/modification-of-tender-conditions-cant-be-presumed-to-be-malicious-per-se-supreme-court-561353"
         }
       ]
     },
     {
       "id": "n-2026-12-05-5",
-      "headline": "Calcutta High Court Orders Action Against Judicial Officer For 'Complete Abdication Of Duty' Over Copying Earlier Judgment",
-      "summary": "The Calcutta High Court set aside a nearly ₹28 crore land acquisition compensation award from Port Blair. A division bench ordered action against the judicial officer for wholesale copying of an earlier judgment that had already been set aside.",
-      "why": "Shows that judicial officers face disciplinary action and quashed orders if they copy past judgments instead of conducting independent application of mind.",
+      "headline": "Telangana High Court Asks MLC To Approach Supreme Court To Bring Council Members Under MP/MLA Special Courts",
+      "summary": "The Telangana High Court granted liberty to MLC Chinthapandu Naveen Kumar to approach the Supreme Court. The petitioner sought to include MLCs within the purview of designated Special MP/MLA courts.",
+      "why": "It highlights jurisdictional boundaries and litigant pathways for expanding special court coverage to legislative council members.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/calcutta-high-court/complete-abdication-of-duty-by-judge-who-copied-earlier-order-calcutta-high-court-sets-aside-28-crore-land-acquisition-award-561303"
-        },
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-recommends-action-against-judge-for-copying-earlier-decree-in-same-case"
+          "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-dismisses-plea-special-courts-mlcs-petitioner-approach-supreme-court-561341"
         }
       ]
     },
     {
       "id": "n-2026-12-05-6",
-      "headline": "'Lokayukta Has No Statutory Authority To Direct Salary Or Pension Deductions For Maintenance': Patna High Court",
-      "summary": "The Patna High Court quashed a Lokayukta order directing a ₹34,000 monthly salary deduction from a public servant for matrimonial maintenance. Justice Kumar Manish held that the Lokayukta's statutory powers are confined to reports and recommendations under the 2011 Act.",
-      "why": "Clarifies jurisdictional boundaries, establishing that ombudsman bodies like the Lokayukta cannot usurp family court powers to award maintenance.",
+      "headline": "Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi Movie",
+      "summary": "Salman Khan Ventures Private Limited approached the Supreme Court against a Punjab and Haryana High Court interim order. The High Court had restrained the exhibition of the movie 'Maatrubhumi' unless the song 'Madirapan' was removed.",
+      "why": "It addresses free speech limits, artistic expression, and judicial intervention regarding depictions of armed forces.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/patna-high-court/patna-high-court-lokayukta-statutory-authority-direct-salary-pension-deductions-maintenance-561312"
+          "url": "https://www.livelaw.in/top-stories/salman-khan-films-moves-supreme-court-against-high-court-order-barring-madirapan-song-in-maatrubhumi-movie-561307"
         }
       ]
     },
     {
       "id": "n-2026-12-05-7",
-      "headline": "God resides in hearts, not bricks: Delhi High Court orders removal of Laxmi Narayan deity, temple",
-      "summary": "The Delhi High Court directed the DDA to clear public land encroachment in Laxmi Nagar and ordered the removal of the Shri Laxmi Narayan deity within two weeks. Justice Jasmeet Singh dismissed a petition seeking allotment of the plot for a temple and Satsang Bhawan.",
-      "why": "Affirms that unauthorized religious structures on public land enjoy no special immunity from eviction or separate notice requirements.",
+      "headline": "MP High Court Quashes Successive Forest Offence Cases Against 'Wildlife SOS' Head Over Allegations Of Leopard Poaching",
+      "summary": "The Madhya Pradesh High Court quashed two successive forest offence cases against a wildlife conservation head. The Court found the investigations overlapping and that the State failed to prove distinct transactions.",
+      "why": "It protects individuals from successive and overlapping criminal prosecutions for the same underlying transaction.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/god-resides-in-hearts-not-bricks-delhi-high-court-orders-removal-of-laxmi-narayan-deity-temple"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-quashes-forest-offence-reports-under-wildlife-protection-act-against-wildlife-sos-ceo-kartick-satyanarayan-561366"
         }
       ]
     },
     {
       "id": "n-2026-12-05-8",
-      "headline": "Telangana High Court Summons Jangaon Collector For Passing Revenue Order Allegedly Using Artificial Intelligence",
-      "summary": "The Telangana High Court summoned the Jangaon District Collector for allegedly using artificial intelligence to pass revenue orders. Justice NV Shravan Kumar held that a quasi-judicial authority must independently apply mind and hear parties rather than rely solely on AI.",
-      "why": "Highlights judicial pushback against administrative shortcuts, stressing that statutory quasi-judicial duties cannot be outsourced to AI tools.",
+      "headline": "Win for Vapi Municipal Corporation as Gujarat High Court says no to arbitration in lake lease case against contractor",
+      "summary": "The Gujarat High Court set aside the appointment of a sole arbitrator in a lake lease dispute between Vapi Municipal Corporation and Shashijit Infra Projects Ltd. Justice Nikhil S Kariel held that parties cannot unilaterally appoint a sole arbitrator.",
+      "why": "It reinforces the principle that unilateral appointment of sole arbitrators is impermissible under arbitration law.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-summons-jangaon-district-collector-passing-quasi-judicial-orders-ai-561297"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/win-for-vapi-municipal-corporation-as-gujarat-high-court-says-no-to-arbitration-in-lake-lease-case-against-contractor"
         }
       ]
     },
     {
       "id": "n-2026-12-05-9",
-      "headline": "Christian Cross On Government Land Is Encroachment, Authorities Not Taking Action Out Of Fear Of Offending Minority: Madras High Court",
-      "summary": "The Madras High Court ordered the removal of an unauthorized cross erected on government grazing land on Lingamalai Hill in Pudukottai. A division bench held that authorities must treat all religious encroachments equally without hesitating over minority sentiments.",
-      "why": "Emphasizes that public land encroachments cannot be shielded on religious grounds, ensuring equal enforcement across communities.",
+      "headline": "Rajasthan High Court Full Bench Rejects 2016 Reference By Division Bench Citing Absence Of Specific Question Of Law",
+      "summary": "The Rajasthan High Court Full Bench declined to exercise reference jurisdiction regarding a 2016 division bench reference. The Court held that framing a specific question of law is a mandatory prerequisite for a reference.",
+      "why": "It clarifies procedural prerequisites for referring legal matters to larger benches in High Courts.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-illegal-cross-government-land-authorities-no-action-fear-offending-minority-561300"
+          "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-full-bench-declines-answer-2016reference-561323"
         }
       ]
     },
     {
       "id": "n-2026-12-05-10",
-      "headline": "Mess: Allahabad High Court sets aside State decision to raise SC/ST reservation to 78% in 4 medical colleges",
-      "summary": "The Allahabad High Court upheld an order invalidating Uttar Pradesh's quota policy reserving 78.82% seats for SC/STs across four medical colleges. A division bench held that no extraordinary situation existed to breach the mandatory 50 percent reservation ceiling.",
-      "why": "Reinforces that breaching the constitutional 50% reservation limit requires extraordinary justification, which states cannot arbitrarily claim.",
+      "headline": "Telangana High Court Quashes Compulsory Retirement Of Power Company Staff Over Bringing Coconut-Cutting Knife To Work",
+      "summary": "The Telangana High Court set aside the compulsory retirement of a TSGENCO employee on December 3, 2026. The employee was penalized for carrying a coconut-cutting knife to work after the disciplinary authority ignored his candid explanation.",
+      "why": "It checks arbitrary administrative punishments and reinforces the requirement for fair departmental inquiries.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/mess-allahabad-high-court-sets-aside-state-decision-to-raise-scst-reservation-to-78-in-4-medical-colleges"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-sets-aside-compulsory-retirement-tsgenco-employee-561361"
         }
       ]
     },
     {
       "id": "n-2026-12-05-11",
-      "headline": "Telangana High Court Quashes Case Against Four Over Pro-Palestine Protest; Says FIR, Cognizance Order Were Without Jurisdiction",
-      "summary": "The Telangana High Court quashed criminal proceedings against four individuals over an October 2025 pro-Palestine protest. Justice J. Sreenivas Rao ruled that invoking Section 223 BNS was without jurisdiction because the concerned public servant failed to file a complaint before the Magistrate.",
-      "why": "Enforces strict procedural compliance for prosecuting violations of public servant orders, making direct FIRs invalid without a formal magistrate complaint.",
+      "headline": "Calcutta High Court Directs Police To Add Robbery, Hurt For Extortion Charges In FIR Over Alleged 'Gunda Tax' Demand",
+      "summary": "The Calcutta High Court directed the West Bengal Police to add robbery and hurt for extortion charges to an FIR. The case involved 'gunda tax' demands and the assault of a businessman who refused to pay.",
+      "why": "It prevents police from selectively ignoring serious cognizable offences in criminal complaints.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-quashes-case-youth-pro-palestine-protest-disruptions-561294"
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-directs-police-to-add-robbery-hurt-for-extortion-charges-in-fir-over-alleged-gunda-tax-demand-561306"
         }
       ]
     },
     {
       "id": "n-2026-12-05-12",
-      "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
-      "summary": "Former Trump adviser John Bolton was sentenced to six months in prison in a classified documents case. The conviction arose from his unlawful retention of classified information while preparing his memoir.",
-      "why": "Illustrates strict criminal liability for retaining classified state secrets for personal publication purposes.",
-      "category": "World",
+      "headline": "Bombay High Court Restrains Meta From Deleting, Suspending Instagram Handle Of World Hindu Congress",
+      "summary": "The Bombay High Court passed an interim order on December 5, 2026, restraining Meta from suspending or deleting the Instagram handle of the World Hindu Congress. Justice Arif S Doctor heard the World Hindu Foundation's plea.",
+      "why": "It highlights digital rights and judicial protection against arbitrary content moderation or account suspension.",
+      "category": "High Courts",
       "sources": [
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-meta-restrains-world-hindu-congress-event-instagram-videos-561344"
         }
       ]
     }
   ],
-  "judgment": {
-    "title": "Karanartham Viramah Foundation Application (In re: Greens Zoological Rescue and Rehabilitation Centre and Radha Krishna Temple Elephant Welfare Trust)",
-    "court": "Supreme Court of India",
-    "date": "2026-12-05",
-    "facts": "Karanartham Viramah Foundation filed a miscellaneous application seeking clarification of earlier Supreme Court orders concerning animal imports. It sought to reopen an SIT clean chit given to Vantara and restrain Vantara and an elephant welfare trust from relying on Supreme Court orders before foreign courts and investigating authorities.",
-    "issue": "Whether a fresh inquiry can be initiated into matters already concluded by the Court-appointed SIT, and whether the organisations can rely on Supreme Court findings in foreign proceedings.",
-    "holding": "The Supreme Court refused to reopen the clean chit, holding that no authority can initiate a fresh inquiry into concluded matters. It allowed Vantara to cite the Court's orders and findings before foreign forums for its defence, clarifying that the evidentiary weight attached to those findings is to be determined by the foreign forum under its own law.",
-    "why": "Establishes the finality of findings by Court-appointed SITs against repeated challenges and confirms that domestic court rulings may be cited as defence material before foreign authorities.",
-    "sources": [
-      {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/top-stories/supreme-court-valid-foreign-export-permit-bar-scrutiny-animal-imports-wild-life-act-561286"
-      }
-    ]
-  },
   "items": []
 }
