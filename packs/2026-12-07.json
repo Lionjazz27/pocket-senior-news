@@ -1,13 +1,13 @@
 {
   "date": "2026-12-07",
-  "updated": "2026-12-06T20:49:01.890Z",
-  "generator": "rules",
+  "updated": "2026-12-06T23:33:43.311Z",
+  "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-07-1",
       "headline": "Mamata Banerjee Moves Supreme Court To Intervene In Challenge To Election Commissioners Appointment Act",
-      "summary": "Former West Bengal Chief Minister and Trinamool Congress supremo Mamata Banerjee has moved the Supreme Court seeking to intervene in the petitions challenging the constitutional validity of the Chief...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "Former West Bengal Chief Minister Mamata Banerjee has moved the Supreme Court to intervene in petitions challenging the 2023 Act on appointing Election Commissioners. She argued that the Selection Committee composition gives the executive a decisive role and undermines the institution.",
+      "why": "It tests the constitutional validity of the law governing the appointment of top election officials.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -19,8 +19,8 @@
     {
       "id": "n-2026-12-07-2",
       "headline": "Mature Democracy Must Accommodate Differences While Preserving Constitutional Order: CJI Surya Kant",
-      "summary": "Chief Justice of India (CJI) Justice Surya Kant has said that a mature democracy must accommodate differences while preserving mutual respect and commitment to the constitutional order.He was speaking...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "CJI Surya Kant spoke at the 12th Dr. L.M. Singhvi Memorial Lecture on December 3, 2026. He stated that mature democracies must accommodate differences and emphasized that judicial independence is a right of litigants.",
+      "why": "It outlines judicial philosophy on the rule of law, separation of powers, and judicial independence.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -32,8 +32,8 @@
     {
       "id": "n-2026-12-07-3",
       "headline": "Former Allahabad High Court Judge Justice ML Singhal Allegedly Hammered To Death; Son Arrested",
-      "summary": "Former Allahabad High Court Judge Mohan Lal Singhal was allegedly killed with a hammer at his Lucknow residence. His son has been arrested.",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "Former Allahabad High Court Judge Mohan Lal Singhal was allegedly killed with a hammer by his son at their Lucknow residence on December 5, 2026. Police have arrested the 28-year-old accused.",
+      "why": "It reports a tragic criminal incident involving a former high court judge.",
       "category": "High Courts",
       "sources": [
         {
@@ -45,8 +45,8 @@
     {
       "id": "n-2026-12-07-4",
       "headline": "RGNUL To Organise 2nd National Corporate Liquidation Process Competition",
-      "summary": "The Insolvency and Bankruptcy Law Division (IBLD), Rajiv Gandhi National University of Law, Punjab, is organising the 2nd RGNUL National Corporate Liquidation Process Competition to provide...",
-      "why": "New laws, bills and notifications change what applies from the day they take effect.",
+      "summary": "The Insolvency and Bankruptcy Law Division of RGNUL is organising the 2nd National Corporate Liquidation Process Competition. It covers written submissions, a mock stakeholders meeting, and a mock NCLT hearing under the IBC, 2016.",
+      "why": "It provides law students practical exposure to corporate liquidation procedures under insolvency law.",
       "category": "New law",
       "sources": [
         {
@@ -58,13 +58,30 @@
     {
       "id": "n-2026-12-07-5",
       "headline": "Parul University Marks 77th Constitution Day By Distributing 500 Copies Of Constitution Of India",
-      "summary": "Parul University's Parul Institute of Law commemorated the 77th Constitution Day (Samvidhan Diwas 2026) by organising an induction moot court competition and distributing 500 copies of the...",
-      "why": "New laws, bills and notifications change what applies from the day they take effect.",
+      "summary": "Parul University's Parul Institute of Law commemorated the 77th Constitution Day by organizing a moot court and distributing 500 copies of the Constitution. The DLSA Vadodara secretary administered a constitutional oath.",
+      "why": "It highlights legal literacy initiatives and community outreach by law institutes.",
       "category": "New law",
       "sources": [
         {
           "name": "LiveLaw",
           "url": "https://www.livelaw.in/lawschool/news/parul-university-marks-77th-constitution-day-by-distributing-500-copies-of-constitution-of-india-561376"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-07-6",
+      "headline": "SpiceJet auditors say can’t vouch for airline’s financial health, flag uncertainty over its survival",
+      "summary": "SpiceJet reported massive net losses and a negative net worth, with current liabilities exceeding assets by around 5,000 crore. Auditors expressed uncertainty over its survival amid a prolonged cash crunch and grounded aircraft.",
+      "why": "It highlights major corporate distress and insolvency risks for a prominent commercial entity.",
+      "category": "Business",
+      "sources": [
+        {
+          "name": "Indian Express",
+          "url": "https://indianexpress.com/article/business/aviation/spicejet-auditors-financial-health-survival-uncertainty-10993921/"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Industry/spicejet-auditors-flag-concerns-as-airline-posts-76-million-loss/article71783282.ece"
         }
       ]
     }
