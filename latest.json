@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-06",
-  "updated": "2026-12-06T16:30:59.125Z",
+  "date": "2026-12-07",
+  "updated": "2026-12-06T20:49:01.890Z",
   "generator": "rules",
   "brief": [
     {
-      "id": "n-2026-12-06-1",
+      "id": "n-2026-12-07-1",
       "headline": "Mamata Banerjee Moves Supreme Court To Intervene In Challenge To Election Commissioners Appointment Act",
       "summary": "Former West Bengal Chief Minister and Trinamool Congress supremo Mamata Banerjee has moved the Supreme Court seeking to intervene in the petitions challenging the constitutional validity of the Chief...",
       "why": "Supreme Court rulings bind every court in India (Art. 141).",
@@ -17,7 +17,7 @@
       ]
     },
     {
-      "id": "n-2026-12-06-2",
+      "id": "n-2026-12-07-2",
       "headline": "Mature Democracy Must Accommodate Differences While Preserving Constitutional Order: CJI Surya Kant",
       "summary": "Chief Justice of India (CJI) Justice Surya Kant has said that a mature democracy must accommodate differences while preserving mutual respect and commitment to the constitutional order.He was speaking...",
       "why": "Supreme Court rulings bind every court in India (Art. 141).",
@@ -30,7 +30,7 @@
       ]
     },
     {
-      "id": "n-2026-12-06-3",
+      "id": "n-2026-12-07-3",
       "headline": "Former Allahabad High Court Judge Justice ML Singhal Allegedly Hammered To Death; Son Arrested",
       "summary": "Former Allahabad High Court Judge Mohan Lal Singhal was allegedly killed with a hammer at his Lucknow residence. His son has been arrested.",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
@@ -43,7 +43,7 @@
       ]
     },
     {
-      "id": "n-2026-12-06-4",
+      "id": "n-2026-12-07-4",
       "headline": "RGNUL To Organise 2nd National Corporate Liquidation Process Competition",
       "summary": "The Insolvency and Bankruptcy Law Division (IBLD), Rajiv Gandhi National University of Law, Punjab, is organising the 2nd RGNUL National Corporate Liquidation Process Competition to provide...",
       "why": "New laws, bills and notifications change what applies from the day they take effect.",
@@ -56,7 +56,7 @@
       ]
     },
     {
-      "id": "n-2026-12-06-5",
+      "id": "n-2026-12-07-5",
       "headline": "Parul University Marks 77th Constitution Day By Distributing 500 Copies Of Constitution Of India",
       "summary": "Parul University's Parul Institute of Law commemorated the 77th Constitution Day (Samvidhan Diwas 2026) by organising an induction moot court competition and distributing 500 copies of the...",
       "why": "New laws, bills and notifications change what applies from the day they take effect.",
@@ -65,23 +65,6 @@
         {
           "name": "LiveLaw",
           "url": "https://www.livelaw.in/lawschool/news/parul-university-marks-77th-constitution-day-by-distributing-500-copies-of-constitution-of-india-561376"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-06-6",
-      "headline": "Israeli strike kills Hamas’ military chief Nafez Sabih in Gaza",
-      "summary": "Sabih was the third leader of Hamas’ military wing to be killed by Israel since the militant group’s long-time leader, Yahya Sinwar, was struck in October 2024",
-      "why": "International developments come up in GK rounds, interviews and treaty questions.",
-      "category": "World",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
