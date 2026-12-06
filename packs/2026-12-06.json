@@ -1,13 +1,26 @@
 {
   "date": "2026-12-06",
-  "updated": "2026-12-05T23:26:57.898Z",
+  "updated": "2026-12-06T09:07:06.438Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-06-1",
+      "headline": "Mature Democracy Must Accommodate Differences While Preserving Constitutional Order: CJI Surya Kant",
+      "summary": "CJI Surya Kant stated that a mature democracy must accommodate differences while preserving the constitutional order. He spoke at the 12th Dr. L.M. Singhvi Memorial Lecture in New Delhi on December 3, 2026.",
+      "why": "It highlights the judiciary's view on constitutionalism, judicial independence, and the limits of judicial review.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/lawschool/news/mature-democracy-must-accommodate-differences-while-preserving-constitutional-order-cji-surya-kant-561377"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-06-2",
       "headline": "Absolute Immunity From Eviction Can't Be Read Into Statute; Perpetual Occupancy Must Be Expressly Granted In Lease Deed : Supreme Court",
-      "summary": "The Supreme Court held that statutory provisions cannot provide a blanket immunity to a tenant from eviction. Justices Vikram Nath and Sandeep Mehta ordered BPCL's eviction, reminding public companies to act fairly.",
-      "why": "It clarifies that perpetual occupancy rights must be expressly granted in a lease deed, preventing unending tenant possession.",
+      "summary": "The Supreme Court held that statutory provisions cannot be read to provide a tenant absolute immunity from eviction. Justices Vikram Nath and Sandeep Mehta made the observation while ordering BPCL's eviction.",
+      "why": "It clarifies that perpetual occupancy must be expressly granted in lease deeds to prevent jeopardizing lessor rights.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +30,10 @@
       ]
     },
     {
-      "id": "n-2026-12-06-2",
+      "id": "n-2026-12-06-3",
       "headline": "Supreme Court Rejects Claim Of Company In Liquidation For Perpetual Lease Rights Through Unregistered Assignment Deed",
-      "summary": "The Supreme Court ruled that a company undergoing liquidation cannot claim perpetual lease rights merely based on an unregistered assignment deed. Justices J.B. Pardiwala and K. Vinod Chandran heard the dispute.",
-      "why": "It reinforces that unregistered assignment deeds cannot override statutory requirements for claiming permanent property rights.",
+      "summary": "The Supreme Court ruled that a company in liquidation cannot claim perpetual lease rights merely through an unregistered assignment deed. Justices J.B. Pardiwala and K. Vinod Chandran heard the dispute.",
+      "why": "It reiterates that unregistered documents cannot convey perpetual property rights to companies in liquidation.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,23 +43,10 @@
       ]
     },
     {
-      "id": "n-2026-12-06-3",
-      "headline": "Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission Appointments Act",
-      "summary": "The Supreme Court constituted a five-judge Constitution Bench led by Justice MM Sundresh to examine the validity of the CEC and Other Election Commissioners Act, 2023. The bench will hear the matter on December 8.",
-      "why": "It sets up a major constitutional review of laws governing the appointment and terms of top election officials.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-constitutes-5-judge-constitution-bench-to-hear-challenge-to-election-commission-appointments-act-561278"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-06-4",
       "headline": "Modification Of Tender Conditions Can't Be Presumed To Be Malicious Per Se : Supreme Court",
-      "summary": "The Supreme Court held that administrative flexibility to modify tender conditions cannot be presumed to be malicious per se. Justices MM Sundresh and Prasanna B. Varale noted that administrative actions carry a presumption of correctness.",
-      "why": "It sets the high threshold required to challenge policy decisions and tender modifications on the grounds of malice.",
+      "summary": "The Supreme Court held that modifying tender conditions cannot be presumed to be malicious per se. Justices MM Sundresh and Prasanna B. Varale observed that administrative actions carry a presumption of correctness.",
+      "why": "It sets the standard for proving mala fides in administrative and tender-related policy decisions.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -58,8 +58,8 @@
     {
       "id": "n-2026-12-06-5",
       "headline": "Telangana High Court Asks MLC To Approach Supreme Court To Bring Council Members Under MP/MLA Special Courts",
-      "summary": "The Telangana High Court granted liberty to an MLC to approach the Supreme Court to include MLC cases in special MP/MLA courts. Justices K. Lakshman and B.R. Madhusudhan Rao heard the plea.",
-      "why": "It addresses jurisdictional parity for legislators seeking trial under designated special courts.",
+      "summary": "The Telangana High Court granted liberty to an MLC to approach the Supreme Court to include MLC cases in MP/MLA Special Courts. Justices K. Lakshman and B.R. Madhusudhan Rao heard the plea.",
+      "why": "It addresses the jurisdictional scope of special courts designated for trying lawmakers.",
       "category": "High Courts",
       "sources": [
         {
@@ -71,8 +71,8 @@
     {
       "id": "n-2026-12-06-6",
       "headline": "Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi Movie",
-      "summary": "Salman Khan Films approached the Supreme Court challenging a Punjab and Haryana High Court interim order restraining the song 'Madirapan' in the movie Maatrubhumi. The High Court had issued the restraint on December 4.",
-      "why": "It tests free speech and censorship boundaries regarding artistic depictions of armed forces in cinema.",
+      "summary": "Salman Khan Films approached the Supreme Court via an SLP against a Punjab and Haryana High Court order. The High Court had restrained the makers from featuring the song 'Madirapan' in their movie.",
+      "why": "It concerns freedom of expression and judicial censorship on film content before the apex court.",
       "category": "High Courts",
       "sources": [
         {
@@ -83,22 +83,22 @@
     },
     {
       "id": "n-2026-12-06-7",
-      "headline": "Punjab & Haryana High Court Bar Association Withdraws Show Cause Notice Over Senior Advocates Association's Invite To CJI & SC Judges",
-      "summary": "The Punjab and Haryana High Court Bar Association withdrew its show cause notice issued on December 1 over a Senior Advocates Association event invitation. HCBA Secretary Parampreet Singh Bajwa confirmed the reply was accepted.",
-      "why": "It highlights internal bar association governance and professional relations among senior advocates.",
+      "headline": "Former Allahabad High Court Judge Justice ML Singhal Allegedly Hammered To Death; Son Arrested",
+      "summary": "Former Allahabad High Court Judge Mohan Lal Singhal was allegedly killed with a hammer at his Lucknow residence on December 5, 2026. Police arrested his 28-year-old son in connection with the incident.",
+      "why": "It reports a tragic crime involving a former high court judge, drawing immediate police and forensic investigation.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-bar-association-withdraws-show-cause-notice-to-senior-advocates-over-event-with-cji-561318"
+          "url": "https://www.livelaw.in/news-updates/former-allahabad-high-court-judge-mohan-lal-singhal-killed-son-arrested-561375"
         }
       ]
     },
     {
       "id": "n-2026-12-06-8",
       "headline": "MP High Court Quashes Successive Forest Offence Cases Against 'Wildlife SOS' Head Over Allegations Of Leopard Poaching",
-      "summary": "The Madhya Pradesh High Court quashed two successive forest offence cases against a wildlife conservation head over leopard poaching. The court found the investigations overlapping and lacking distinct transactions.",
-      "why": "It protects individuals from simultaneous, overlapping multi-state prosecutions for the same allegations.",
+      "summary": "The Madhya Pradesh High Court quashed two successive forest offence cases against a wildlife conservation head. The court found that the investigations into leopard poaching allegations were overlapping.",
+      "why": "It protects individuals from successive, overlapping prosecutions for the same alleged offences.",
       "category": "High Courts",
       "sources": [
         {
@@ -110,8 +110,8 @@
     {
       "id": "n-2026-12-06-9",
       "headline": "Rajasthan High Court Full Bench Rejects 2016 Reference By Division Bench Citing Absence Of Specific Question Of Law",
-      "summary": "The Rajasthan High Court Full Bench declined to exercise reference jurisdiction, rejecting a 2016 reference due to the absence of a formulated question of law. Chief Justice Sanjay K. Agrawal led the bench.",
-      "why": "It reiterates the procedural prerequisite of framing a specific question of law for making references.",
+      "summary": "The Rajasthan High Court Full Bench rejected a 2016 reference made by a division bench. The bench noted the absence of a specific question of law formulated in the reference.",
+      "why": "It reinforces the procedural prerequisite of framing specific questions of law for references to larger benches.",
       "category": "High Courts",
       "sources": [
         {
@@ -123,8 +123,8 @@
     {
       "id": "n-2026-12-06-10",
       "headline": "Telangana High Court Quashes Compulsory Retirement Of Power Company Staff Over Bringing Coconut-Cutting Knife To Work",
-      "summary": "The Telangana High Court set aside the compulsory retirement of a TSGENCO employee who brought a coconut-cutting knife to work. The court found the disciplinary authority ignored his candid explanation.",
-      "why": "It penalizes administrative non-application of mind and one-sided decision-making in service jurisprudence.",
+      "summary": "The Telangana High Court set aside the compulsory retirement of a TSGENCO employee on December 3. The employee was penalized for carrying a coconut-cutting knife to his workplace.",
+      "why": "It rectifies arbitrary disciplinary actions taken without proper appreciation of facts or explanations.",
       "category": "High Courts",
       "sources": [
         {
@@ -136,8 +136,8 @@
     {
       "id": "n-2026-12-06-11",
       "headline": "Calcutta High Court Directs Police To Add Robbery, Hurt For Extortion Charges In FIR Over Alleged 'Gunda Tax' Demand",
-      "summary": "The Calcutta High Court directed police to add robbery and hurt for extortion charges to an FIR involving a 'gunda tax' demand. Justice Anuj Singh pulled up police for leaving serious allegations uninvestigated.",
-      "why": "It prevents police selectivity in registering cognizable offenses and safeguards complainants' rights.",
+      "summary": "The Calcutta High Court directed police to add robbery and hurt for extortion charges to an FIR. Justice Anuj Singh pulled up police for leaving serious allegations uninvestigated in a 'gunda tax' case.",
+      "why": "It prevents police from selectively ignoring serious criminal allegations in an FIR.",
       "category": "High Courts",
       "sources": [
         {
@@ -148,17 +148,36 @@
     },
     {
       "id": "n-2026-12-06-12",
-      "headline": "Bombay High Court Restrains Meta From Deleting, Suspending Instagram Handle Of World Hindu Congress",
-      "summary": "The Bombay High Court restrained Meta from suspending or deleting the Instagram handle of the World Hindu Congress. Justice Arif S Doctor passed the interim order on a plea by the World Hindu Foundation.",
-      "why": "It protects digital organizing platforms and event communication channels from arbitrary social media takedowns.",
-      "category": "High Courts",
+      "headline": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "summary": "The IDF announced the killing of Hamas military wing head Nafiz Sabih in an overnight Gaza strike. The strike was conducted to remove the threat posed by him.",
+      "why": "It reports a major escalation in the ongoing Middle East conflict involving a top militant leader.",
+      "category": "World",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-meta-restrains-world-hindu-congress-event-instagram-videos-561344"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece"
         }
       ]
     }
   ],
+  "judgment": {
+    "title": "12th Dr. L.M. Singhvi Memorial Lecture (Speech by CJI Surya Kant)",
+    "court": "Supreme Court of India / Special Event",
+    "date": "2026-12-03",
+    "facts": "CJI Surya Kant spoke as the Chief Guest at the 12th Dr. L.M. Singhvi Memorial Lecture in New Delhi, where Professor Neal K. Katyal delivered the lecture on 'Constitutionalism in an Age of Power: Democracy, the Rule of Law and the Role of Courts.'",
+    "issue": "The scope of constitutionalism, democratic engagement, the boundaries of judicial review, and the nature of judicial independence.",
+    "holding": "The CJI observed that elections confer authority to be exercised within constitutional bounds, judicial independence belongs to litigants rather than judges as a privilege, and judicial review is a check on power rather than a substitute for governance.",
+    "why": "It outlines foundational judicial philosophy regarding the separation of powers and the role of courts in a democracy.",
+    "sources": [
+      {
+        "name": "LiveLaw",
+        "url": "https://www.livelaw.in/lawschool/news/mature-democracy-must-accommodate-differences-while-preserving-constitutional-order-cji-surya-kant-561377"
+      }
+    ]
+  },
   "items": []
 }
