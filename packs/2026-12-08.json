@@ -1,13 +1,78 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T02:26:47.800Z",
-  "generator": "ai",
+  "updated": "2026-12-08T05:45:58.248Z",
+  "generator": "rules",
   "brief": [
     {
       "id": "n-2026-12-08-1",
+      "headline": "Thiruparankundram Sikandar Dargah Moves Supreme Court Seeking Directions To Hold 'Urs'",
+      "summary": "The managing committee of the Sikandar Badushah Dargah on the top of the Thiruparankundram hill in Tamil Nadu has approached the Supreme Court seeking directions to ensure that the Urs can be...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/thiruparankundram-sikandar-dargah-moves-supreme-court-seeking-directions-to-hold-urs-561583"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-08-2",
+      "headline": "Supreme Court Issues Show-Cause Notices To Indore, Surat Civic Authorities Over Stray Dog Attacks",
+      "summary": "The Supreme Court on Tuesday issued show-cause notices to the Urban Development Department authorities and municipal corporations of Indore and Surat, asking why exemplary compensation should not be...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-issues-show-cause-notices-to-indore-surat-civic-authorities-over-stray-dog-attacks-561585"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-08-3",
+      "headline": "LiveLaw Supreme Court Criminal Law Digest: October 2026",
+      "summary": "Bail — Cancellation / Remand — Suppression of Material Facts — Forum Shopping — Parallel Remedies — Urgent Listing During High Court Vacation — Computation of Two-Week Notice Period Excluding...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/supreme-court-judgments-and-orders-monthly-criminal-law-digest-2026-561579"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-08-4",
+      "headline": "Property Inherited By Hindu Man Without Male Issues Isn't Ancestral; He Can Deal With It As Absolute Owner : Supreme Court",
+      "summary": "The Supreme Court has held that a transfer of property made by an issueless Hindu (having no class 1 heirs) cannot be challenged on the pretext that the said property was ancestral and therefore...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/property-inherited-by-hindu-man-without-male-issues-isnt-ancestral-he-can-deal-with-it-as-absolute-owner-supreme-court-561576"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-08-5",
+      "headline": "Supreme Court Stays Fresh Appointments Of District Government Pleaders In Kerala",
+      "summary": "The Supreme Court has restrained the Kerala Government from appointing Government Counsel across districts in the State, while allowing the fresh selection process started in August this year to go...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-stays-fresh-appointments-of-district-government-pleaders-in-kerala-561573"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-08-6",
       "headline": "S. 138 NI Act",
-      "summary": "The Supreme Court held on Monday that a cheque holder cannot unilaterally alter an expired cheque's date without the drawer's consent to revalidate it under Section 138 of the NI Act. The bench noted that a cheque must be presented within its three-month validity period, and stale instruments cannot be revived by…",
-      "why": "Clarifies that altering a stale cheque's date without consent invalidates S. 138 NI Act prosecution.",
+      "summary": "The Supreme Court on Monday (December 7) held that a cheque holder cannot unilaterally alter the date of an expired cheque without the drawer's consent to revalidate it and initiate prosecution under...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +82,10 @@
       ]
     },
     {
-      "id": "n-2026-12-08-2",
+      "id": "n-2026-12-08-7",
       "headline": "'Unsuccessful Party Can't Make Allegations Against Bench' : Supreme Court Chides Party For Comments Against Judges In Petition",
-      "summary": "The Supreme Court admonished a former judicial officer turned advocate for making allegations against a Karnataka High Court bench in an SLP. The bench accepted an unconditional apology, dropped suo motu contempt proceedings, and reduced costs from ₹5 lakh to ₹50,000.",
-      "why": "Warns practitioners against attacking judges in pleadings and underscores AoRs' duty to verify.",
+      "summary": "The Court also reminded the AoRs of their duty to verify the pleadings properly.",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +95,10 @@
       ]
     },
     {
-      "id": "n-2026-12-08-3",
+      "id": "n-2026-12-08-8",
       "headline": "'S 197 CrPC Sanction Only For Official Duties' : Supreme Court Allows Prosecution Of Cops In Woman Assault Case",
-      "summary": "The Supreme Court restored criminal proceedings against former SP Diganta Barah and ASP Indranil Barua of Dhubri, Assam. The case arises from allegations that a woman was assaulted, threatened, and illegally detained at a police station in December 2015.",
-      "why": "Defines the limits of Section 197 CrPC sanction, ruling it does not protect acts without official nexus.",
+      "summary": "The Supreme Court has restored criminal proceedings against former Superintendent of Police Diganta Barah and Additional Superintendent of Police Indranil Barua of Dhubri, Assam in a case arising...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -43,36 +108,10 @@
       ]
     },
     {
-      "id": "n-2026-12-08-4",
-      "headline": "Judicial Officer Aman Sharma's Death: Supreme Court Questions Delhi Police Over Slack In Investigation",
-      "summary": "The Supreme Court on Monday questioned Delhi Police over slack investigation into the death of Delhi Judicial Service officer Aman Sharma. The Court asked the agency to respond to questions by the amicus curiae and agreed to hear proceedings in-chamber.",
-      "why": "Highlights judicial scrutiny over police accountability and investigation delays in sensitive cases.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-judicial-officer-aman-sharma-death-suicide-matrimonial-pressure-delhi-police-questioned-for-not-being-prompt-need-for-fair-probe-561554"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-08-5",
-      "headline": "Supreme Court Refuses To Entertain Journalist Abhishek Upadhyay's PIL For Safeguards On Seizure Of Phone & Personal Devices",
-      "summary": "The Supreme Court declined to entertain journalist Abhishek Upadhyay's PIL seeking safeguards against the collection and use of digital personal data during investigations. The bench noted the issue can be raised in an appropriate case.",
-      "why": "Shows the court's stance on entertaining broad PILs regarding digital device seizure safeguards.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-journalist-abhishek-upadhyay-pil-for-safeguards-against-collection-of-digital-personal-data-during-investigation-dismissed-561509"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-08-6",
+      "id": "n-2026-12-08-9",
       "headline": "Supreme Court Issues Notice On MP Govt's Plea Against HC Verdict Striking Down OBC Quota Hike From 14% To 27%",
-      "summary": "The Supreme Court issued notice on the Madhya Pradesh government's plea challenging the High Court order that struck down the 2019 Act raising OBC quota from 14% to 27%. Notice was also issued on interim stay pleas by the State and other petitioners.",
-      "why": "Sets up high-stakes Supreme Court review on state reservation limits and OBC quota hikes.",
+      "summary": "The Supreme Court today(December 7) issued notice on the plea of the State of Madhya Pradesh challenging the Madhya Pradesh High Court's order striking down the MP Public Services (Reservation)...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -82,75 +121,36 @@
       ]
     },
     {
-      "id": "n-2026-12-08-7",
-      "headline": "Telephone Exchange Case : Supreme Court Sets Aside HC Order Allowing Dayanidhi Maran To Summon BSNL & CBI Officers As Court Witnesses",
-      "summary": "The Supreme Court set aside a Madras High Court order allowing Dayanidhi Maran to summon BSNL and CBI officers as court witnesses in the illegal telephone exchange case. The bench clarified that the accused may summon them as defense witnesses instead.",
-      "why": "Clarifies procedural rules regarding the summoning of witnesses by accused persons under the CrPC.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/telephone-exchange-case-supreme-court-sets-aside-hc-order-allowing-dayanidhi-maran-to-summon-bsnl-cbi-officers-as-court-witnesses-561409"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-08-8",
-      "headline": "LiveLaw High Courts Daily Highlights: December 07, 2026",
-      "summary": "The Madras High Court sought details of seven police officers who filed a closure report in the Veeramani POCSO case. It also observed that quashing POCSO cases based on settlements may legalise criminal acts.",
-      "why": "Reflects judicial caution against settling heinous POCSO cases and probing laxity in filing closure reports.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-07-2026-561568"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-08-9",
-      "headline": "DA Arrears: P&H High Court Gives Punjab Chief Secretary 'One Last Opportunity' To Reply To Contempt Notice, Directs Him To Appear",
-      "summary": "The Punjab and Haryana High Court gave Punjab Chief Secretary K.A.P. Sinha one last opportunity to file a reply in contempt proceedings over unpaid DA and DR arrears. The Court directed him to personally appear on December 21.",
-      "why": "Illustrates strict enforcement of court orders regarding employee arrears and state compliance.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-da-arrears-contempt-punjab-chief-secretary-one-last-opportunity-to-reply-to-show-cause-directs-him-to-appear-in-person-561540"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-08-10",
-      "headline": "Complaints Alleging Financial Irregularities In Kitex Garments Being Examined By National Stock Exchange: SEBI Tells Kerala High Court",
-      "summary": "The Kerala High Court disposed of a writ petition seeking a SEBI probe into financial irregularities at Kitex Garments. The Court recorded SEBI's submission that the National Stock Exchange is examining the complaints.",
-      "why": "Demonstrates court reliance on regulatory bodies and stock exchanges to handle financial complaints.",
+      "headline": "Allahabad High Court Stays Single Judge's Judgments Quashing PCS-2024 Final, PCS-2025 & APO-2025 Prelims Results",
+      "summary": "Allahabad HC stays orders setting aside PCS-2024 final, PCS-2025 Prelims and APO-2025 Prelims results",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-closes-probe-kitex-garments-financial-transactions-561537"
+          "url": "https://www.livelaw.in/top-stories/allahabad-hc-stays-uppsc-exam-results-orders-561468"
         }
       ]
     },
     {
       "id": "n-2026-12-08-11",
-      "headline": "Inability To Conceive Children Or Taking Up Higher Studies Without Husband's Permission Not Ground For Divorce: Telangana High Court",
-      "summary": "The Telangana High Court dismissed a husband's divorce appeal, ruling that a wife's inability to conceive is not cruelty. It also held that pursuing higher education without permission is not valid grounds for divorce.",
-      "why": "Sets precedent on marital cruelty standards and individual autonomy within Hindu marriage laws.",
+      "headline": "Calcutta High Court Restores Maintenance Order For Wife, Holds Strict Proof Of Marriage Not Required U/S 125 CrPC",
+      "summary": "The Calcutta High Court has restored a maintenance order granting ₹7,000 per month to a woman from her estranged husband, observing that strict proof of marriage is not required in proceedings under...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-taking-up-higher-studies-husband-permission-divorce-ground-561558"
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-restores-maintenance-order-for-wife-holds-strict-proof-of-marriage-not-required-us-125-crpc-561567"
         }
       ]
     },
     {
       "id": "n-2026-12-08-12",
       "headline": "Subway killing of Chinese chef sparks anger in New York and Beijing",
-      "summary": "Protests erupted in New York and Beijing after a deadly subway attack on a Chinese chef where three youths face charges. Beijing called for justice as community anger mounted over the incident.",
-      "why": "Demonstrates international diplomatic and public reactions to violent crime against foreign nationals abroad.",
+      "summary": "The boy, who was 12 at the time of the incident, is one of three youths charged over the attack, which sparked weekend protests in New York and a demand for punishment from Beijing",
+      "why": "International developments come up in GK rounds, interviews and treaty questions.",
       "category": "World",
       "sources": [
         {
@@ -164,20 +164,5 @@
       ]
     }
   ],
-  "judgment": {
-    "title": "Criminal proceedings against police officers in Dhubri woman assault case",
-    "court": "Supreme Court of India",
-    "date": "reported 2026-12-08",
-    "facts": "Criminal proceedings arose from allegations that a woman was assaulted, threatened, and illegally detained at a police station in Dhubri, Assam, in December 2015 by police officials including then-SP Diganta Barah and ASP Indranil Barua.",
-    "issue": "Whether Section 197 of the CrPC protects public servants from prosecution for acts lacking a reasonable nexus with their official duties.",
-    "holding": "The Supreme Court held that Section 197 CrPC protection must be carefully distinguished from immunity arising merely from holding public office, and it cannot shield acts with no nexus to official functions.",
-    "why": "Crucial ruling for litigators defining the precise scope and limits of statutory sanction protections for public servants.",
-    "sources": [
-      {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/top-stories/s-197-crpc-sanction-only-for-official-duties-supreme-court-allows-prosecution-of-cops-in-women-assault-case-561438"
-      }
-    ]
-  },
   "items": []
 }
