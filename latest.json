@@ -1,130 +1,95 @@
 {
-  "date": "2026-12-08",
-  "updated": "2026-12-08T12:01:54.226Z",
-  "generator": "rules",
+  "date": "2026-12-09",
+  "updated": "2026-12-08T19:40:27.953Z",
+  "generator": "ai",
   "brief": [
     {
-      "id": "n-2026-12-08-1",
-      "headline": "Ordinarily, Relief Relates Back To Date Of Filing Petition; Subsequent Law Cannot Affect Crystallised Rights : Supreme Court",
-      "summary": "The Supreme Court recently held that a subsequent legislation (Uttarakhand Retirement Benefit Act, 2018), could not affect the claim of employees for coverage under the old pension scheme, observing...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/supreme-court-subsequent-law-govern-rights-crystallised-before-enforced-561653"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-08-2",
-      "headline": "'What's This Banner Culture?': Supreme Court Disapproves UP Govt's Posters Naming CAA Protesters Accused Of Rioting",
-      "summary": "Even the accused have the right to reputation, the Court said. The State submitted that the banners were removed as per the High Court's 2020 order.",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/whats-this-banner-culture-supreme-court-disapproves-up-govts-posters-naming-caa-protesters-accused-of-rioting-561648"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-08-3",
-      "headline": "Can Contempt Notice Be Discharged Accepting Apology? Supreme Court To Decide In Case Against Nikhil Wagle, Sanjay Raut",
-      "summary": "The Supreme Court on Tuesday heard the criminal contempt petition filed by the Supreme Court Bar Association (SCBA) against journalist Nikhil Wagle and Shiv Sena (UBT) Rajya Sabha MP Sanjay Raut for...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/can-contempt-notice-be-discharged-accepting-apology-supreme-court-to-decide-in-case-against-nikhil-wagle-sanjay-raut-561643"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-08-4",
-      "headline": "Zubeen Garg Death : Supreme Court Refuses Bail To Event Organiser Shyam Kanu Mahanta & Manager",
-      "summary": "The Supreme Court today(December 8) dismissed the bail pleas of Shyam Kanu Mahanta(event organiser) and Siddharth Sharma(manager), accused persons in the alleged murder and cheating case in connection...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/zubeen-garg-death-supreme-court-refuses-bail-to-event-organiser-shyam-kanu-mahanta-manager-561613"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-08-5",
-      "headline": "Thiruparankundram Sikandar Dargah Moves Supreme Court Seeking Directions To Hold 'Urs'",
-      "summary": "The managing committee of the Sikandar Badusha Dargah on the top of the Thiruparankundram hill in Tamil Nadu has approached the Supreme Court seeking directions to ensure that the annual Urs can be...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/thiruparankundram-sikandar-dargah-moves-supreme-court-seeking-directions-to-hold-urs-561583"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-08-6",
-      "headline": "CEC appointment case: Supreme Court rejects plea to recall split verdict over Justice SC Sharma's alleged conflict of interest",
-      "summary": "The Supreme Court on Tuesday refused to examine an application alleging that Justice Satish Chandra Sharma (now retired) failed to disclose a conflict of interest before he passed an order in September on petitions chall",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "id": "n-2026-12-09-1",
+      "headline": "Non-disclosure of criminal history cannot be a rigid ground to deny bail: Supreme Court",
+      "summary": "The Supreme Court held on Monday that failing to disclose criminal history cannot be a rigid rule to deny bail. Justices Ujjal Bhuyan and Atul S Chandurkar noted that accused persons rely on family or pairokars, and courts must weigh all factors.",
+      "why": "It protects undertrials from losing bail on technical grounds due to non-disclosure of criminal records.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/cec-appointment-case-supreme-court-rejects-plea-to-recall-split-verdict-over-justice-sc-sharmas-alleged-conflict-of-interest"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-08-7",
-      "headline": "Supreme Court issues notice to Centre, Manipur on plea by Meitei organisations against highway blockades, extortion",
-      "summary": "The Supreme Court on Tuesday issued notice to the Central and Manipur governments on a public interest litigation (PIL) seeking directions to prevent highway blockades, economic extortion and restrictions on the movement",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
-      "sources": [
+          "url": "https://www.barandbench.com/news/litigation/non-disclosure-of-criminal-history-cannot-be-a-rigid-ground-to-deny-bail-supreme-court"
+        },
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/supreme-court-issues-notice-to-centre-manipur-on-plea-by-meitei-organisations-against-highway-blockades-extortion"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/accused-who-otherwise-deserves-bail-cant-be-denied-it-for-non-disclosure-of-criminal-antecedents-supreme-court-561687"
         }
       ]
     },
     {
-      "id": "n-2026-12-08-8",
-      "headline": "Aravalli mining: Supreme Court grants relief to Uranium Corporation, rules out similar benefit to private players",
-      "summary": "The Supreme Court on Tuesday extended the validity of the terms of reference (ToR) for Uranium Corporation of India Limited (UCIL)'s proposed mining operations in the Aravalli region [ In Re: Definition of Aravalli Hills",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/aravalli-mining-supreme-court-grants-relief-to-uranium-corporation-rules-out-similar-benefit-to-private-players"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-08-9",
-      "headline": "Supreme Court Upholds Reinstatement Of IAS Officer Who Emptied Delhi Stadium To Walk Her Dog",
-      "summary": "The Court however allowed the Government to resume departmental proceedings, reviving the chargesheet.",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "id": "n-2026-12-09-2",
+      "headline": "'Undertrial In Custody For Over 13 Years!' : CJI Expresses Surprise, Agrees To List Bail Plea",
+      "summary": "CJI Surya Kant expressed surprise on learning that an undertrial murder-accused has been in custody for over 13 years and 9 months. The Supreme Court agreed to list the fresh bail plea on Friday.",
+      "why": "Highlights judicial scrutiny over prolonged undertrial incarceration violating personal liberty.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-ias-officer-rinku-dhugga-reinstatement-dog-walking-thyagaraj-stadium-chargesheet-revived-compulsory-retirement-561628"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-undertrial-murder-accused-moves-sc-seeking-bail-custody-of-over-13-years-9-months-cji-asks-how-can-that-be-561698"
         }
       ]
     },
     {
-      "id": "n-2026-12-08-10",
+      "id": "n-2026-12-09-3",
+      "headline": "Banke Bihari Temple 'Misused And Abused' By Goswamis In Past; Pilgrims Harassed: CJI Surya Kant",
+      "summary": "A Supreme Court bench led by CJI Surya Kant made strong remarks on Tuesday against hereditary priests (Goswamis) of Vrindavan's Banke Bihari Temple. The Court noted their past abuse and misuse of the temple and harassment of pilgrims.",
+      "why": "Sheds light on judicial intervention into the administration and mismanagement of major religious shrines.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-banke-bihari-temple-management-goswamis-abuse-misuse-harassment-of-pilgrims-cji-surya-kant-561679"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-09-4",
+      "headline": "DNA Evidence Alone Cannot Sustain Conviction Without Corroboration, Supreme Court Acquits Man In Child Rape-Murder Case",
+      "summary": "The Supreme Court acquitted a man of child sexual assault and murder on Tuesday, finding that DNA evidence alone cannot sustain a conviction without corroboration. Justices Aravind Kumar and Vipul M. Pancholi noted plausible evidence tampering.",
+      "why": "Clarifies the legal evidentiary value of DNA reports and circumstantial evidence in criminal trials.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/dna-evidence-alone-cannot-sustain-conviction-without-corroboration-supreme-court-acquits-man-in-child-rape-murder-case-561685"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-09-5",
+      "headline": "Supreme Court Replaces Arbitration Panel Headed By Ex-SC Judge With Sole Arbitrator In HCL-Rajasthan DISCOMs Dispute",
+      "summary": "The Supreme Court replaced a three-member arbitration panel with former SC judge Justice G.S. Singhvi as the sole arbitrator in a dispute between HCL Infosystems and Rajasthan power discoms.",
+      "why": "Guides commercial litigants on tribunal restructuring and time-bound resumption of final arguments.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/arbitration-cases/supreme-court-replaces-arbitration-panel-headed-by-ex-sc-judge-with-sole-arbitrator-in-hcl-rajasthan-discoms-dispute-561683"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-09-6",
+      "headline": "'Grant Of Monetary Compensation Not Sufficient' : Supreme Court Grants Pension Benefits To Wrongfully Terminated Employee",
+      "summary": "The Supreme Court held that an employee whose termination was found illegal cannot be denied consequential pensionary benefits just because they accepted monetary compensation instead of backwages.",
+      "why": "Ensures wrongfully terminated employees retain statutory pension rights despite receiving alternate monetary relief.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/grant-of-monetary-compensation-not-sufficient-supreme-court-grants-pension-benefits-to-wrongfully-terminated-employee-561681"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-09-7",
       "headline": "Supreme Court 5-Judge Bench To Hear CEC Act Challenge In January, Closes Application Seeking Recall Of Reference Order",
-      "summary": "A Constitution Bench of the Supreme Court on Tuesday closed the application seeking the recall of the September 2026 verdict which referred the petitions challenging the law governing the appointments...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "A Supreme Court Constitution Bench on Tuesday closed an application seeking to recall the September 2026 reference verdict. The bench set the CEC Act challenge for hearing on merits in January.",
+      "why": "Sets the stage for a constitutional review of the law governing election commissioner appointments.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -134,35 +99,85 @@
       ]
     },
     {
-      "id": "n-2026-12-08-11",
-      "headline": "Thyagaraj stadium dog walking incident: Supreme Court upholds reinstatement of Rinku Dhugga IAS",
-      "summary": "The Supreme Court on Tuesday questioned the Central government's decision to compulsorily retire Indian Administrative Service (IAS) officer Rinku Dhugga who had allegedly forced athletes to vacate the Thyagaraj stadium ",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "id": "n-2026-12-09-8",
+      "headline": "'What's This Banner Culture?': Supreme Court Disapproves UP Govt's Posters Naming CAA Protesters Accused Of Rioting",
+      "summary": "The Supreme Court disposed of the UP government's petition against a 2000/2020 High Court order removing roadside hoardings of anti-CAA protest accused. The bench emphasized that accused persons have a right to reputation.",
+      "why": "Reaffirms the fundamental right to reputation for accused individuals against public shaming by states.",
       "category": "Supreme Court",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/thyagaraj-stadium-dog-walking-incident-supreme-court-upholds-reinstatement-of-rinku-dhugga-ias"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/whats-this-banner-culture-supreme-court-disapproves-up-govts-posters-naming-caa-protesters-accused-of-rioting-561648"
         }
       ]
     },
     {
-      "id": "n-2026-12-08-12",
-      "headline": "Stay On National Herald Case Trial Against Sonia Gandhi, Rahul Gandhi Vacated As Subramanian Swamy Withdraws Plea In Delhi HC",
-      "summary": "The trial court proceedings in the National Herald case, in which Congress leaders Rahul Gandhi and Sonia Gandhi are accused, will resume after the Delhi High Court on Tuesday effectively lifted the stay imposed by it in",
+      "id": "n-2026-12-09-9",
+      "headline": "Ordinarily, Relief Relates Back To Date Of Filing Petition; Subsequent Law Cannot Affect Crystallised Rights : Supreme Court",
+      "summary": "The Supreme Court held that a subsequent law, the Uttarakhand Retirement Benefit Act of 2018, cannot affect the claim of employees for old pension benefits. Justices Dipankar Datta and Sheel Nagu ruled that crystallised rights remain safe.",
+      "why": "Protects employee pension rights from being undermined by retrospective or subsequent legislations.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/supreme-court-subsequent-law-govern-rights-crystallised-before-enforced-561653"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-09-10",
+      "headline": "Can Contempt Notice Be Discharged Accepting Apology? Supreme Court To Decide In Case Against Nikhil Wagle, Sanjay Raut",
+      "summary": "The Supreme Court heard a criminal contempt petition by the SCBA against journalist Nikhil Wagle and MP Sanjay Raut on Tuesday for remarks targeting the CJI. The bench posted the matter for further hearing on January 12.",
+      "why": "Addresses the legal boundaries of free speech versus criminal contempt of court by public figures.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/can-contempt-notice-be-discharged-accepting-apology-supreme-court-to-decide-in-case-against-nikhil-wagle-sanjay-raut-561643"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-09-11",
+      "headline": "Stray Dog Attacks : Supreme Court Notes Ex-HC Judge Paralysed After Dogs' Bite; Issues Show-Cause Notices To Indore, Surat Civic Bodies",
+      "summary": "The Supreme Court issued show-cause notices to municipal authorities of Indore and Surat on Tuesday regarding stray dog attacks. The bench noted an incident where an ex-HC judge was paralysed and citizens faced severe bites.",
+      "why": "Holds civic bodies accountable for public safety failures concerning stray animal menace.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-issues-show-cause-notices-to-indore-surat-civic-authorities-over-stray-dog-attacks-561585"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-09-12",
+      "headline": "LiveLaw High Courts Daily Highlights: December 08, 2026",
+      "summary": "Prior Redetermination No Bar To Seeking Further Enhancement Of Land Acquisition Compensation Based On Appellate Court's Award: AP High Court'She Did No Wrong, Doesn't Deserve Punishment': Delhi High...",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/stay-on-national-herald-case-trial-against-sonia-gandhi-rahul-gandhi-vacated-as-subramanian-swamy-withdraws-plea-in-delhi-hc-561631"
-        },
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/trial-in-national-herald-case-to-resume-as-subramanian-swamy-withdraws-appeal-in-delhi-high-court"
+          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-08-2026-561703"
         }
       ]
     }
   ],
+  "judgment": {
+    "title": "Child Rape-Murder Case Acquittal",
+    "court": "Supreme Court of India",
+    "date": "2026-12-08",
+    "facts": "An appellant was convicted of sexual assault and minor murder based entirely on circumstantial and DNA evidence. Discrepancies existed regarding multiple collections and forwarding of the appellant's blood samples, indicating plausible tampering.",
+    "issue": "Whether a conviction for a heinous crime can be sustained solely on DNA evidence without corroborative evidence and when the chain of circumstantial evidence is broken.",
+    "holding": "The Supreme Court held that DNA reports are merely opinion evidence serving primarily to corroborate other substantive evidence rather than sustain a conviction on their own. Finding the chain of circumstances broken, the Court acquitted the appellant, giving him the benefit of doubt.",
+    "why": "Reiterates foundational criminal jurisprudence that suspicion cannot replace legal proof and circumstantial chains must be unbroken.",
+    "sources": [
+      {
+        "name": "LiveLaw",
+        "url": "https://www.livelaw.in/supreme-court/dna-evidence-alone-cannot-sustain-conviction-without-corroboration-supreme-court-acquits-man-in-child-rape-murder-case-561685"
+      }
+    ]
+  },
   "items": []
 }
