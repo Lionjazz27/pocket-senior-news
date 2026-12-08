@@ -1,30 +1,13 @@
 {
   "date": "2026-12-09",
-  "updated": "2026-12-08T19:40:27.953Z",
+  "updated": "2026-12-08T23:42:53.284Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-09-1",
-      "headline": "Non-disclosure of criminal history cannot be a rigid ground to deny bail: Supreme Court",
-      "summary": "The Supreme Court held on Monday that failing to disclose criminal history cannot be a rigid rule to deny bail. Justices Ujjal Bhuyan and Atul S Chandurkar noted that accused persons rely on family or pairokars, and courts must weigh all factors.",
-      "why": "It protects undertrials from losing bail on technical grounds due to non-disclosure of criminal records.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/non-disclosure-of-criminal-history-cannot-be-a-rigid-ground-to-deny-bail-supreme-court"
-        },
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/accused-who-otherwise-deserves-bail-cant-be-denied-it-for-non-disclosure-of-criminal-antecedents-supreme-court-561687"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-09-2",
       "headline": "'Undertrial In Custody For Over 13 Years!' : CJI Expresses Surprise, Agrees To List Bail Plea",
-      "summary": "CJI Surya Kant expressed surprise on learning that an undertrial murder-accused has been in custody for over 13 years and 9 months. The Supreme Court agreed to list the fresh bail plea on Friday.",
-      "why": "Highlights judicial scrutiny over prolonged undertrial incarceration violating personal liberty.",
+      "summary": "CJI Surya Kant expressed surprise after a murder-accused undertrial stated he had been in custody for 13 years and 9 months. The petitioner sought an urgent listing for a fresh bail plea before the Supreme Court. The CJI directed the matter to be listed on Friday.",
+      "why": "It highlights judicial concern over prolonged undertrial detention and delays in deciding bail matters.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -34,10 +17,10 @@
       ]
     },
     {
-      "id": "n-2026-12-09-3",
+      "id": "n-2026-12-09-2",
       "headline": "Banke Bihari Temple 'Misused And Abused' By Goswamis In Past; Pilgrims Harassed: CJI Surya Kant",
-      "summary": "A Supreme Court bench led by CJI Surya Kant made strong remarks on Tuesday against hereditary priests (Goswamis) of Vrindavan's Banke Bihari Temple. The Court noted their past abuse and misuse of the temple and harassment of pilgrims.",
-      "why": "Sheds light on judicial intervention into the administration and mismanagement of major religious shrines.",
+      "summary": "A Supreme Court bench led by CJI Surya Kant made strong observations against the hereditary priests of Vrindavan's Banke Bihari Temple. The Court remarked that their past abuse of the temple and harassment of devotees led to the current administrative issues.",
+      "why": "It shows judicial scrutiny over hereditary priests and administration in historical places of worship.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -47,10 +30,23 @@
       ]
     },
     {
+      "id": "n-2026-12-09-3",
+      "headline": "Accused Who Otherwise Deserves Bail Can't Be Denied It For Non-Disclosure Of Criminal Antecedents : Supreme Court",
+      "summary": "The Supreme Court held that non-disclosure of criminal antecedents cannot be mechanically applied to deny bail to an accused. The Court noted that an otherwise deserving accused should not be denied bail if a satisfactory explanation for the omission is offered.",
+      "why": "Litigators can argue that an omission of past criminal antecedents does not automatically defeat a bail plea if properly explained.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/accused-who-otherwise-deserves-bail-cant-be-denied-it-for-non-disclosure-of-criminal-antecedents-supreme-court-561687"
+        }
+      ]
+    },
+    {
       "id": "n-2026-12-09-4",
       "headline": "DNA Evidence Alone Cannot Sustain Conviction Without Corroboration, Supreme Court Acquits Man In Child Rape-Murder Case",
-      "summary": "The Supreme Court acquitted a man of child sexual assault and murder on Tuesday, finding that DNA evidence alone cannot sustain a conviction without corroboration. Justices Aravind Kumar and Vipul M. Pancholi noted plausible evidence tampering.",
-      "why": "Clarifies the legal evidentiary value of DNA reports and circumstantial evidence in criminal trials.",
+      "summary": "The Supreme Court acquitted a man accused of raping and murdering a minor child on Tuesday (December 8). A bench of Justice Aravind Kumar and Justice Vipul M. Pancholi held that conviction cannot be based entirely on DNA evidence without corroborating proof.",
+      "why": "Litigators must note that DNA reports are opinion evidence requiring proof of sampling integrity and substantive corroboration.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -62,8 +58,8 @@
     {
       "id": "n-2026-12-09-5",
       "headline": "Supreme Court Replaces Arbitration Panel Headed By Ex-SC Judge With Sole Arbitrator In HCL-Rajasthan DISCOMs Dispute",
-      "summary": "The Supreme Court replaced a three-member arbitration panel with former SC judge Justice G.S. Singhvi as the sole arbitrator in a dispute between HCL Infosystems and Rajasthan power discoms.",
-      "why": "Guides commercial litigants on tribunal restructuring and time-bound resumption of final arguments.",
+      "summary": "The Supreme Court appointed former judge Justice G.S. Singhvi as sole arbitrator in the dispute between HCL Infosystems and three Rajasthan power distribution companies. The bench replaced a previous three-member arbitral tribunal and ordered final arguments to resume.",
+      "why": "Demonstrates the Supreme Court's power to substitute an arbitral tribunal with a sole arbitrator to conclude pending arbitrations.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -75,8 +71,8 @@
     {
       "id": "n-2026-12-09-6",
       "headline": "'Grant Of Monetary Compensation Not Sufficient' : Supreme Court Grants Pension Benefits To Wrongfully Terminated Employee",
-      "summary": "The Supreme Court held that an employee whose termination was found illegal cannot be denied consequential pensionary benefits just because they accepted monetary compensation instead of backwages.",
-      "why": "Ensures wrongfully terminated employees retain statutory pension rights despite receiving alternate monetary relief.",
+      "summary": "The Supreme Court held that an illegally terminated employee cannot be denied pensionary benefits merely for accepting monetary compensation instead of backwages. The bench ruled on a plea by an employee wrongfully dismissed without any disciplinary inquiry.",
+      "why": "Confirms that accepting monetary relief in lieu of backwages does not forfeit an illegally terminated employee's pension rights.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -88,8 +84,8 @@
     {
       "id": "n-2026-12-09-7",
       "headline": "Supreme Court 5-Judge Bench To Hear CEC Act Challenge In January, Closes Application Seeking Recall Of Reference Order",
-      "summary": "A Supreme Court Constitution Bench on Tuesday closed an application seeking to recall the September 2026 reference verdict. The bench set the CEC Act challenge for hearing on merits in January.",
-      "why": "Sets the stage for a constitutional review of the law governing election commissioner appointments.",
+      "summary": "A Supreme Court Constitution Bench on Tuesday closed an application seeking recall of an order referring challenges against the election commissioners' appointment law. The bench scheduled the challenge to the 2023 CEC Act for a hearing on merits in January.",
+      "why": "Signals upcoming constitutional adjudication on the statutory mechanism for appointing the Chief Election Commissioner and Election Commissioners.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -101,8 +97,8 @@
     {
       "id": "n-2026-12-09-8",
       "headline": "'What's This Banner Culture?': Supreme Court Disapproves UP Govt's Posters Naming CAA Protesters Accused Of Rioting",
-      "summary": "The Supreme Court disposed of the UP government's petition against a 2000/2020 High Court order removing roadside hoardings of anti-CAA protest accused. The bench emphasized that accused persons have a right to reputation.",
-      "why": "Reaffirms the fundamental right to reputation for accused individuals against public shaming by states.",
+      "summary": "The Supreme Court disposed of Uttar Pradesh's plea against an order to remove hoardings of anti-CAA protest accused on Tuesday. A bench led by Justice BV Nagarathna stated that even accused persons have a right to reputation after the state confirmed the banners were removed.",
+      "why": "Affirms that accused persons retain a right to reputation, restraining public shaming through roadside banners by state authorities.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -114,8 +110,8 @@
     {
       "id": "n-2026-12-09-9",
       "headline": "Ordinarily, Relief Relates Back To Date Of Filing Petition; Subsequent Law Cannot Affect Crystallised Rights : Supreme Court",
-      "summary": "The Supreme Court held that a subsequent law, the Uttarakhand Retirement Benefit Act of 2018, cannot affect the claim of employees for old pension benefits. Justices Dipankar Datta and Sheel Nagu ruled that crystallised rights remain safe.",
-      "why": "Protects employee pension rights from being undermined by retrospective or subsequent legislations.",
+      "summary": "The Supreme Court held that subsequent legislation cannot affect the crystallised rights of employees seeking coverage under an old pension scheme. Justices Dipankar Datta and Sheel Nagu stated that relief ordinarily relates back to the filing date of a writ petition.",
+      "why": "Establishes that new laws cannot retrospectively defeat rights that already crystallised prior to their enactment.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -127,8 +123,8 @@
     {
       "id": "n-2026-12-09-10",
       "headline": "Can Contempt Notice Be Discharged Accepting Apology? Supreme Court To Decide In Case Against Nikhil Wagle, Sanjay Raut",
-      "summary": "The Supreme Court heard a criminal contempt petition by the SCBA against journalist Nikhil Wagle and MP Sanjay Raut on Tuesday for remarks targeting the CJI. The bench posted the matter for further hearing on January 12.",
-      "why": "Addresses the legal boundaries of free speech versus criminal contempt of court by public figures.",
+      "summary": "The Supreme Court heard a criminal contempt petition against journalist Nikhil Wagle and MP Sanjay Raut for remarks against CJI Surya Kant and the judiciary. A bench of Justices Aravind Kumar and Vipul M. Pancholi scheduled the next hearing for January 12.",
+      "why": "Highlights the court's procedural approach in handling criminal contempt proceedings arising from public criticism of judges.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -139,9 +135,22 @@
     },
     {
       "id": "n-2026-12-09-11",
+      "headline": "Zubeen Garg Death : Supreme Court Refuses Bail To Event Organiser Shyam Kanu Mahanta & Manager",
+      "summary": "The Supreme Court on Tuesday (December 8) dismissed the bail pleas of two accused in the alleged murder and cheating case concerning singer Zubeen Garg. The bench granted them liberty to approach the Trial Court if the trial does not conclude within six months.",
+      "why": "Shows that courts may refuse bail while granting liberty to reapply if the trial fails to conclude within a stipulated timeframe.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/zubeen-garg-death-supreme-court-refuses-bail-to-event-organiser-shyam-kanu-mahanta-manager-561613"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-09-12",
       "headline": "Stray Dog Attacks : Supreme Court Notes Ex-HC Judge Paralysed After Dogs' Bite; Issues Show-Cause Notices To Indore, Surat Civic Bodies",
-      "summary": "The Supreme Court issued show-cause notices to municipal authorities of Indore and Surat on Tuesday regarding stray dog attacks. The bench noted an incident where an ex-HC judge was paralysed and citizens faced severe bites.",
-      "why": "Holds civic bodies accountable for public safety failures concerning stray animal menace.",
+      "summary": "The Supreme Court on Tuesday issued show-cause notices to municipal bodies in Indore and Surat over failures to prevent stray dog attacks. A three-judge bench asked why exemplary compensation should not be imposed after noting severe dog bite incidents in both cities.",
+      "why": "Shows that civic authorities face direct judicial accountability and potential financial penalties for failing to manage stray dog attacks.",
       "category": "High Courts",
       "sources": [
         {
@@ -149,29 +158,16 @@
           "url": "https://www.livelaw.in/top-stories/supreme-court-issues-show-cause-notices-to-indore-surat-civic-authorities-over-stray-dog-attacks-561585"
         }
       ]
-    },
-    {
-      "id": "n-2026-12-09-12",
-      "headline": "LiveLaw High Courts Daily Highlights: December 08, 2026",
-      "summary": "Prior Redetermination No Bar To Seeking Further Enhancement Of Land Acquisition Compensation Based On Appellate Court's Award: AP High Court'She Did No Wrong, Doesn't Deserve Punishment': Delhi High...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-08-2026-561703"
-        }
-      ]
     }
   ],
   "judgment": {
-    "title": "Child Rape-Murder Case Acquittal",
-    "court": "Supreme Court of India",
-    "date": "2026-12-08",
-    "facts": "An appellant was convicted of sexual assault and minor murder based entirely on circumstantial and DNA evidence. Discrepancies existed regarding multiple collections and forwarding of the appellant's blood samples, indicating plausible tampering.",
-    "issue": "Whether a conviction for a heinous crime can be sustained solely on DNA evidence without corroborative evidence and when the chain of circumstantial evidence is broken.",
-    "holding": "The Supreme Court held that DNA reports are merely opinion evidence serving primarily to corroborate other substantive evidence rather than sustain a conviction on their own. Finding the chain of circumstances broken, the Court acquitted the appellant, giving him the benefit of doubt.",
-    "why": "Reiterates foundational criminal jurisprudence that suspicion cannot replace legal proof and circumstantial chains must be unbroken.",
+    "title": "State Conviction Based on Uncorroborated DNA Evidence Set Aside",
+    "court": "Supreme Court",
+    "date": "reported 2026-12-09",
+    "facts": "A man was convicted for the sexual assault and murder of an 8-year-old child based on circumstantial evidence and DNA reports. There were discrepancies regarding the multiple collections and forwarding of the appellant's blood samples, pointing to plausible tampering with the DNA evidence.",
+    "issue": "Whether a criminal conviction based entirely on circumstantial evidence can be sustained solely on DNA reports without any corroborative evidence.",
+    "holding": "The Supreme Court held that DNA reports are merely opinion evidence that primarily serve to corroborate substantive evidence rather than sustain a conviction alone. Because the prosecution's chain of circumstantial evidence was broken at multiple points and tampering was plausible, the guilt was not proved beyond reasonable doubt, entitling the appellant to acquittal.",
+    "why": "The judgment establishes that DNA evidence is opinion evidence requiring proof of sampling integrity and cannot solely sustain a conviction without corroboration.",
     "sources": [
       {
         "name": "LiveLaw",
