@@ -1,13 +1,39 @@
 {
-  "date": "2026-12-09",
-  "updated": "2026-12-09T13:08:21.900Z",
+  "date": "2026-12-10",
+  "updated": "2026-12-09T22:39:06.337Z",
   "generator": "ai",
   "brief": [
     {
-      "id": "n-2026-12-09-1",
+      "id": "n-2026-12-10-1",
+      "headline": "Supreme Court Upholds Setting Aside Election Of MP Congress MLA Over Non-Disclosure Of Criminal Case; BJP Candidate Declared Elected",
+      "summary": "The Supreme Court upheld a Madhya Pradesh High Court ruling setting aside Congress MLA Mukesh Malhotra’s election from Vijaypur for concealing pending criminal cases in his affidavit. A bench of Justices J.B. Pardiwala and K. Vinod Chandran affirmed BJP candidate Ramniwas Rawat as elected.",
+      "why": "It affirms that concealing pending criminal cases in election affidavits constitutes undue influence and a corrupt practice that can void an election victory.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/supreme-court-upholds-setting-aside-election-of-mp-congress-mla-over-non-disclosure-of-criminal-case-bjp-candidate-declared-elected-561768"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-10-2",
+      "headline": "Candidates Must Disclose Every Conviction In Election Nomination, Irrespective Of Sentence : Supreme Court",
+      "summary": "The Supreme Court ruled that candidates must disclose every conviction in their election nomination papers, regardless of the sentence awarded. A bench of Justices J.B. Pardiwala and K. Vinod Chandran held that candidates must also disclose all pending criminal cases and charges framed.",
+      "why": "It establishes that voters have a right to know a candidate's conduct, making disclosure of all convictions and framed charges mandatory under election law.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/candidates-must-disclose-every-conviction-in-election-nomination-irrespective-of-sentence-supreme-court-561868"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-10-3",
       "headline": "Aravalli Mining: Supreme Court Allows Uranium Corporation To Pursue Environmental Clearance, Says No Similar Benefit To Private Players",
-      "summary": "The Supreme Court extended the Terms of Reference for M/s Uranium Corporation of India Ltd to pursue environmental clearance for its proposed uranium mining project in the Aravalli matter. A bench led by CJI Surya Kant stated that private players will not get similar benefits.",
-      "why": "It clarifies the court's strict stance on mining while carving out exceptions in national interest for public bodies.",
+      "summary": "The Supreme Court extended the Terms of Reference for Uranium Corporation of India Ltd to pursue environmental clearance for a uranium mining project in the Aravallis. A CJI-led bench heard ASG SV Raju and clarified that no similar benefit will be granted to private players.",
+      "why": "It distinguishes public sector projects from private entities when granting extensions for environmental clearance procedures in sensitive mining regions.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +43,10 @@
       ]
     },
     {
-      "id": "n-2026-12-09-2",
+      "id": "n-2026-12-10-4",
       "headline": "Digital Arrest Scams",
-      "summary": "The Supreme Court directed banks to comply with orders from competent courts to refund frozen or lien-marked amounts within 48 hours of communication. Failure to do so will attract an 8 percent annual interest rate, ruled a bench of Justices Joymalya Bagchi and V Mohana.",
-      "why": "It sets a strict timeline and financial penalty for banks delaying the release of funds in digital arrest fraud cases.",
+      "summary": "In a suo motu case on digital arrest scams, the Supreme Court ordered banks to comply with court directives to refund frozen or lien-marked amounts within 48 hours of communication. A bench of Justices Joymalya Bagchi and V. Mohana ruled that delays will attract 8% annual interest.",
+      "why": "It enforces strict accountability on banks to swiftly return frozen funds to fraud victims or face statutory interest penalties for non-compliance.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +56,10 @@
       ]
     },
     {
-      "id": "n-2026-12-09-3",
+      "id": "n-2026-12-10-5",
       "headline": "Supreme Court To Hear Pleas Challenging Marital Rape Exception In January",
-      "summary": "The Supreme Court posted the pleas challenging the marital rape exception under Section 375 IPC for hearing on January 12-13. A bench led by CJI Surya Kant scheduled the matter following a mention by Senior Advocate Indira Jaising.",
-      "why": "It sets the timeline for hearing a constitutional challenge to an important penal law exception.",
+      "summary": "The Supreme Court scheduled pleas challenging the marital rape exception under Section 375 IPC (Section 63 BNS) for physical hearing on January 12-13. A bench led by CJI Surya Kant listed the matter after Senior Advocate Indira Jaising mentioned that it might not reach its turn.",
+      "why": "It advances the substantive constitutional determination on whether the statutory marital rape exception violates fundamental criminal law protections.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -43,10 +69,10 @@
       ]
     },
     {
-      "id": "n-2026-12-09-4",
+      "id": "n-2026-12-10-6",
       "headline": "Removing Stray Cattle From Highways Part Of NHAI's Obligation To Ensure Safe Movement : Supreme Court",
-      "summary": "The Supreme Court observed that the National Highways Authority of India must handle and relocate stray animals on highways to ensure safe traffic movement. A bench of Justices Vikram Nath, Sandeep Mehta, and V Mohana noted this is part of its corporate social responsibility.",
-      "why": "It defines animal relocation on national highways as a core obligation and CSR duty for the NHAI.",
+      "summary": "The Supreme Court observed that the National Highways Authority of India is obligated to relocate stray cattle and animals to ensure safe traffic flow on highways. A three-judge bench noted that this task forms an integral part of NHAI's corporate social responsibility to the public.",
+      "why": "It places legal and social responsibility on highway authorities to clear stray animals and guarantee unobstructed movement for road users.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -56,10 +82,10 @@
       ]
     },
     {
-      "id": "n-2026-12-09-5",
+      "id": "n-2026-12-10-7",
       "headline": "LiveLaw Supreme Court Monthly Digest: October 2026",
-      "summary": "LiveLaw published its Supreme Court Monthly Digest for October 2026 covering various judgments from 2026 LiveLaw (SC) 1005 to 1114. The digest includes administrative law topics such as the institutionalisation of Fee Fixation Committees.",
-      "why": "It provides legal practitioners and students with a structured monthly summary of key Supreme Court rulings.",
+      "summary": "LiveLaw released its Supreme Court Monthly Digest for October 2026, covering citations 2026 LiveLaw (SC) 1005 to 1114. The digest highlights decisions on administrative law, the judicial review of fee fixation committees, and regulatory balancing of student interests.",
+      "why": "It provides litigators with a consolidated legal index of Supreme Court precedents on administrative law and educational fee regulations.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -69,10 +95,10 @@
       ]
     },
     {
-      "id": "n-2026-12-09-6",
+      "id": "n-2026-12-10-8",
       "headline": "Karnataka SEC Moves Supreme Court Seeking Extension Of Bengaluru Civic Body Election Deadline",
-      "summary": "The Karnataka State Election Commission moved the Supreme Court seeking an extension to hold Bengaluru Municipal Elections. The SEC stated the Election Commission of India has not supplied the fresh electoral list after the Special Intensive Revision.",
-      "why": "It highlights procedural hurdles in local body elections caused by delays in electoral roll revisions.",
+      "summary": "The Karnataka State Election Commission moved the Supreme Court seeking more time to conduct Bengaluru municipal elections. The SEC mentioned before CJI Surya Kant's bench that it needs an extension because the Election Commission of India has not supplied the post-SIR electoral roll.",
+      "why": "It highlights procedural conflicts between election bodies over voter lists that delay constitutionally required municipal elections.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -82,10 +108,10 @@
       ]
     },
     {
-      "id": "n-2026-12-09-7",
+      "id": "n-2026-12-10-9",
       "headline": "EWS Reservation Before Supreme Court",
-      "summary": "The Supreme Court is revisiting its Janhit Abhiyan judgment in an appeal from Bihar. The Court is examining whether a candidate eligible for SC, ST, or OBC reservation can also claim the 10 percent EWS quota.",
-      "why": "It addresses the intersection of multiple reservation categories and the allocation of EWS seats.",
+      "summary": "The Supreme Court is hearing an appeal from Bihar on whether candidates entitled to SC, ST, or OBC reservation can also claim the 10% EWS quota. The Court is revisiting its earlier judgment in Janhit Abhiyan to determine which pool of seats the EWS quota is drawn from.",
+      "why": "The decision will clarify how the 10% EWS quota intersects with existing caste-based reservations in public selections.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -95,10 +121,10 @@
       ]
     },
     {
-      "id": "n-2026-12-09-8",
+      "id": "n-2026-12-10-10",
       "headline": "Sri Devarajaswamy Temple Case : Mediation Between Thengalais & Vadakalais Fails, Supreme Court To Hear On Merits",
-      "summary": "The Supreme Court was informed that mediation between the Thengalais and Vadakalais sects regarding prayer methods at Sri Devarajaswamy Temple has failed. A bench led by CJI Surya Kant posted the matter for a hearing on its merits.",
-      "why": "It moves a long-standing religious denomination dispute forward for adjudication after failed mediation.",
+      "summary": "The Supreme Court was informed that mediation failed between the Thengalai and Vadakalai sects over prayer rituals at Tamil Nadu's Sri Devarajaswamy Temple. A bench led by CJI Surya Kant posted the longstanding dispute for a hearing on merits.",
+      "why": "It indicates that sectarian disputes over ritualistic traditions will require direct judicial adjudication when mediation fails.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -108,78 +134,48 @@
       ]
     },
     {
-      "id": "n-2026-12-09-9",
-      "headline": "Delhi High Court skeptical about allowing Lawrence Bishnoi's brother to attend father's last rites, moots VC",
-      "summary": "The Delhi High Court expressed skepticism about letting jailed gangster Lawrence Bishnoi's brother, Anmol Bishnoi, attend his father's funeral in Punjab on custody parole. Justice Girish Kathpalia noted severe security risks flagged by the NIA.",
-      "why": "It highlights the judiciary's balancing act between compassionate parole requests and grave security threats.",
+      "id": "n-2026-12-10-11",
+      "headline": "LiveLaw High Courts Daily Highlights: December 09, 2026",
+      "summary": "LiveLaw's High Courts Daily Highlights for December 9, 2026, reported that the Kerala High Court ordered a survey of land at CPI(M)'s AKG Centre regarding university property. It also noted the Calcutta High Court will hear a challenge to KMC ward delimitation on January.",
+      "why": "It captures key High Court interventions regarding municipal delimitation challenges and land surveys involving political entities.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/delhi-high-court-skeptical-about-allowing-lawrence-bishnois-brother-to-attend-fathers-last-rites-moots-vc-option"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-09-2026-561890"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-10-12",
+      "headline": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "summary": "Princess Diana's \"revenge dress\" sold for $5.8 million at a Sotheby's auction in New York. The late princess wore the evening dress after then-Prince Charles admitted to an affair, and the sale price set a new record.",
+      "why": "It documents a record-breaking auction sale of a historically notable piece of fashion and royal history.",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/cant-put-lives-of-security-personnel-in-danger-delhi-high-court-on-anmol-bishnois-plea-for-custody-parole-to-perform-fathers-last-rites-561824"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-09-10",
-      "headline": "Will provide details about LOC against CJP's Saurav Das: Centre tells Delhi High Court",
-      "summary": "The Central government told the Delhi High Court it will provide CJP co-convenor Saurav Das with details about the Look Out Circular issued against him. ASG Chetan Sharma made the submission after Das challenged not knowing the basis of the LOC.",
-      "why": "It reinforces the right of an individual to know the grounds behind a Look Out Circular issued against them.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/will-provide-details-about-loc-against-cjps-saurav-das-centre-tells-delhi-high-court"
-        },
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/will-furnish-available-details-of-look-out-circular-against-cjp-spokesperson-saurav-das-centre-tells-delhi-high-court-561821"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-09-11",
-      "headline": "State Can't Keep Physiotherapists On Contract For Years & Deny Regularisation Citing Administrative Reasons: P&H High Court",
-      "summary": "The Punjab and Haryana High Court directed the Punjab Government to regularise contractual physiotherapists who have served since 2011. Justice Sandeep Moudgil held that keeping a welfare act in abeyance cannot deny them benefits.",
-      "why": "It protects long-term contractual government employees from arbitrary delays in regularisation.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/state-cant-keep-physiotherapists-on-contract-for-years-deny-regularisation-citing-administrative-reasons-561836"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-09-12",
-      "headline": "Assets frozen, won't able to give ₹30 crore surety: Tina Ambani tells Delhi High Court, puts foreign trip on hold",
-      "summary": "Tina Ambani told the Delhi High Court she cannot furnish a Rs 30 crore surety required for traveling abroad because her bank accounts and assets are frozen. She requested a less onerous condition before Justice Mini Pushkarna.",
-      "why": "It deals with practical compliance hurdles regarding financial conditions imposed for foreign travel permits.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/assets-frozen-wont-able-to-give-30-crore-surety-tina-ambani-tells-delhi-high-court-puts-foreign-trip-on-hold"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Aravalli Mining Matter (Uranium Corporation of India Ltd)",
-    "court": "Supreme Court",
-    "date": "2026-12-08",
-    "facts": "M/s Uranium Corporation of India Ltd sought an extension of its Terms of Reference for conducting an environmental impact assessment for a proposed uranium mining project, as its validity was expiring on December 22. Additional Solicitor General SV Raju urged the extension for defense-related uranium mining, while Senior Advocate Kapil Sibal noted an 800-page committee report had not been circulated.",
-    "issue": "Whether the Terms of Reference for environmental clearance of a public-sector uranium mining project in the Aravalli region should be extended despite a general mining ban.",
-    "holding": "The Supreme Court took the application on record, issued notice, and extended the entity's Terms of Reference while directing the circulation of the committee report, stating private players will not get similar benefits.",
-    "why": "It outlines the judicial exception made for public-sector projects in national security and interest amidst strict environmental bans.",
+    "title": "Mukesh Malhotra v. Ramniwas Rawat",
+    "court": "Supreme Court of India",
+    "date": "reported 2026-12-10",
+    "facts": "Mukesh Malhotra won the November 2024 Vijaypur Assembly by-election against BJP's Ramniwas Rawat. Rawat challenged the election in the Madhya Pradesh High Court, alleging Malhotra suppressed criminal antecedents in his Form-26 affidavit. The High Court found Malhotra knowingly omitted four cases and gave incomplete details for two cases where charges were framed, setting aside his election.",
+    "issue": "Whether non-disclosure and incomplete disclosure of pending criminal cases and charges framed in an election affidavit amounts to undue influence and a corrupt practice under the Representation of the People Act, 1951.",
+    "holding": "The Supreme Court upheld the High Court's decision declaring Malhotra's election void and declaring Rawat as the duly elected candidate. It held that deliberate non-disclosure of pending criminal cases deprives voters of the opportunity to make an informed choice, interfering with their electoral rights and amounting to undue influence and a corrupt practice under the 1951 Act.",
+    "why": "For litigators handling election petitions, the judgment reinforces that suppressing criminal antecedents or the stage of charges framed in Form-26 invalidates an election and can lead to the rival candidate being declared elected.",
     "sources": [
       {
         "name": "LiveLaw",
-        "url": "https://www.livelaw.in/top-stories/supreme-court-aravalli-hills-ranges-mining-operations-uranium-corporation-terms-of-reference-extended-private-party-denied-similar-relief-561832"
+        "url": "https://www.livelaw.in/supreme-court/supreme-court-upholds-setting-aside-election-of-mp-congress-mla-over-non-disclosure-of-criminal-case-bjp-candidate-declared-elected-561768"
       }
     ]
   },
