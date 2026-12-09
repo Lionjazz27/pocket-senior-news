@@ -1,177 +1,185 @@
 {
   "date": "2026-12-09",
-  "updated": "2026-12-09T02:54:17.740Z",
+  "updated": "2026-12-09T13:08:21.900Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-09-1",
-      "headline": "CEC Act Challenge: Supreme Court Refuses To Recall Justice SC Sharma's Order Over Conflict Of Interest Charge",
-      "summary": "A Supreme Court Constitution Bench closed an application seeking to recall an order referring challenges against the 2023 CEC Act to a larger bench. The recall was sought over an alleged conflict of interest. The bench will hear the challenge on its merits in the third week of January.",
-      "why": "It confirms that constitutional challenges to the appointment laws for the Chief Election Commissioner and Election Commissioners will proceed on merits.",
+      "headline": "Aravalli Mining: Supreme Court Allows Uranium Corporation To Pursue Environmental Clearance, Says No Similar Benefit To Private Players",
+      "summary": "The Supreme Court extended the Terms of Reference for M/s Uranium Corporation of India Ltd to pursue environmental clearance for its proposed uranium mining project in the Aravalli matter. A bench led by CJI Surya Kant stated that private players will not get similar benefits.",
+      "why": "It clarifies the court's strict stance on mining while carving out exceptions in national interest for public bodies.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-5-judge-bench-to-hear-cec-act-challenge-in-january-closes-application-seeking-recall-of-reference-order-561626"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-aravalli-hills-ranges-mining-operations-uranium-corporation-terms-of-reference-extended-private-party-denied-similar-relief-561832"
         }
       ]
     },
     {
       "id": "n-2026-12-09-2",
-      "headline": "'Undertrial In Custody For Over 13 Years!' : CJI Expresses Surprise, Agrees To List Bail Plea",
-      "summary": "Chief Justice of India Surya Kant expressed surprise after an undertrial murder accused stated he had been in custody for 13 years and 9 months. The accused's counsel mentioned the fresh bail petition for urgent listing before the Supreme Court, which scheduled the hearing for Friday.",
-      "why": "It illustrates the Supreme Court's concern when undertrials face extraordinarily long pre-trial detention while seeking bail.",
+      "headline": "Digital Arrest Scams",
+      "summary": "The Supreme Court directed banks to comply with orders from competent courts to refund frozen or lien-marked amounts within 48 hours of communication. Failure to do so will attract an 8 percent annual interest rate, ruled a bench of Justices Joymalya Bagchi and V Mohana.",
+      "why": "It sets a strict timeline and financial penalty for banks delaying the release of funds in digital arrest fraud cases.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-undertrial-murder-accused-moves-sc-seeking-bail-custody-of-over-13-years-9-months-cji-asks-how-can-that-be-561698"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-digital-arrest-frauds-banks-to-comply-in-48-hours-with-court-orders-for-refund-of-frozen-amount-or-deposit-marked-as-lien-561820"
         }
       ]
     },
     {
       "id": "n-2026-12-09-3",
-      "headline": "Banke Bihari Temple 'Misused And Abused' By Goswamis In Past; Pilgrims Harassed: CJI Surya Kant",
-      "summary": "CJI Surya Kant remarked that hereditary priests (Goswamis) of Vrindavan's Banke Bihari Temple had abused the temple and harassed devotees in the past. A Supreme Court bench made these observations while hearing pleas concerning the temple's administration and management committee.",
-      "why": "It highlights judicial scrutiny over the conduct of hereditary priests in the management of prominent religious shrines.",
+      "headline": "Supreme Court To Hear Pleas Challenging Marital Rape Exception In January",
+      "summary": "The Supreme Court posted the pleas challenging the marital rape exception under Section 375 IPC for hearing on January 12-13. A bench led by CJI Surya Kant scheduled the matter following a mention by Senior Advocate Indira Jaising.",
+      "why": "It sets the timeline for hearing a constitutional challenge to an important penal law exception.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-banke-bihari-temple-management-goswamis-abuse-misuse-harassment-of-pilgrims-cji-surya-kant-561679"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-hrishikesh-sahoo-pleas-challenging-supporting-marital-rape-exception-section-375-ip-section-63-bns-listed-for-hearing-on-january-12-561819"
         }
       ]
     },
     {
       "id": "n-2026-12-09-4",
-      "headline": "Accused Who Otherwise Deserves Bail Can't Be Denied It For Non-Disclosure Of Criminal Antecedents : Supreme Court",
-      "summary": "The Supreme Court held that non-disclosure of criminal antecedents cannot mechanically lead to the denial of bail if the accused is otherwise deserving. It ruled that courts must consider whether the litigant has provided a satisfactory explanation for the omission.",
-      "why": "It prevents automatic bail rejections on technical grounds of antecedent non-disclosure when a satisfactory explanation exists.",
+      "headline": "Removing Stray Cattle From Highways Part Of NHAI's Obligation To Ensure Safe Movement : Supreme Court",
+      "summary": "The Supreme Court observed that the National Highways Authority of India must handle and relocate stray animals on highways to ensure safe traffic movement. A bench of Justices Vikram Nath, Sandeep Mehta, and V Mohana noted this is part of its corporate social responsibility.",
+      "why": "It defines animal relocation on national highways as a core obligation and CSR duty for the NHAI.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/accused-who-otherwise-deserves-bail-cant-be-denied-it-for-non-disclosure-of-criminal-antecedents-supreme-court-561687"
+          "url": "https://www.livelaw.in/top-stories/removing-stray-cattle-from-highways-part-of-nhais-obligation-to-ensure-safe-movement-supreme-court-561816"
         }
       ]
     },
     {
       "id": "n-2026-12-09-5",
-      "headline": "DNA Evidence Alone Cannot Sustain Conviction Without Corroboration, Supreme Court Acquits Man In Child Rape-Murder Case",
-      "summary": "On Tuesday (December 8), the Supreme Court acquitted a man accused of minor rape and murder, ruling that uncorroborated DNA evidence alone cannot sustain a conviction. The bench noted plausible tampering due to discrepancies in collecting and forwarding the appellant's blood samples.",
-      "why": "It emphasizes that DNA evidence is opinion evidence and requires corroboration to sustain a conviction if sample tampering is plausible.",
+      "headline": "LiveLaw Supreme Court Monthly Digest: October 2026",
+      "summary": "LiveLaw published its Supreme Court Monthly Digest for October 2026 covering various judgments from 2026 LiveLaw (SC) 1005 to 1114. The digest includes administrative law topics such as the institutionalisation of Fee Fixation Committees.",
+      "why": "It provides legal practitioners and students with a structured monthly summary of key Supreme Court rulings.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/dna-evidence-alone-cannot-sustain-conviction-without-corroboration-supreme-court-acquits-man-in-child-rape-murder-case-561685"
+          "url": "https://www.livelaw.in/supreme-court/supreme-court-judgments-and-orders-monthly-digest-october-2026-561815"
         }
       ]
     },
     {
       "id": "n-2026-12-09-6",
-      "headline": "Supreme Court Replaces Arbitration Panel Headed By Ex-SC Judge With Sole Arbitrator In HCL-Rajasthan DISCOMs Dispute",
-      "summary": "The Supreme Court appointed former judge Justice G.S. Singhvi as the sole arbitrator to resolve disputes between HCL Infosystems and three Rajasthan power distribution companies. The bench replaced a three-member panel and directed proceedings to resume from final arguments.",
-      "why": "It demonstrates the court's authority to replace an arbitral tribunal with a sole arbitrator to conclude pending commercial arbitrations.",
+      "headline": "Karnataka SEC Moves Supreme Court Seeking Extension Of Bengaluru Civic Body Election Deadline",
+      "summary": "The Karnataka State Election Commission moved the Supreme Court seeking an extension to hold Bengaluru Municipal Elections. The SEC stated the Election Commission of India has not supplied the fresh electoral list after the Special Intensive Revision.",
+      "why": "It highlights procedural hurdles in local body elections caused by delays in electoral roll revisions.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/arbitration-cases/supreme-court-replaces-arbitration-panel-headed-by-ex-sc-judge-with-sole-arbitrator-in-hcl-rajasthan-discoms-dispute-561683"
+          "url": "https://www.livelaw.in/top-stories/karnataka-sec-moves-supreme-court-seeking-extension-of-bengaluru-civic-body-election-deadline-561801"
         }
       ]
     },
     {
       "id": "n-2026-12-09-7",
-      "headline": "'Grant Of Monetary Compensation Not Sufficient' : Supreme Court Grants Pension Benefits To Wrongfully Terminated Employee",
-      "summary": "The Supreme Court held that an illegally terminated employee cannot be denied pension benefits merely for accepting monetary compensation instead of back wages. A bench ruled in favour of a permanent employee who served over fifteen years and was terminated without an inquiry.",
-      "why": "It protects an employee's pension rights after wrongful termination even if monetary compensation was accepted in lieu of back wages.",
+      "headline": "EWS Reservation Before Supreme Court",
+      "summary": "The Supreme Court is revisiting its Janhit Abhiyan judgment in an appeal from Bihar. The Court is examining whether a candidate eligible for SC, ST, or OBC reservation can also claim the 10 percent EWS quota.",
+      "why": "It addresses the intersection of multiple reservation categories and the allocation of EWS seats.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/grant-of-monetary-compensation-not-sufficient-supreme-court-grants-pension-benefits-to-wrongfully-terminated-employee-561681"
+          "url": "https://www.livelaw.in/videos/ews-general-category-reservation-economically-weaker-sections-scst-reservations-quota-news-india-supreme-court-legal-update-561807"
         }
       ]
     },
     {
       "id": "n-2026-12-09-8",
-      "headline": "'What's This Banner Culture?': Supreme Court Disapproves UP Govt's Posters Naming CAA Protesters Accused Of Rioting",
-      "summary": "On Tuesday, the Supreme Court disposed of the UP government's petition against an order directing the removal of hoardings displaying names and photos of anti-CAA protesters. The bench disapproved of the practice, observing that accused persons also possess a right to reputation.",
-      "why": "It confirms that accused individuals retain a right to reputation against state-sponsored public naming and shaming banners.",
+      "headline": "Sri Devarajaswamy Temple Case : Mediation Between Thengalais & Vadakalais Fails, Supreme Court To Hear On Merits",
+      "summary": "The Supreme Court was informed that mediation between the Thengalais and Vadakalais sects regarding prayer methods at Sri Devarajaswamy Temple has failed. A bench led by CJI Surya Kant posted the matter for a hearing on its merits.",
+      "why": "It moves a long-standing religious denomination dispute forward for adjudication after failed mediation.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/whats-this-banner-culture-supreme-court-disapproves-up-govts-posters-naming-caa-protesters-accused-of-rioting-561648"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-mediation-between-thengalais-and-vadakalais-fails-offering-of-prayers-at-tamil-nadu-sri-devarajaswamy-temple-561806"
         }
       ]
     },
     {
       "id": "n-2026-12-09-9",
-      "headline": "Ordinarily, Relief Relates Back To Date Of Filing Petition; Subsequent Law Cannot Affect Crystallised Rights : Supreme Court",
-      "summary": "The Supreme Court held that the Uttarakhand Retirement Benefit Act, 2018, cannot affect employee claims under an older pension scheme. The bench noted that relief relates back to the petition's filing date and subsequent legislation cannot alter rights that already crystallised.",
-      "why": "It establishes that rights crystallised upon filing a writ petition cannot be extinguished by legislation enacted later.",
-      "category": "Supreme Court",
+      "headline": "Delhi High Court skeptical about allowing Lawrence Bishnoi's brother to attend father's last rites, moots VC",
+      "summary": "The Delhi High Court expressed skepticism about letting jailed gangster Lawrence Bishnoi's brother, Anmol Bishnoi, attend his father's funeral in Punjab on custody parole. Justice Girish Kathpalia noted severe security risks flagged by the NIA.",
+      "why": "It highlights the judiciary's balancing act between compassionate parole requests and grave security threats.",
+      "category": "High Courts",
       "sources": [
         {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/delhi-high-court-skeptical-about-allowing-lawrence-bishnois-brother-to-attend-fathers-last-rites-moots-vc-option"
+        },
+        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/supreme-court-subsequent-law-govern-rights-crystallised-before-enforced-561653"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/cant-put-lives-of-security-personnel-in-danger-delhi-high-court-on-anmol-bishnois-plea-for-custody-parole-to-perform-fathers-last-rites-561824"
         }
       ]
     },
     {
       "id": "n-2026-12-09-10",
-      "headline": "Stray Dog Attacks : Supreme Court Notes Ex-HC Judge Paralysed After Dogs' Bite; Issues Show-Cause Notices To Indore, Surat Civic Bodies",
-      "summary": "On Tuesday, the Supreme Court issued show-cause notices to municipal authorities in Indore and Surat over failures to curb stray dog attacks. A bench noted that dog bites recently left a former High Court judge paralysed and injured 20 people in Surat within 24 hours.",
-      "why": "It signals that civic bodies may face exemplary compensation for failing to protect citizens from stray animal attacks.",
+      "headline": "Will provide details about LOC against CJP's Saurav Das: Centre tells Delhi High Court",
+      "summary": "The Central government told the Delhi High Court it will provide CJP co-convenor Saurav Das with details about the Look Out Circular issued against him. ASG Chetan Sharma made the submission after Das challenged not knowing the basis of the LOC.",
+      "why": "It reinforces the right of an individual to know the grounds behind a Look Out Circular issued against them.",
       "category": "High Courts",
       "sources": [
         {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/will-provide-details-about-loc-against-cjps-saurav-das-centre-tells-delhi-high-court"
+        },
+        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-issues-show-cause-notices-to-indore-surat-civic-authorities-over-stray-dog-attacks-561585"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/will-furnish-available-details-of-look-out-circular-against-cjp-spokesperson-saurav-das-centre-tells-delhi-high-court-561821"
         }
       ]
     },
     {
       "id": "n-2026-12-09-11",
-      "headline": "LiveLaw High Courts Daily Highlights: December 08, 2026",
-      "summary": "The daily highlights from High Courts on December 08, 2026, covered multiple rulings. These included decisions by the Andhra Pradesh High Court regarding land acquisition compensation and the Delhi High Court on criminal punishment.",
-      "why": "It points out key legal developments across Indian High Courts concerning land compensation and criminal law.",
+      "headline": "State Can't Keep Physiotherapists On Contract For Years & Deny Regularisation Citing Administrative Reasons: P&H High Court",
+      "summary": "The Punjab and Haryana High Court directed the Punjab Government to regularise contractual physiotherapists who have served since 2011. Justice Sandeep Moudgil held that keeping a welfare act in abeyance cannot deny them benefits.",
+      "why": "It protects long-term contractual government employees from arbitrary delays in regularisation.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-08-2026-561703"
+          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/state-cant-keep-physiotherapists-on-contract-for-years-deny-regularisation-citing-administrative-reasons-561836"
         }
       ]
     },
     {
       "id": "n-2026-12-09-12",
-      "headline": "Instead Of Hailing Lord Muruga, They Praised CM : Madras High Court Rebukes Commentators' Conduct In Temple Event",
-      "summary": "The Madras High Court rebuked commentators for hailing Chief Minister Vijay instead of Lord Murugan during a Thiruchendur temple event. A bench was hearing a petition seeking an inquiry and directives prohibiting such remarks during temple festivals.",
-      "why": "It underscores judicial expectations of religious decorum and the exclusion of political adulation during temple rituals.",
+      "headline": "Assets frozen, won't able to give ₹30 crore surety: Tina Ambani tells Delhi High Court, puts foreign trip on hold",
+      "summary": "Tina Ambani told the Delhi High Court she cannot furnish a Rs 30 crore surety required for traveling abroad because her bank accounts and assets are frozen. She requested a less onerous condition before Justice Mini Pushkarna.",
+      "why": "It deals with practical compliance hurdles regarding financial conditions imposed for foreign travel permits.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-no-praising-cm-soorasamharam-event-thiruchendur-561697"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/assets-frozen-wont-able-to-give-30-crore-surety-tina-ambani-tells-delhi-high-court-puts-foreign-trip-on-hold"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Challenge to the Chief Election Commissioner and Other Election Commissioners Act, 2023",
-    "court": "Supreme Court of India",
-    "date": "reported 2026-12-09",
-    "facts": "Petitions challenged the validity of the Chief Election Commissioner and Other Election Commissioners Act, 2023. A two-judge bench referred the case to a larger bench. An application was filed to recall that reference order, alleging Justice Satish Chandra Sharma had a conflict of interest because his son was a standing counsel for the Election Commission of India at the Madhya Pradesh High Court.",
-    "issue": "Whether an order referring petitions challenging the 2023 Election Commissioners Act to a larger bench should be recalled due to an alleged judicial conflict of interest.",
-    "holding": "The Constitution Bench closed the recall application, noting that the referring bench's ultimate order was one of reference. The bench decided to hear the constitutional challenge on its merits in the third week of January.",
-    "why": "It ensures that the constitutional challenge to the appointment process of the Chief Election Commissioner and Election Commissioners proceeds directly to a hearing on the merits.",
+    "title": "Aravalli Mining Matter (Uranium Corporation of India Ltd)",
+    "court": "Supreme Court",
+    "date": "2026-12-08",
+    "facts": "M/s Uranium Corporation of India Ltd sought an extension of its Terms of Reference for conducting an environmental impact assessment for a proposed uranium mining project, as its validity was expiring on December 22. Additional Solicitor General SV Raju urged the extension for defense-related uranium mining, while Senior Advocate Kapil Sibal noted an 800-page committee report had not been circulated.",
+    "issue": "Whether the Terms of Reference for environmental clearance of a public-sector uranium mining project in the Aravalli region should be extended despite a general mining ban.",
+    "holding": "The Supreme Court took the application on record, issued notice, and extended the entity's Terms of Reference while directing the circulation of the committee report, stating private players will not get similar benefits.",
+    "why": "It outlines the judicial exception made for public-sector projects in national security and interest amidst strict environmental bans.",
     "sources": [
       {
         "name": "LiveLaw",
-        "url": "https://www.livelaw.in/top-stories/supreme-court-5-judge-bench-to-hear-cec-act-challenge-in-january-closes-application-seeking-recall-of-reference-order-561626"
+        "url": "https://www.livelaw.in/top-stories/supreme-court-aravalli-hills-ranges-mining-operations-uranium-corporation-terms-of-reference-extended-private-party-denied-similar-relief-561832"
       }
     ]
   },
