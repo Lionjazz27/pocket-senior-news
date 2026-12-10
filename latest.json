@@ -1,75 +1,23 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-10T03:29:47.874Z",
+  "updated": "2026-12-10T07:04:53.215Z",
   "generator": "rules",
   "brief": [
     {
       "id": "n-2026-12-10-1",
-      "headline": "Supreme Court Upholds Setting Aside Election Of MP Congress MLA Over Non-Disclosure Of Criminal Case; BJP Candidate Declared Elected",
-      "summary": "The Supreme Court on Wednesday (December 9) upheld the Madhya Pradesh High Court's decision declaring Congress MLA Mukesh Malhotra's election from the Vijaypur Assembly constituency in the 2024...",
+      "headline": "High Time To Have All India Judicial Service : CJI Surya Kant",
+      "summary": "The CJI suggested that the exam can be conducted pan-India by an agency like UPSC and a common merit list can be prepared.",
       "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/supreme-court-upholds-setting-aside-election-of-mp-congress-mla-over-non-disclosure-of-criminal-case-bjp-candidate-declared-elected-561768"
+          "url": "https://www.livelaw.in/top-stories/high-time-to-have-all-india-judicial-service-cji-surya-kant-561940"
         }
       ]
     },
     {
       "id": "n-2026-12-10-2",
-      "headline": "Candidates Must Disclose Every Conviction In Election Nomination, Irrespective Of Sentence : Supreme Court",
-      "summary": "\"The citizen has a right to be informed fully, not only of the candidate's status & stature, but also of the character & conduct,\" the Court held.",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/candidates-must-disclose-every-conviction-in-election-nomination-irrespective-of-sentence-supreme-court-561868"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-10-3",
-      "headline": "Aravalli Mining: Supreme Court Allows Uranium Corporation To Pursue Environmental Clearance, Says No Similar Benefit To Private Players",
-      "summary": "In the Aravalli mining matter, the Supreme Court yesterday extended the Terms of Reference for the M/s Uranium Corporation of India Ltd to pursue environmental clearance for its proposed uranium...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-aravalli-hills-ranges-mining-operations-uranium-corporation-terms-of-reference-extended-private-party-denied-similar-relief-561832"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-10-4",
-      "headline": "Digital Arrest Scams",
-      "summary": "The Supreme Court recently directed banks to comply with orders passed by the competent courts directing refund of amounts frozen or marked as lien within 48 hours of communication of such orders. A...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-digital-arrest-frauds-banks-to-comply-in-48-hours-with-court-orders-for-refund-of-frozen-amount-or-deposit-marked-as-lien-561820"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-10-5",
-      "headline": "Supreme Court To Hear Pleas Challenging Marital Rape Exception In January",
-      "summary": "The Supreme Court has posted for hearing on January 12-13 the pleas challenging the marital rape exception (Exception 2) under Section 375 IPC (Section 63 BNS). A bench of CJI Surya Kant, Justice...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-hrishikesh-sahoo-pleas-challenging-supporting-marital-rape-exception-section-375-ip-section-63-bns-listed-for-hearing-on-january-12-561819"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-10-6",
       "headline": "Removing Stray Cattle From Highways Part Of NHAI's Obligation To Ensure Safe Movement : Supreme Court",
       "summary": "The Supreme Court has observed that the National Highways Authority of India's responsibility to coordinate and facilitate arrangements for the safe handling and relocation of stray cattle and other...",
       "why": "Supreme Court rulings bind every court in India (Art. 141).",
@@ -82,80 +30,132 @@
       ]
     },
     {
-      "id": "n-2026-12-10-7",
-      "headline": "LiveLaw Supreme Court Monthly Digest: October 2026",
-      "summary": "2026 LiveLaw (SC) 1005 to 2026 LiveLaw (SC) 1114 Administrative Law — Institutionalisation of Fee Fixation Committees — Judicial Review of Functional Capability - Fee Fixation Committees...",
+      "id": "n-2026-12-10-3",
+      "headline": "Supreme Court Imposes ₹10 Lakh Costs On Man For Making Scandalous Remarks Against Judges Who Passed Stray Dogs Order",
+      "summary": "The Court noted that the application was filed with scandalous remarks against the judges, which cannot be regarded as fair criticism of the order.",
       "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/supreme-court-judgments-and-orders-monthly-digest-october-2026-561815"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-imposes-10-lakh-costs-on-man-for-making-scandalous-remarks-against-judges-who-passed-stray-dogs-order-561937"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-10-4",
+      "headline": "'Nero Fiddled As Rome Burned': Allahabad High Court On UP Police Inaction Despite Own Report That History-Sheeter Tends To Flee Abroad",
+      "summary": "HC seeks an affidavit from UP's ACS (Home) explaining action taken on the police report and steps to address the alleged internal security breach.",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-up-police-inaction-history-sheeter-flee-abroad-561944"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-10-5",
+      "headline": "Madras High Court Warns FSSAI Chairperson Of Contempt Action If Order Mandating Microplastic Warning Labels Not Implemented",
+      "summary": "The Madras High Court has said that it would initiate contempt action against the Chairperson of the Food Safety and Standards Authority of India (FSSAI) if its earlier order for mandatory warning...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-warning-fssai-contempt-order-warning-label-micro-nano-plastic-not-complied-561942"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-10-6",
+      "headline": "Delhi High Court Upholds ₹7.5 Lakh Compensation Over Death Of Man Beaten By Mob & Denied Timely Medical Aid By Police",
+      "summary": "The Delhi High Court has upheld the National Human Rights Commission's recommendation directing the Delhi Police to pay Rs. 7.5 lakh compensation to the family of a man who died after being allegedly...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-upholds-75-lakh-compensation-over-death-of-man-beaten-by-mob-denied-timely-medical-aid-by-police-561941"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-10-7",
+      "headline": "Techie Atul Subhash Suicide Case: Karnataka High Court Permits Wife & In-Laws To Seek Discharge; Exempts Personal Appearance",
+      "summary": "The Karnataka High Court recently permitted Nikita Singhania, her mother Nisha and brother to withdraw their petitions seeking quashing of the criminal proceedings initiated against them for allegedly...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-allows-nikita-singhania-accused-techie-atul-subhash-suicide-case-561939"
         }
       ]
     },
     {
       "id": "n-2026-12-10-8",
-      "headline": "Karnataka SEC Moves Supreme Court Seeking Extension Of Bengaluru Civic Body Election Deadline",
-      "summary": "The SEC said that the ECI is yet to give the post-SIR electoral roll list.",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
+      "headline": "Poisoning Consumable Liquid To Prevent Theft Amounts To Murder If Death Ensues Even Without Specific Intention To Kill: AP High Court",
+      "summary": "The Andhra Pradesh High Court has held that knowingly mixing a highly toxic substance such as an insecticide poison in a consumable liquid like Toddy is an act which is likely to cause death, and...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/karnataka-sec-moves-supreme-court-seeking-extension-of-bengaluru-civic-body-election-deadline-561801"
+          "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-imminently-dangerous-act-cause-death-constitutes-murder-561917"
         }
       ]
     },
     {
       "id": "n-2026-12-10-9",
-      "headline": "Calcutta High Court To Consider PIL Seeking CBI Probe Into Alleged Police Encounter Deaths In West Bengal",
-      "summary": "The Calcutta High Court is scheduled to hear a Public Interest Litigation seeking an independent investigation by the Central Bureau of Investigation (CBI) into five alleged custodial encounter deaths...",
+      "headline": "Salman Khurshid's wife Louise moves Delhi High Court against ED attachment of trust properties",
+      "summary": "The Delhi High Court on Thursday issued notice to the Enforcement Directorate (ED) on a plea filed by Louise Khurshid, wife of Congress leader Salman Khurshid, challenging an order upholding the Enforcement Directorate's",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-to-consider-pil-seeking-cbi-probe-into-five-alleged-police-encounter-deaths-in-west-bengal-561891"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/salman-khurshids-wife-louise-moves-delhi-high-court-against-ed-attachment-of-trust-properties"
         }
       ]
     },
     {
       "id": "n-2026-12-10-10",
-      "headline": "LiveLaw High Courts Daily Highlights: December 09, 2026",
-      "summary": "Kerala High Court Orders Survey Of Land Occupied By CPI(M)'s AKG Centre To Ascertain If It Includes University PropertyCalcutta High Court To Hear Challenge Against KMC Ward Delimitation On January...",
+      "headline": "Delhi High Court To Examine If Married Woman Can Undergo IVF Using Donor Sperm Without Estranged Husband's Consent",
+      "summary": "The Delhi High Court is set to examine whether a married woman living separately from her husband can independently undergo In Vitro Fertilisation (IVF) treatment using donor sperm without obtaining...",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-09-2026-561890"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-to-examine-if-married-woman-can-undergo-ivf-using-donor-sperm-without-estranged-husbands-consent-561926"
         }
       ]
     },
     {
       "id": "n-2026-12-10-11",
-      "headline": "Withdraw PSOs Of Politicians Without Public Office, Deploy Them For Security Of Judicial Officers: Allahabad High Court To UP Govt",
-      "summary": "HC questions UP's plea of police personnel shortage, noting that politicians without public office are provided PSOs.",
+      "headline": "Allahabad High Court Extends Interim Bail Of Azam Khan In ED Case Till January 5",
+      "summary": "Supreme Court had earlier refused to interfere with the High Court's interim bail order, clarifying that its observations were only prima facie.",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-withdraw-psos-politicians-deploy-judges-561861"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/azam-khan-interim-bail-extended-jauhar-trust-case-january-5-561936"
         }
       ]
     },
     {
       "id": "n-2026-12-10-12",
-      "headline": "TVK MLA Approaches Madras High Court Seeking Bail In Sexual Harassment Case",
-      "summary": "An MLA belonging to the Tamilaga Vettri Kazhagam party has approached the Madras High Court seeking bail in connection with a sexual assault case. When the case came up for hearing before Justice...",
+      "headline": "Renukaswamy Murder Case: Karnataka High Court Restores Darshan's Arms Licence; Says Fear Of Witness Intimidation 'Hypothetical'",
+      "summary": "The Karnataka High Court has set aside an order passed by the Deputy Commissioner of Police (Administration), Bengaluru, suspending the arms licence of Kannada actor Darshan Thoogudeepa Srinivas, who...",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-tvk-mla-bail-plea-sexual-harassment-case-561848"
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-set-aside-order-suspending-arms-license-issued-kannada-actor-darshan-561935"
         }
       ]
     }
