@@ -1,13 +1,52 @@
 {
   "date": "2026-12-11",
-  "updated": "2026-12-11T00:28:56.564Z",
+  "updated": "2026-12-11T06:03:24.308Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-11-1",
+      "headline": "Reliance Agrees To Pay Centre In Settlement Of KG Basin Claims, Supreme Court Lauds Mediation",
+      "summary": "Reliance Industries Ltd has settled its long-running dispute with the Union government over alleged gas migration in the KG Basin through mediation. RIL agreed to pay a settlement amount without admitting liability. The Supreme Court was informed of the resolution on Friday.",
+      "why": "It shows that high-stakes energy and commercial disputes with the government can be conclusively settled through mediation without admitting liability.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/reliance-agrees-to-pay-centre-in-settlement-of-kg-basin-claims-supreme-court-lauds-mediation-562090"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-11-2",
+      "headline": "'Temporary Status Cannot Justify Indefinite Exploitation', Supreme Court Orders Regularisation Of Daily-Wage Workers Who Served For Decades",
+      "summary": "On Thursday, the Supreme Court ordered the regularisation of daily-wage employees at the Gujarat Secondary Education Board. Overruling the Gujarat High Court, the bench held that temporary status cannot justify the indefinite exploitation of workers who have served continuously for decades.",
+      "why": "It clarifies that long-serving employees engaged through irregular, non-illegal channels are entitled to regularisation under service law.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/temporary-status-cannot-justify-indefinite-exploitation-supreme-court-orders-regularisation-of-daily-wage-workers-who-served-for-decades-562072"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-11-3",
+      "headline": "Mere Presence At Second Marriage Not Enough To Prosecute Relatives For Bigamy : Supreme Court",
+      "summary": "The Supreme Court quashed criminal proceedings against 21 family members accused of bigamy-related offences. The bench held that merely being present at an alleged second marriage, without specific allegations of abetting or facilitating it, is not grounds for prosecution.",
+      "why": "Litigators can use this ruling to protect relatives from being mechanically implicated in bigamy prosecutions without specific abetment claims.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/mere-presence-at-second-marriage-not-enough-to-prosecute-relatives-for-bigamy-supreme-court-562077"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-11-4",
       "headline": "Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Disputed Tree For Urs Festival",
-      "summary": "The Supreme Court on Thursday barred the Thiruparankundram Sikandar Badushah Dargah from hoisting a ceremonial Urs flag at a disputed tree. It directed hoisting inside dargah premises with CRPF consultation. The Court also banned animal sacrifice, cooking, and non-vegetarian food on the hill.",
-      "why": "It regulates religious rites and festival practices at disputed sites to maintain peace and balance competing communal claims.",
+      "summary": "The Supreme Court on Thursday barred the Thiruparankundram Sikandar Badushah Dargah from hoisting its ceremonial flag at a disputed tree for the Urs festival. The Court directed that the flag be hoisted inside the Dargah with CRPF consultation and barred animal sacrifice on the hill.",
+      "why": "It illustrates how the Supreme Court balances religious practices with disputed site claims through specific administrative safeguards.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,23 +56,10 @@
       ]
     },
     {
-      "id": "n-2026-12-11-2",
-      "headline": "Supreme Court Daily Round-Up : December 10, 2026",
-      "summary": "The Supreme Court's December 10, 2026 roundup highlighted multiple proceedings. The Court flagged Delhi women's safety gaps from CCTV and police shortages. It also noted vacant Assam human rights posts and received an exemption plea from Tamil Nadu's Chief Secretary.",
-      "why": "It tracks active public interest litigation and administrative accountability matters across different states.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-10-2026-562040"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-11-3",
+      "id": "n-2026-12-11-5",
       "headline": "'Old Vacancy, Old Rule' Dictum Has Been Overruled: Supreme Court",
-      "summary": "The Supreme Court dismissed appeals against a Punjab and Haryana High Court decision requiring graduates for promotions. A bench of Justices Dipankar Datta and Sheel Nagu held that the 'old vacancy, old rule' principle from YV Rangaiah has been expressly overruled.",
-      "why": "It establishes that vacancies arising prior to service rule amendments are governed by newly amended qualifications.",
+      "summary": "The Supreme Court dismissed appeals challenging a Punjab and Haryana High Court order requiring promotion aspirants to be graduates under amended rules. The Court reaffirmed that the 'old vacancy, old rule' principle from the Y.V. Rangaiah case has been definitively overruled.",
+      "why": "Litigators must note that amended qualification rules govern promotions rather than the rules prevailing when vacancies arose.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -43,135 +69,117 @@
       ]
     },
     {
-      "id": "n-2026-12-11-4",
-      "headline": "Thiruparankundram",
-      "summary": "Senior Advocate Huzefa Ahmadi told the Supreme Court that the Thiruparankundram Dargah has hoisted the Urs flag at the disputed site for a century. He submitted that the temple never objected and the event was a multi-faith practice until opposition arose from a fringe group.",
-      "why": "It illustrates legal arguments surrounding customary religious practices, historical harmony, and opposing claims at sacred sites.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/thiruparankundram-tomorrow-theyll-claim-entire-hill-is-holy-other-faiths-shouldnt-be-practised-dargahs-lawyer-in-supreme-court-562032"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-11-5",
-      "headline": "All India Judicial Services To Become A Reality?",
-      "summary": "Chief Justice of India Surya Kant raised the issue of an All India Judicial Service in the Supreme Court. Although the Constitution has permitted such a service since 1976, it has remained pending for fifty years.",
-      "why": "It revives debate on national-level judicial appointments and long-pending structural reforms for the subordinate judiciary.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/videos/all-india-judicial-service-judiciary-cji-surya-kant-upsc-exam-lawyers-advocates-news-india-562011"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-11-6",
-      "headline": "Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To SIR-Deleted Voters",
-      "summary": "Advocate Prashant Bhushan alleged in the Supreme Court that West Bengal is denying at least six welfare schemes to voters deleted under the SIR exercise. He argued this violates court orders clarifying that deletion from rolls cannot automatically deny social benefits.",
-      "why": "It tests whether administrative removal from electoral rolls can lawfully be used to deprive citizens of social welfare schemes.",
-      "category": "Supreme Court",
+      "headline": "Madras High Court grants bail to DMK's Anbil Mahesh in corruption case but bars him from entering TN for 8 weeks",
+      "summary": "The Madras High Court granted bail on Friday to DMK leader Anbil Mahesh Poyyamozhi in a corruption case. Justice V Lakshminarayanan ordered the former minister to reside in Yanam, Puducherry, and barred him from entering Tamil Nadu for eight weeks without special court permission.",
+      "why": "It highlights conditions of geographical exclusion that courts may impose while granting bail in high-profile corruption matters.",
+      "category": "High Courts",
       "sources": [
         {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/madras-high-court-grants-bail-to-dmks-anbil-mahesh-in-corruption-case-but-bars-him-from-entering-tn-for-8-weeks"
+        },
+        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-seeks-west-bengal-govt-response-on-voters-being-denied-welfare-benefits-after-sir-deletion-sg-tushar-mehta-prashant-bhushan-clash-561995"
+          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-anbil-mahesh-bail-granted-562081"
         }
       ]
     },
     {
       "id": "n-2026-12-11-7",
-      "headline": "Supreme Court To First Test Validity Of CAPF Act Before Deciding Contempt Pleas Against IPS Deputations",
-      "summary": "The Supreme Court on Wednesday (December 9) decided to first examine the validity of the Central Armed Police Forces Act, 2026. A bench of Justice Manoj Misra and Justice Ujjal Bhuyan will hear this alongside contempt pleas over IPS deputations to CAPFs.",
-      "why": "It clarifies that statutory validity will be adjudicated before deciding contempt petitions alleging breach of court orders.",
-      "category": "Supreme Court",
+      "headline": "Non-Disclosure Of Acquittals In Criminal Cases To Detaining Authority Vitiates Preventive Detention Order: Gauhati High Court",
+      "summary": "The Gauhati High Court quashed a preventive detention order under the National Security Act, 1980, against a man named in 19 cases. A Division Bench held that failing to disclose past acquittals and case withdrawals to the detaining authority vitiates the detention order.",
+      "why": "It affirms that non-placement of vital facts, like prior acquittals, before a detaining authority renders preventive detention illegal.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-to-first-test-validity-of-capf-act-before-deciding-contempt-pleas-against-ips-deputations-561975"
+          "url": "https://www.livelaw.in/high-court/gauhati-high-court/non-disclosure-of-acquittals-in-criminal-cases-to-detaining-authority-vitiates-preventive-detention-order-gauhati-high-court-562085"
         }
       ]
     },
     {
       "id": "n-2026-12-11-8",
-      "headline": "Votes Secured Through Corrupt Practice Must Be Excluded, Runner-Up Can Be Declared Winner Without Fresh Poll : Supreme Court",
-      "summary": "The Supreme Court held that a runner-up can be declared the winner without fresh elections if a candidate's win is voided for corrupt practices. A bench of Justices J.B. Pardiwala and K. Vinod Chandran noted this applies if the other candidate would have secured a valid majority.",
-      "why": "It provides a mechanism to avoid fresh elections when votes obtained through corrupt practices can be separated from valid votes.",
-      "category": "Supreme Court",
+      "headline": "Courts Can Ensure Fairness Of Investigation But Can't Dictate Whom Police Should Arrest Or Exonerate: Rajasthan High Court",
+      "summary": "The Rajasthan High Court held that courts can ensure investigations remain fair and legal, but cannot direct police on whom to implicate, arrest, or exonerate. Justice Farjand Ali stressed that investigating agencies hold an indispensable duty to conduct impartial probes.",
+      "why": "It reiterates the limits of judicial oversight over the statutory powers of the police in criminal investigations.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/votes-secured-through-corrupt-practice-must-be-excluded-runner-up-can-be-declared-winner-without-fresh-poll-supreme-court-561988"
+          "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-investigation-inspire-confidence-accused-victim-society-562080"
         }
       ]
     },
     {
       "id": "n-2026-12-11-9",
-      "headline": "PMLA",
-      "summary": "The Supreme Court held that the limitation period under Section 42 of the PMLA begins when the Appellate Tribunal order is communicated per rules. A bench of Justices Joymalya Bagchi and V. Mohana ruled it does not run from order pronouncement or website uploading.",
-      "why": "It clarifies limitation rules under PMLA, ensuring litigants are not prejudiced before receiving formal statutory communication.",
+      "headline": "\"Addiction Cannot Be Termed Mental Illness\": Uttarakhand High Court Orders Release Of Man Held At De-Addiction Centre",
+      "summary": "The Uttarakhand High Court ordered the release of a man detained against his will at a de-addiction centre, ruling that addiction per se is not a mental illness. A Division Bench noted non-compliance with Section 89 of the Mental Healthcare Act, 2017, in a habeas corpus plea.",
+      "why": "It establishes that substance addiction alone cannot be treated as a mental illness to justify involuntary confinement.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-pmla-limitation-period-be-computed-from-date-of-presentation-of-appeal-not-date-when-delay-condonation-application-filed-561979"
+          "url": "https://www.livelaw.in/high-court/uttarakhand-high-court/uttarakhand-high-court-orders-release-man-held-deaddiction-centre-562084"
         }
       ]
     },
     {
       "id": "n-2026-12-11-10",
-      "headline": "Kerala High Court Closes Suo Motu Proceedings Concerning Nandagovindam Bhajans Concert At Sabarimala",
-      "summary": "The Kerala High Court on Thursday (December 10) closed suo motu proceedings regarding a 'Nandagovindam Bhajans' concert at Sabarimala. A Division Bench had earlier refused permission for the concert, prioritizing pilgrim safety, crowd management, and basic amenities.",
-      "why": "It highlights judicial oversight over temple administration to safeguard crowd management and devotee welfare.",
+      "headline": "Manipur High Court Converts Rape Conviction To Attempt To Rape Citing Contradictions In Victim's Statements & Medical Evidence",
+      "summary": "The Manipur High Court converted a rape conviction into an attempt to rape under Section 222 of the CrPC. Justice A. Guneshwar Sharma cited contradictions in the survivor's statements regarding the place of occurrence alongside medical records indicating signs of attempted penetration.",
+      "why": "It demonstrates the court's power under Section 222 CrPC to alter a conviction to an attempt when the primary offence is not proved.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-nandagovindam-bhajans-concert-sabarimala-562047"
+          "url": "https://www.livelaw.in/high-court/manipur-high-court/manipur-high-court-modifies-rape-conviction-citing-contradictions-in-complainants-statements-562079"
         }
       ]
     },
     {
       "id": "n-2026-12-11-11",
-      "headline": "Kerala High Court Expresses 'Strong Displeasure' Over Doctor's Arrest In Rape Case Despite Indicating Interim Protection",
-      "summary": "The Kerala High Court on Thursday (December 10) granted 10 days interim bail to Dr. Johnson K. Varghese in a rape case. Justice Kauser Edappagath expressed displeasure over the police arresting him while anticipatory bail was pending after relief was indicated in open court.",
-      "why": "It highlights judicial disapproval when police arrest an accused despite oral indications of interim protection by the court.",
+      "headline": "Criminal Courts Can't Indefinitely Detain Vehicles Seized In Mineral Theft Cases Awaiting Confiscation By Mining Dept: Rajasthan High Court",
+      "summary": "The Rajasthan High Court ordered the release of a vehicle seized in a mineral theft case. Justice Farjand Ali held that criminal courts cannot keep vehicles detained indefinitely while awaiting confiscation proceedings by the Mining Department.",
+      "why": "It prevents the indefinite judicial impounding of commercial property while awaiting departmental confiscation under mining statutes.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-dr-johnson-rape-case-562035"
+          "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-criminal-court-detain-vehicle-seized-mineral-theft-case-562074"
         }
       ]
     },
     {
       "id": "n-2026-12-11-12",
-      "headline": "Possessing Years Of Experience Doesn't Make One Eligible For Appointment; Employer Can Examine Its Nature & Authenticity: MP High Court",
-      "summary": "The Madhya Pradesh High Court held that having the required years of experience does not automatically make a candidate eligible for appointment. In a Botany Professor recruitment case, the Court held that employers have the right to examine experience nature and authenticity.",
-      "why": "It clarifies that employers can evaluate the quality and genuineness of past experience, not merely its numerical duration.",
-      "category": "High Courts",
+      "headline": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "summary": "Israeli Prime Minister Gadi Eisenkot held his first cabinet meeting after replacing Benjamin Netanyahu. The former military chief pledged to change the nation's course and was congratulated by Donald Trump.",
+      "why": "It marks a significant change in Israel's political leadership and government administration.",
+      "category": "World",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-having-required-years-of-experience-does-not-automatically-mean-acceptance-of-experience-562021"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Overruling of 'Old Vacancy, Old Rule' Principle",
-    "court": "Supreme Court of India",
+    "title": "Gujarat Secondary Education Board Daily-Wage Workers Regularisation Case",
+    "court": "Supreme Court",
     "date": "reported 2026-12-11",
-    "facts": "Appellants challenged a Punjab and Haryana High Court Division Bench order requiring promotion aspirants to be graduates under amended rules. A Single Judge had earlier applied the 'old vacancy, old rule' principle from YV Rangaiah, which directed that pre-amendment vacancies be governed by the rules existing when they arose. The Division Bench reversed this ruling, and appellants appealed.",
-    "issue": "Whether vacancies arising prior to the amendment of promotion rules must be filled under the old rules or under amended rules requiring a graduate degree.",
-    "holding": "The Supreme Court dismissed the appeals. It held that the 'old vacancy, old rule' principle laid down in YV Rangaiah was expressly overruled by a three-judge bench in State of Himachal Pradesh v. Raj Kumar and followed in State of Orissa v. Sreepati Ranjan Dash. Consequently, aspirants for promotion had to fulfill the amended qualification of being graduates.",
-    "why": "It establishes for litigators that candidates have no vested right to be governed by old promotion rules for pre-existing vacancies once service rules are amended.",
+    "facts": "Daily-wage employees of the Gujarat Secondary Education Board were denied regularisation despite long, uninterrupted service and multiple recommendations. The Gujarat High Court denied relief under Umadevi because the employees were not appointed through a regular selection process and had merely continued beyond their initial term. The employees appealed to the Supreme Court.",
+    "issue": "Whether daily-wage employees who served continuously for decades through irregular appointments can be denied regularisation under the Umadevi precedent.",
+    "holding": "The Supreme Court set aside the High Court judgment, holding that Umadevi bars permanency only for employees appointed through illegal back-door channels, not irregular channels. Irregularly appointed employees who have completed at least ten years of continuous service are eligible for a one-time regularisation measure under M.L. Kesari. Temporary status cannot justify indefinite exploitation.",
+    "why": "Litigators handling service law can use this ruling to distinguish between illegal and irregular appointments, securing regularisation for long-serving temporary workers who completed ten years of service.",
     "sources": [
       {
         "name": "LiveLaw",
-        "url": "https://www.livelaw.in/top-stories/supreme-court-rules-upholds-graduation-requirement-promotion-haryana-562048"
+        "url": "https://www.livelaw.in/supreme-court/temporary-status-cannot-justify-indefinite-exploitation-supreme-court-orders-regularisation-of-daily-wage-workers-who-served-for-decades-562072"
       }
     ]
   },
