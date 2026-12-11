@@ -1,19 +1,15 @@
 {
   "date": "2026-12-11",
-  "updated": "2026-12-11T08:39:17.293Z",
+  "updated": "2026-12-11T16:45:32.375Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-11-1",
-      "headline": "Twisha Sharma death: Supreme Court grants ex-judge Giribala Singh bail, transfers trial to Delhi",
-      "summary": "The Supreme Court granted bail to former judicial officer Giribala Singh and transferred the abetment of suicide trial involving her daughter-in-law to Delhi. A bench of CJI Surya Kant and Justices Joymalya Bagchi and V Mohana noted that custodial interrogation is no longer needed.",
-      "why": "It shows the Supreme Court's power to shift trials to neutral venues to ensure fairness for both victims and accused.",
+      "headline": "Supreme Court Transfers Twisha Sharma Death Case Trial To Delhi, Grants Bail To Mother-in-Law Giribala Singh",
+      "summary": "The Supreme Court transferred the trial in the death case of former model Twisha Sharma from Bhopal to Delhi's Rouse Avenue District Courts on Friday. It also granted bail to her mother-in-law, Giribala Singh.",
+      "why": "It shows how the Supreme Court transfers trials to neutral venues to ensure fairness for both parties.",
       "category": "Supreme Court",
       "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/twisha-sharma-death-supreme-court-grants-ex-judge-giribala-singh-bail-transfers-trial-to-delhi"
-        },
         {
           "name": "LiveLaw",
           "url": "https://www.livelaw.in/top-stories/supreme-court-transfers-twisha-sharma-death-case-trial-to-delhi-grants-bail-to-mother-in-law-giribala-singh-562121"
@@ -22,48 +18,48 @@
     },
     {
       "id": "n-2026-12-11-2",
-      "headline": "Sohrabuddin Encounter Case: Supreme Court Questions CBI Over 92 Witnesses Turning Hostile, Says Credibility Of Justice System At Stake",
-      "summary": "The Supreme Court questioned the CBI over 92 prosecution witnesses turning hostile in the 2005 Sohrabuddin Shaikh encounter case. A bench expressed serious concern, stating the credibility of the justice system is at stake while reserving its order on the acquittal plea.",
-      "why": "It highlights serious judicial concerns regarding witness protection and the high rate of hostile witnesses in criminal trials.",
+      "headline": "'Heavens Won't Fall With One Adjournment': Supreme Court Directs To Defer Trial Against Senthil Balaji",
+      "summary": "The Supreme Court directed the Tamil Nadu trial court on Friday to defer proceedings in the cash-for-jobs corruption case involving former Minister V Senthil Balaji to a date after January 7.",
+      "why": "It highlights the Supreme Court's supervisory jurisdiction over trial court proceedings and scheduling.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/sohrabuddin-encounter-case-supreme-court-questions-cbi-over-92-witnesses-turning-hostile-says-credibility-of-justice-system-at-stake-562119"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-tamil-nadu-minister-senthil-balaji-cash-for-jobs-case-trial-court-to-defer-proceedings-until-sc-final-hearing-562226"
         }
       ]
     },
     {
       "id": "n-2026-12-11-3",
-      "headline": "Supreme Court refuses to entertain plea to modify mandatory law practice rule for judicial appointments",
-      "summary": "The Supreme Court refused to entertain a plea seeking modification of its judgment making one year of legal practice mandatory for judicial appointments. The bench rejected requests to count law clerk experience towards the eligibility requirement.",
-      "why": "It clarifies the strict enforcement of mandatory legal practice rules for entering the judicial services.",
+      "headline": "Supreme Court orders pension revision for bank retirees on par with ex-RBI officers",
+      "summary": "The Supreme Court directed banks on Friday to revise pensions for eligible retired employees on par with RBI pensioners, following a 1993 bipartite settlement in MC Singla & Ors v. Union of India & Ors.",
+      "why": "It establishes enforceable pension parity obligations for banks bound by the 1993 IBA settlement.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/supreme-court-refuses-to-entertain-plea-to-modify-mandatory-law-practice-rule-for-judicial-appointments"
+          "url": "https://www.barandbench.com/news/litigation/supreme-court-orders-pension-revision-for-bank-retirees-on-par-with-ex-rbi-officers"
         }
       ]
     },
     {
       "id": "n-2026-12-11-4",
-      "headline": "Can't rewrite Constitution: Supreme Court refuses to entertain plea seeking direct election of PM, CMs",
-      "summary": "The Supreme Court dismissed a PIL seeking direct popular election of the Prime Minister and Chief Ministers instead of selection by ruling party MPs and MLAs. The bench observed that the judiciary cannot rewrite the Constitution.",
-      "why": "It reaffirms the constitutional limits of judicial review against demands to alter core democratic election mechanisms.",
+      "headline": "Plea Before Supreme Court Equates Legal Immunity Of CEC, Election Commissioners To Ravana's 'Amritkund'",
+      "summary": "Chief Justice of India Surya Kant's bench adjourned a fresh petition challenging the legal immunity of the CEC and Election Commissioners under Section 16 of the CEC Act, expressing displeasure over repeated filings.",
+      "why": "It demonstrates the Court's intolerance toward repetitive PILs challenging statutory immunities.",
       "category": "Supreme Court",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/cant-rewrite-constitution-supreme-court-refuses-to-entertain-plea-seeking-direct-election-of-pm-cms"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-section-16-cec-act-legal-immunity-to-cec-election-commissioners-not-to-be-listed-until-decision-in-main-matter-lok-prahari-562210"
         }
       ]
     },
     {
       "id": "n-2026-12-11-5",
       "headline": "Banks That Were IBA Members In 1993 Obliged To Update Retirees' Pensions On Lines Of Scheme For RBI Pensioners : Supreme Court",
-      "summary": "The Supreme Court directed banks that were Indian Banks' Association members in 1993 to update retirees' pensions. A bench held these banks bound by their Bipartite Settlement commitment to follow the RBI pension scheme formula.",
-      "why": "It enforces collective bargaining agreements and ensures parity in pension benefits for bank retirees.",
+      "summary": "The Supreme Court held that banks that were Indian Banks' Association members in 1993 must update retirees' pensions on the lines of the RBI pension scheme pursuant to the 1993 Bipartite Settlement.",
+      "why": "It reinforces the binding nature of industry-wide bipartite settlements on member banks regarding pensions.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -74,113 +70,117 @@
     },
     {
       "id": "n-2026-12-11-6",
-      "headline": "Supreme Court urges major corporations to set up mediation cells, lauds Reliance-Centre settlement in KG dispute",
-      "summary": "The Supreme Court urged major corporations to establish internal mediation cells to resolve commercial disputes efficiently. CJI Surya Kant lauded Reliance Industries and the Centre for settling their gas migration dispute via mediation.",
-      "why": "It promotes institutionalized alternate dispute resolution to reduce the burden of prolonged corporate litigation.",
-      "category": "Supreme Court",
+      "headline": "Wrestler Vinesh Phogat Moves Delhi High Court Against WFI's Six-Month Suspension",
+      "summary": "Wrestler Vinesh Phogat filed a plea in the Delhi High Court challenging her six-month suspension by the Wrestling Federation of India, arguing she learned of the ban through media reports.",
+      "why": "It highlights administrative law challenges regarding lack of notice and due process in sports bodies.",
+      "category": "High Courts",
       "sources": [
         {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/wrestler-vinesh-phogat-moves-delhi-high-court-against-wfis-six-month-suspension-562233"
+        },
+        {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/supreme-court-urges-major-corporations-to-set-up-mediation-cells-lauds-reliance-centre-settlement-in-kg-dispute"
+          "url": "https://www.barandbench.com/news/vinesh-phogat-moves-delhi-high-court-for-stay-on-wfis-6-month-suspension"
         }
       ]
     },
     {
       "id": "n-2026-12-11-7",
-      "headline": "Delhi High Court Permits Lawrence Bishnoi's Brother To Attend Father's Funeral & Post Last Rites Rituals Virtually From Jail",
-      "summary": "The Delhi High Court permitted gangster Anmol Bishnoi to virtually attend his father's funeral and post-last rites rituals from jail. Justice Girish Kathpalia granted the humanitarian relief for seven days with strict conditions.",
-      "why": "It highlights courts granting virtual access to penal inmates for family events on humanitarian grounds.",
+      "headline": "Bengaluru Court Denies Anticipatory Bail To BJP MLA Prabhu Chavan In RTI Activist Murder Case Linked To Ram Temple Funds Allegations",
+      "summary": "A Bengaluru Special Court rejected BJP MLA Prabhu Chavan's anticipatory bail plea on Friday regarding the murder of RTI activist Deepak Patil, who had raised Ram Temple fund allegations.",
+      "why": "It underscores the strict judicial approach in denying anticipatory relief for serious criminal charges.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-permits-lawrence-bishnois-brother-to-attend-fathers-funeral-post-last-rites-rituals-virtually-from-jail-562092"
+          "url": "https://www.livelaw.in/news-updates/prabhu-chavan-anticipatory-bail-rti-activist-murder-case-ram-temple-562232"
         },
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/delhi-high-court-allows-lawrence-bishnois-brother-to-witness-fathers-last-rites-through-vc-for-7-days"
+          "url": "https://www.barandbench.com/news/litigation/no-anticipatory-bail-for-bjp-mla-prabhu-chavan-in-murder-case-of-rti-activist-who-alleged-ram-mandir-funds-racket"
         }
       ]
     },
     {
       "id": "n-2026-12-11-8",
-      "headline": "SARFAESI",
-      "summary": "The Supreme Court dismissed an SLP against a Bombay High Court ruling allowing a District Magistrate to hand mortgaged property possession to an ARC under the SARFAESI Act. The bench upheld the alternative implementation procedure.",
-      "why": "It clarifies asset recovery procedures and the execution powers of District Magistrates under the SARFAESI Act.",
+      "headline": "Income Tax",
+      "summary": "The Supreme Court recalled its December 3 order directing High Courts not to pronounce judgments on reassessment notices, clarifying on December 8 that HCs should follow a three-judge bench's April 10 directions.",
+      "why": "It highlights judicial correction regarding conflicting benches and adherence to established precedent.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/supreme-court-refuses-interfere-bombay-hc-ruling-handing-possession-asset-reconstruction-company-562107"
+          "url": "https://www.livelaw.in/top-stories/income-tax-supreme-court-recalls-order-asking-high-courts-not-to-pronounce-reserved-judgments-on-jao-fao-reassessment-issue-562193"
         }
       ]
     },
     {
       "id": "n-2026-12-11-9",
-      "headline": "Requiring English As A Compulsory B.Ed. Subject For English Teachers' Recruitment Is Not Arbitrary: HP High Court",
-      "summary": "The Himachal Pradesh High Court ruled that requiring English as a compulsory B.Ed subject for English teachers is not arbitrary. A division bench held that setting educational qualifications falls squarely within the State's policy domain.",
-      "why": "It upholds the executive's policy-making powers in prescribing specific academic criteria for public employment.",
+      "headline": "State Bar Council Can Intervene In Bar Association Elections If Authorised By Association's Own Bylaws: MP High Court",
+      "summary": "The Madhya Pradesh High Court held that the State Bar Council can intervene in Bar Association elections if authorized by the association's bylaws, upholding an ad hoc committee's appointment.",
+      "why": "It clarifies the limits of statutory bar council intervention in the internal elections of bar associations.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/himachal-pradesh-high-court/himachal-pradesh-high-court-recruitment-eligibility-criteria-policy-matters-arbitrary-561931"
+          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-daba-bylaws-allows-state-bar-council-to-constitute-ad-hoc-committee-562238"
         }
       ]
     },
     {
       "id": "n-2026-12-11-10",
-      "headline": "Sabarimala Overcrowding: Kerala High Court Orders Strict Enforcement Of 90,000 Daily Pilgrim Cap; Restricts Spot Bookings",
-      "summary": "The Kerala High Court ordered strict enforcement of the 90,000 daily pilgrim cap at Sabarimala Temple to prevent overcrowding. The bench issued several regulatory directions to the police, TDB, and transport authorities.",
-      "why": "It shows judicial intervention in crowd management and safety protocols at major religious shrines.",
+      "headline": "Calcutta High Court Sets Aside Passport Impounding Order, Slams Authorities For Impounding Passport Before Issuing Formal Order",
+      "summary": "The Calcutta High Court set aside an order impounding a man's passport after finding that authorities impounded the document at the airport two days before issuing the formal order.",
+      "why": "It penalizes administrative arbitrariness and procedural non-compliance by passport authorities.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-orders-strict-enforcement-of-90000-daily-cap-at-sabarimala-562124"
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-sets-aside-passport-impounding-order-slams-authorities-for-impounding-passport-before-issuing-formal-order-562237"
         }
       ]
     },
     {
       "id": "n-2026-12-11-11",
-      "headline": "Torii by Gauri Khan challenges FDA licence suspension in Bombay High Court",
-      "summary": "Torii restaurant, co-owned by Gauri Khan, challenged an FDA licence suspension notice in the Bombay High Court. The plea argues that the regulator bypassed standard warning rules despite a high inspection score.",
-      "why": "It tests the procedural fairness of administrative food safety actions taken against commercial establishments.",
+      "headline": "Tender Irregularities Scam",
+      "summary": "The Directorate of Vigilance and Anti-Corruption informed the Madras High Court that it filed two chargesheets in a tender irregularities scam involving former Minister SP Velumani.",
+      "why": "It updates litigators on the progress of corruption prosecutions against former public officials.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/torii-by-gauri-khan-challenges-fda-licence-suspension-in-bombay-high-court"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-tender-irregularities-scam-chargesheet-filed-562236"
         }
       ]
     },
     {
       "id": "n-2026-12-11-12",
-      "headline": "Cattle Owner Can't Be Directed To Reimburse Gaushala For Maintenance Of Seized Cattle Without Formal Custody Order & Bond: Gauhati High…",
-      "summary": "The Gauhati High Court set aside a Magistrate's order forcing a cattle owner to reimburse a Gaushala for maintenance costs of seized animals. The bench ruled that prescribed statutory rules for formal custody and bonds were ignored.",
-      "why": "It ensures procedural compliance with animal welfare rules before imposing financial liabilities on owners.",
-      "category": "High Courts",
+      "headline": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
+      "summary": "A Kyiv car bombing killed four people including a senior military commander, while a Russian bus strike in Zaporizhzhia killed 20 amid the ongoing Ukraine conflict.",
+      "why": "It reports major international security developments impacting global conflict zones.",
+      "category": "World",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/gauhati-high-court/cattle-owner-not-reimburse-gaushala-maintain-seized-cattle-without-formal-custody-562067"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Twisha Sharma death case",
-    "court": "Supreme Court",
-    "date": "2026-12-11",
-    "facts": "Noida-based Twisha Sharma married Bhopal-based lawyer Samarth Singh after meeting on a dating app. Five months later, she was found hanging at her matrimonial home in Bhopal on May 12. Her family alleged dowry harassment and cruelty by her husband and in-laws, including mother-in-law and former judicial officer Giribala Singh.",
-    "issue": "Whether former judicial officer Giribala Singh should be granted bail and whether the trial should be transferred out of Madhya Pradesh.",
-    "holding": "The Supreme Court granted bail to Giribala Singh on the condition that she shall not influence witnesses, and transferred the trial to Delhi's Rouse Avenue courts.",
-    "why": "It demonstrates how the apex court exercises its jurisdiction to shift trials to neutral venues to guarantee a fair trial for both victims and accused.",
+    "title": "Twisha Sharma Death Case Trial Transfer / Giribala Singh Bail Plea",
+    "court": "Supreme Court of India",
+    "date": "2026-05-28",
+    "facts": "The trial in the death case of former model Twisha Sharma was ongoing in Bhopal. Twisha's father, Navnidhi Sharma, filed a transfer petition. Giribala Singh, the 64-year-old mother-in-law and a war widow, challenged the Madhya Pradesh High Court's refusal of bail. She had been in custody since her arrest on May 28, 2026, and the investigation and chargesheet were complete.",
+    "issue": "Whether the trial should be transferred to a neutral venue, and whether the mother-in-law is entitled to bail.",
+    "holding": "The Supreme Court transferred the trial from Bhopal to Delhi's Rouse Avenue District Courts and granted bail to the mother-in-law, Giribala Singh.",
+    "why": "It sets a precedent on transferring criminal trials to neutral venues to ensure dispassionate proceedings and outlines grounds for granting bail post-chargesheet.",
     "sources": [
-      {
-        "name": "Bar & Bench",
-        "url": "https://www.barandbench.com/news/litigation/twisha-sharma-death-supreme-court-grants-ex-judge-giribala-singh-bail-transfers-trial-to-delhi"
-      },
       {
         "name": "LiveLaw",
         "url": "https://www.livelaw.in/top-stories/supreme-court-transfers-twisha-sharma-death-case-trial-to-delhi-grants-bail-to-mother-in-law-giribala-singh-562121"
