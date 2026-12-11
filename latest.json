@@ -1,13 +1,52 @@
 {
-  "date": "2026-12-10",
-  "updated": "2026-12-10T15:37:09.195Z",
-  "generator": "rules",
+  "date": "2026-12-11",
+  "updated": "2026-12-11T00:28:56.564Z",
+  "generator": "ai",
   "brief": [
     {
-      "id": "n-2026-12-10-1",
+      "id": "n-2026-12-11-1",
+      "headline": "Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Disputed Tree For Urs Festival",
+      "summary": "The Supreme Court on Thursday barred the Thiruparankundram Sikandar Badushah Dargah from hoisting a ceremonial Urs flag at a disputed tree. It directed hoisting inside dargah premises with CRPF consultation. The Court also banned animal sacrifice, cooking, and non-vegetarian food on the hill.",
+      "why": "It regulates religious rites and festival practices at disputed sites to maintain peace and balance competing communal claims.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-bars-thiruparankundram-dargah-from-hoisting-flag-at-tree-for-urs-festival-561947"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-11-2",
+      "headline": "Supreme Court Daily Round-Up : December 10, 2026",
+      "summary": "The Supreme Court's December 10, 2026 roundup highlighted multiple proceedings. The Court flagged Delhi women's safety gaps from CCTV and police shortages. It also noted vacant Assam human rights posts and received an exemption plea from Tamil Nadu's Chief Secretary.",
+      "why": "It tracks active public interest litigation and administrative accountability matters across different states.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-10-2026-562040"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-11-3",
+      "headline": "'Old Vacancy, Old Rule' Dictum Has Been Overruled: Supreme Court",
+      "summary": "The Supreme Court dismissed appeals against a Punjab and Haryana High Court decision requiring graduates for promotions. A bench of Justices Dipankar Datta and Sheel Nagu held that the 'old vacancy, old rule' principle from YV Rangaiah has been expressly overruled.",
+      "why": "It establishes that vacancies arising prior to service rule amendments are governed by newly amended qualifications.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-rules-upholds-graduation-requirement-promotion-haryana-562048"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-11-4",
       "headline": "Thiruparankundram",
-      "summary": "Temple never objected to the flag-hoisting, and the opposition is coming from a \"fringe group\", he said.",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "Senior Advocate Huzefa Ahmadi told the Supreme Court that the Thiruparankundram Dargah has hoisted the Urs flag at the disputed site for a century. He submitted that the temple never objected and the event was a multi-faith practice until opposition arose from a fringe group.",
+      "why": "It illustrates legal arguments surrounding customary religious practices, historical harmony, and opposing claims at sacred sites.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +56,10 @@
       ]
     },
     {
-      "id": "n-2026-12-10-2",
+      "id": "n-2026-12-11-5",
       "headline": "All India Judicial Services To Become A Reality?",
-      "summary": "The Constitution has allowed an All India Judicial Service since 1976, yet fifty years on, there still isn't one. Now Chief Justice of India Surya Kant has raised it in court. What did he say, and why...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "Chief Justice of India Surya Kant raised the issue of an All India Judicial Service in the Supreme Court. Although the Constitution has permitted such a service since 1976, it has remained pending for fifty years.",
+      "why": "It revives debate on national-level judicial appointments and long-pending structural reforms for the subordinate judiciary.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +69,10 @@
       ]
     },
     {
-      "id": "n-2026-12-10-3",
+      "id": "n-2026-12-11-6",
       "headline": "Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To SIR-Deleted Voters",
-      "summary": "In the West Bengal SIR matter, Advocate Prashant Bhushan today alleged before the Supreme Court that the West Bengal government is depriving voters deleted from electoral lists after the SIR exercise...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "Advocate Prashant Bhushan alleged in the Supreme Court that West Bengal is denying at least six welfare schemes to voters deleted under the SIR exercise. He argued this violates court orders clarifying that deletion from rolls cannot automatically deny social benefits.",
+      "why": "It tests whether administrative removal from electoral rolls can lawfully be used to deprive citizens of social welfare schemes.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -43,10 +82,10 @@
       ]
     },
     {
-      "id": "n-2026-12-10-4",
+      "id": "n-2026-12-11-7",
       "headline": "Supreme Court To First Test Validity Of CAPF Act Before Deciding Contempt Pleas Against IPS Deputations",
-      "summary": "The Supreme Court on Wednesday (December 9) said it would first examine the constitutional validity of the Central Armed Police Forces (General Administration) Act, 2026, before proceeding to decide...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "The Supreme Court on Wednesday (December 9) decided to first examine the validity of the Central Armed Police Forces Act, 2026. A bench of Justice Manoj Misra and Justice Ujjal Bhuyan will hear this alongside contempt pleas over IPS deputations to CAPFs.",
+      "why": "It clarifies that statutory validity will be adjudicated before deciding contempt petitions alleging breach of court orders.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -56,57 +95,49 @@
       ]
     },
     {
-      "id": "n-2026-12-10-5",
-      "headline": "Delhi High Court seeks explanation from sessions judge over AI prompt in order",
-      "summary": "The Delhi High Court has sought an explanation from an additional sessions judge (ASJ) whose order appeared to have been aided by artificial intelligence (AI). Justice Girish Kathpalia noted that the judge’s order contai",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
+      "id": "n-2026-12-11-8",
+      "headline": "Votes Secured Through Corrupt Practice Must Be Excluded, Runner-Up Can Be Declared Winner Without Fresh Poll : Supreme Court",
+      "summary": "The Supreme Court held that a runner-up can be declared the winner without fresh elections if a candidate's win is voided for corrupt practices. A bench of Justices J.B. Pardiwala and K. Vinod Chandran noted this applies if the other candidate would have secured a valid majority.",
+      "why": "It provides a mechanism to avoid fresh elections when votes obtained through corrupt practices can be separated from valid votes.",
+      "category": "Supreme Court",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order"
-        },
-        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-suspects-sessions-court-order-was-generated-using-ai-seeks-judges-explanation-562017"
+          "url": "https://www.livelaw.in/supreme-court/votes-secured-through-corrupt-practice-must-be-excluded-runner-up-can-be-declared-winner-without-fresh-poll-supreme-court-561988"
         }
       ]
     },
     {
-      "id": "n-2026-12-10-6",
-      "headline": "CJP's Saurav Das, Ashutosh Ranka Move Delhi Court Seeking Return Of Seized Phones In Jantar Mantar Case; Allege Tampering",
-      "summary": "Congress Janta Party (CJP) activists Saurav Das and Ashutosh Ranka have approached Delhi's Patiala House Court seeking the return of their mobile phones which were seized by the police when they tried to enter Jantar Man",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "id": "n-2026-12-11-9",
+      "headline": "PMLA",
+      "summary": "The Supreme Court held that the limitation period under Section 42 of the PMLA begins when the Appellate Tribunal order is communicated per rules. A bench of Justices Joymalya Bagchi and V. Mohana ruled it does not run from order pronouncement or website uploading.",
+      "why": "It clarifies limitation rules under PMLA, ensuring litigants are not prejudiced before receiving formal statutory communication.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/news-updates/cjps-saurav-das-ashutosh-ranka-move-delhi-court-seeking-return-of-seized-phones-in-jantar-mantar-case-allege-tampering-562030"
-        },
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/cjps-saurav-das-ashutosh-ranka-move-delhi-court-seeking-return-of-their-mobile-phones-seized-by-police"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-pmla-limitation-period-be-computed-from-date-of-presentation-of-appeal-not-date-when-delay-condonation-application-filed-561979"
         }
       ]
     },
     {
-      "id": "n-2026-12-10-7",
-      "headline": "\"Very strange\": Delhi High Court asks how IndianOil-Adani got access to Centre's affidavit before it did",
-      "summary": "The Delhi High Court on Thursday quizzed a senior official of IndianOil-Adani Gas Private Limited after the company, which was not party to a case before the Court, obtained access to the entire records of a case, includ",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "id": "n-2026-12-11-10",
+      "headline": "Kerala High Court Closes Suo Motu Proceedings Concerning Nandagovindam Bhajans Concert At Sabarimala",
+      "summary": "The Kerala High Court on Thursday (December 10) closed suo motu proceedings regarding a 'Nandagovindam Bhajans' concert at Sabarimala. A Division Bench had earlier refused permission for the concert, prioritizing pilgrim safety, crowd management, and basic amenities.",
+      "why": "It highlights judicial oversight over temple administration to safeguard crowd management and devotee welfare.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/very-strange-delhi-high-court-asks-how-indianoil-adani-got-access-to-centres-affidavit-before-it-did"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-nandagovindam-bhajans-concert-sabarimala-562047"
         }
       ]
     },
     {
-      "id": "n-2026-12-10-8",
+      "id": "n-2026-12-11-11",
       "headline": "Kerala High Court Expresses 'Strong Displeasure' Over Doctor's Arrest In Rape Case Despite Indicating Interim Protection",
-      "summary": "The Kerala High Court on Thursday (December 10) granted 10-days interim bail to Dr. Johnson K. Varghese, who was arrested yesterday in the rape case alleged against him.Dr. Justice Kauser Edappagath...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Kerala High Court on Thursday (December 10) granted 10 days interim bail to Dr. Johnson K. Varghese in a rape case. Justice Kauser Edappagath expressed displeasure over the police arresting him while anticipatory bail was pending after relief was indicated in open court.",
+      "why": "It highlights judicial disapproval when police arrest an accused despite oral indications of interim protection by the court.",
       "category": "High Courts",
       "sources": [
         {
@@ -116,10 +147,10 @@
       ]
     },
     {
-      "id": "n-2026-12-10-9",
+      "id": "n-2026-12-11-12",
       "headline": "Possessing Years Of Experience Doesn't Make One Eligible For Appointment; Employer Can Examine Its Nature & Authenticity: MP High Court",
-      "summary": "The Madhya Pradesh High Court has observed that merely possessing the required number of years of experience does not automatically entitle a candidate to have such experience accepted for the purpose...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Madhya Pradesh High Court held that having the required years of experience does not automatically make a candidate eligible for appointment. In a Botany Professor recruitment case, the Court held that employers have the right to examine experience nature and authenticity.",
+      "why": "It clarifies that employers can evaluate the quality and genuineness of past experience, not merely its numerical duration.",
       "category": "High Courts",
       "sources": [
         {
@@ -127,46 +158,22 @@
           "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-having-required-years-of-experience-does-not-automatically-mean-acceptance-of-experience-562021"
         }
       ]
-    },
-    {
-      "id": "n-2026-12-10-10",
-      "headline": "Karnataka High Court refuses to entertain PIL challenging State's Bharat Jodo Yuva Sanghas scheme",
-      "summary": "The Karnataka High Court on Thursday refused to entertain a Public Interest Litigation (PIL) petition challenging the State government's decision to establish approximately 10,000 'Bharat Jodo Yuva Sanghas' across Karnat",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/karnataka-high-court-refuses-to-entertain-pil-challenging-states-bharat-jodo-yuva-sanghas-scheme"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-10-11",
-      "headline": "Mother Taking Away Minor Child From Father's Custody Is Not Kidnapping If She Hasn't Been Divested Of Guardianship: P&H High Court",
-      "summary": "The Punjab and Haryana High Court has held that a mother who takes her minor child from the father's custody does not commit kidnapping when no court order has removed her guardianship. As a natural...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/mother-taking-child-fathers-custody-not-kidnapping-if-not-divested-of-guardianship-562025"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-10-12",
-      "headline": "Madras High Court Defers NIRF Rankings In Four Categories Till December 21 Amid Challenge To Negative Marking Method",
-      "summary": "The Madras High Court has directed the Central Government and the National Board of Accreditation to defer the 2026 NIRF ranking for four categories – Overall, Engineering, Universities, and...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-defer-nirf-2026-ranking-interim-order-562024"
-        }
-      ]
     }
   ],
+  "judgment": {
+    "title": "Overruling of 'Old Vacancy, Old Rule' Principle",
+    "court": "Supreme Court of India",
+    "date": "reported 2026-12-11",
+    "facts": "Appellants challenged a Punjab and Haryana High Court Division Bench order requiring promotion aspirants to be graduates under amended rules. A Single Judge had earlier applied the 'old vacancy, old rule' principle from YV Rangaiah, which directed that pre-amendment vacancies be governed by the rules existing when they arose. The Division Bench reversed this ruling, and appellants appealed.",
+    "issue": "Whether vacancies arising prior to the amendment of promotion rules must be filled under the old rules or under amended rules requiring a graduate degree.",
+    "holding": "The Supreme Court dismissed the appeals. It held that the 'old vacancy, old rule' principle laid down in YV Rangaiah was expressly overruled by a three-judge bench in State of Himachal Pradesh v. Raj Kumar and followed in State of Orissa v. Sreepati Ranjan Dash. Consequently, aspirants for promotion had to fulfill the amended qualification of being graduates.",
+    "why": "It establishes for litigators that candidates have no vested right to be governed by old promotion rules for pre-existing vacancies once service rules are amended.",
+    "sources": [
+      {
+        "name": "LiveLaw",
+        "url": "https://www.livelaw.in/top-stories/supreme-court-rules-upholds-graduation-requirement-promotion-haryana-562048"
+      }
+    ]
+  },
   "items": []
 }
