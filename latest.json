@@ -1,13 +1,65 @@
 {
   "date": "2026-12-12",
-  "updated": "2026-12-12T00:41:22.018Z",
+  "updated": "2026-12-12T06:00:56.599Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-12-1",
+      "headline": "'Why 11 Cases Against Him?': Supreme Court Stays Arrest Of UP Investigative Journalist Satyendra Kumar",
+      "summary": "The Supreme Court granted interim protection from arrest to UP investigative journalist Satyendra Kumar on Thursday. A bench of Justices JB Pardiwala and Vinod K Chandran asked the state about 11 cases against him and directed it to submit a comprehensive status report.",
+      "why": "It shows judicial scrutiny over multiple criminal cases against journalists and the court's willingness to grant interim relief while seeking state accountability.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/why-11-cases-against-him-supreme-court-grants-protection-to-up-journalist-562262"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-12-2",
+      "headline": "Motor Accidents",
+      "summary": "A three-judge Supreme Court bench clarified that the 10% periodic increase in motor accident compensation under conventional heads depends on the date the case is decided. The bench noted it does not depend on the date of the accident under the Pranay Sethi dictum.",
+      "why": "This sets the correct operational timeline for computing enhanced compensation under conventional heads in motor accident claim adjudications.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/motor-accidents-supreme-court-allows-claimants-to-re-apply-if-10-hike-as-per-pranay-sethi-wasnt-given-in-cases-decided-after-oct-31-2020-562254"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-12-3",
+      "headline": "Supreme Court Stays Magistrate's Direction To Telangana MLA Koushik Reddy To Give Voice Sample",
+      "summary": "The Supreme Court stayed a Telangana Magistrate Court order permitting the CID to take voice samples of BRS MLA Paadi Koushik Reddy and another person. Police sought the samples to compare with videos allegedly containing derogatory communal remarks against the Karimnagar CP.",
+      "why": "It highlights the limits and judicial review of magistrate orders directing accused individuals to submit specimen voice samples for police comparison.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-stays-magistrates-direction-to-telangana-mla-koushik-reddy-to-give-voice-sample-562253"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-12-4",
+      "headline": "Supreme Court Daily Round-Up : December 11, 2026",
+      "summary": "The Supreme Court's December 11, 2026 daily round-up includes reports on regularising long-serving daily-wage workers and ruling that mere presence at a secondary location does not establish culpability.",
+      "why": "It flags updates on key labour rights protections against indefinite exploitation and criminal liability standards.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-11-2026-562252"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-12-5",
       "headline": "Supreme Court Transfers Twisha Sharma Death Case Trial To Delhi, Grants Bail To Mother-in-Law Giribala Singh",
-      "summary": "The Supreme Court on Friday transferred the Twisha Sharma death case trial from Bhopal to Delhi's Rouse Avenue Courts. A bench led by CJI Surya Kant also granted bail to her mother-in-law Giribala Singh, noting the probe was complete and a chargesheet had been filed.",
-      "why": "It shows when the Supreme Court will transfer a trial to a neutral jurisdiction and grant bail once an investigation concludes.",
+      "summary": "The Supreme Court transferred the trial in Twisha Sharma's death case from Bhopal to Delhi's Rouse Avenue District Courts. A bench led by CJI Surya Kant also granted bail to her mother-in-law Giribala Singh, noting investigation is complete and chargesheet has been filed.",
+      "why": "It highlights when trials can be shifted to neutral venues and bail granted to custody-bound accused after investigation concludes.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +69,10 @@
       ]
     },
     {
-      "id": "n-2026-12-12-2",
+      "id": "n-2026-12-12-6",
       "headline": "'Heavens Won't Fall With One Adjournment': Supreme Court Directs To Defer Trial Against Senthil Balaji",
-      "summary": "The Supreme Court directed a Tamil Nadu trial court to defer proceedings in the cash-for-jobs case against former Minister V Senthil Balaji until after January 7. A bench led by CJI Surya Kant passed the order while hearing petitions involving the de-clubbing of cases against him.",
-      "why": "It demonstrates the Supreme Court's supervisory power to temporarily stay or defer trial proceedings pending related applications before it.",
+      "summary": "The Supreme Court directed a Tamil Nadu trial court to defer proceedings in the cash-for-jobs corruption case against former minister V Senthil Balaji past January 7. A bench led by CJI Surya Kant issued the direction while hearing requests regarding de-clubbing of cases.",
+      "why": "It shows the apex court exercising control over trial court schedules during the pendency of clubbing-related challenges.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,103 +82,16 @@
       ]
     },
     {
-      "id": "n-2026-12-12-3",
-      "headline": "Plea Before Supreme Court Equates Legal Immunity Of CEC, Election Commissioners To Ravana's 'Amritkund'",
-      "summary": "The Supreme Court adjourned a fresh plea challenging the legal immunity granted to the Chief Election Commissioner and Election Commissioners under Section 16 of the CEC Act. CJI Surya Kant reprimanded the petitioner for filing repetitive petitions while the main matter remains pending.",
-      "why": "It highlights the court's disapproval of multiple repetitive petitions on an issue that is already under consideration.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-section-16-cec-act-legal-immunity-to-cec-election-commissioners-not-to-be-listed-until-decision-in-main-matter-lok-prahari-562210"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-12-4",
-      "headline": "Banks That Were IBA Members In 1993 Obliged To Update Retirees' Pensions On Lines Of Scheme For RBI Pensioners : Supreme Court",
-      "summary": "The Supreme Court held that banks that were IBA members in 1993 must update eligible retired employees' pensions in line with the RBI pension scheme. A bench of Justices Vikram Nath and Sandeep Mehta ruled that banks remain bound by the Bipartite Settlement dated October 29, 1993.",
-      "why": "It clarifies that historical bipartite settlements create enforceable obligations on member banks regarding retiree pension parity.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/banks-that-were-iba-members-in-1993-obliged-to-update-retirees-pensions-on-lines-of-scheme-for-rbi-pensioners-supreme-court-562108"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-12-5",
-      "headline": "Supreme Court Pulls Up Culture Ministry Secretary For Failing To Appear In Heritage Monuments Case",
-      "summary": "The Supreme Court pulled up the Secretary of the Ministry of Culture for failing to appear in person despite specific orders. A bench of Justices Ahsanuddin Amanullah and NK Singh questioned the non-compliance during proceedings on monitoring neglected heritage structures in Delhi.",
-      "why": "It serves as a reminder to litigators that administrative non-compliance with direct court appearance orders invites strict judicial reprimand.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-pulls-up-culture-ministry-secretary-for-failing-to-appear-in-heritage-monuments-case-562188"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-12-6",
-      "headline": "Sohrabuddin Encounter Case: Supreme Court Questions CBI Over 92 Witnesses Turning Hostile, Says Credibility Of Justice System At Stake",
-      "summary": "The Supreme Court reserved its order on a plea challenging the Bombay High Court's acquittal of 22 accused in the 2005 Sohrabuddin encounter case. A bench expressed concern over 92 prosecution witnesses turning hostile and questioned the CBI on its witness protection steps.",
-      "why": "It underscores judicial concern over prosecution witness hostility and the integrity of evidence in high-profile criminal trials.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/sohrabuddin-encounter-case-supreme-court-questions-cbi-over-92-witnesses-turning-hostile-says-credibility-of-justice-system-at-stake-562119"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-12-7",
-      "headline": "Income Tax",
-      "summary": "The Supreme Court recalled its earlier order that barred High Courts from deciding challenges to reassessment notices issued by Jurisdictional Assessing Officers. A bench of Justices JB Pardiwala and K Vinod Chandran directed High Courts to follow an earlier three-judge bench ruling.",
-      "why": "It frees High Courts to resume adjudicating income tax reassessment notices in line with prevailing Supreme Court directions.",
+      "headline": "Defamation cannot lie against Google India over YouTube content: Karnataka High Court",
+      "summary": "The Karnataka High Court quashed criminal defamation proceedings against Google India over content on YouTube. Justice V Srishananda ruled that no defamatory material was on Google's platform and that a search engine cannot be equated with a mobile application.",
+      "why": "It insulates search engines like Google India from direct defamation prosecution arising from user content uploaded to separate platforms like YouTube.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/income-tax-supreme-court-recalls-order-asking-high-courts-not-to-pronounce-reserved-judgments-on-jao-fao-reassessment-issue-562193"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-12-8",
-      "headline": "LiveLaw High Courts Daily Highlights: December 11, 2026",
-      "summary": "The Madras High Court criticized the Tamil Nadu government for failing to remove encroachments in Tiruvannamalai, citing a suspected political nexus. Separately, the Uttar Pradesh Public Service Commission moved the Allahabad High Court regarding a reservation row in the PCS 2026 examination.",
-      "why": "It highlights judicial intervention in local land encroachment issues and state public service reservation controversies.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-11-2026-562243"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-12-9",
-      "headline": "Christian Minority School Can't Dismiss Approved Teacher Merely For Leaving Religious Congregation: Calcutta High Court",
-      "summary": "The Calcutta High Court ruled that a Christian minority school cannot dismiss an approved Assistant Teacher simply for leaving the administering religious congregation. Justice Rai Chattopadhyay held that religious obligations and employment service conditions have distinct legal foundations.",
-      "why": "It establishes that minority educational institutions cannot terminate approved teachers for religious disassociation absent explicit contractual terms.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/calcutta-high-court/2-christian-minority-school-cant-dismiss-approved-teacher-merely-for-leaving-religious-congregation-calcutta-high-court-562195"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-12-10",
-      "headline": "Google India Not Liable For Defamatory Content Published On YouTube: Karnataka High Court Quashes Criminal Case",
-      "summary": "The Karnataka High Court quashed criminal defamation proceedings against Google India concerning videos posted on YouTube about a church priest. Justice V Srishananda held that Google India was distinct from Google LLC, which actually operates the platform hosting the material.",
-      "why": "It reinforces the distinction between local corporate subsidiaries and the overseas parent entities operating digital intermediary platforms.",
-      "category": "High Courts",
-      "sources": [
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/defamation-cannot-lie-against-google-india-over-youtube-content-karnataka-high-court"
+        },
         {
           "name": "LiveLaw",
           "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-criminal-defamation-against-google-india-562242"
@@ -134,44 +99,83 @@
       ]
     },
     {
-      "id": "n-2026-12-12-11",
-      "headline": "State Bar Council Can Intervene In Bar Association Elections If Authorised By Association's Own Bylaws: MP High Court",
-      "summary": "The Madhya Pradesh High Court held that a State Bar Council can intervene in Bar Association elections if empowered by the association's bylaws. A division bench upheld the appointment of an ad hoc committee after the Ashok Nagar District Bar Association missed its election deadline.",
-      "why": "It affirms the authority of State Bar Councils to enforce electoral governance in local bar associations when permitted by internal bylaws.",
+      "id": "n-2026-12-12-8",
+      "headline": "Uttarakhand High Court Sets Aside Garhwal Central University's Resolution Seeking De-Affiliation Of State-Aided Private Colleges",
+      "summary": "The Uttarakhand High Court set aside an HNB Garhwal Central University resolution that approved de-affiliating state-aided private colleges from the 2023-24 session. The bench held the university ignored Regulation 8 of the UGC 2009 affiliation regulations.",
+      "why": "It ensures that university decisions de-affiliating state-aided institutions strictly comply with statutory UGC regulations.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-daba-bylaws-allows-state-bar-council-to-constitute-ad-hoc-committee-562238"
+          "url": "https://www.livelaw.in/high-court/uttarakhand-high-court/uttarakhand-high-court-sets-aside-garhwal-central-university-resolution-de-affiliation-562161"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-12-9",
+      "headline": "Serving Arrest Memo Can't Substitute Furnishing Written Grounds Of Arrest: Madras High Court Sets Aside Remand In NDPS Case",
+      "summary": "The Madras High Court set aside the remand of a person arrested with 26kg of ganja under the NDPS Act. Justice GK Ilanthiraiyan held that serving an arrest memo with particulars cannot substitute furnishing written grounds of arrest at or immediately after the arrest.",
+      "why": "It reinforces the procedural requirement that written grounds of arrest must be supplied, and an arrest memo alone cannot satisfy this mandate.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-communicating-arrest-serving-arrest-memo-not-equal-to-grounds-of-arrest-562263"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-12-10",
+      "headline": "'Stalling Entire Project Uncalled For': Telangana High Court Lifts Stay On Power Transmission Line Work Over Landowner's Objections",
+      "summary": "The Telangana High Court lifted a single judge's stay on POWERGRID's transmission line project, initiated over a landowner's fear of property damage. A division bench ruled that stalling the entire project at this juncture was uncalled for.",
+      "why": "It underscores the reluctance of appellate courts to halt major public infrastructure works over individual property apprehensions.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-interim-stay-stalling-entire-power-transmission-project-uncalled-562245"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-12-11",
+      "headline": "'Go To SC, Ask For An SIR Court': Calcutta High Court Expresses Anguish Over Last-Minute SIR Mentionings",
+      "summary": "The Calcutta High Court voiced displeasure over advocates mentioning Special Intensive Revision (SIR) matters at the last minute. Justice Krishna Rao observed that 15 minutes of daily recess are already set aside for SIR matters and questioned the impact on other litigants.",
+      "why": "It reflects judicial concern over court time management and the effect of repetitive urgent mentionings on the broader case docket.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/go-to-sc-ask-for-an-sir-court-calcutta-high-court-expresses-anguish-over-last-minute-sir-mentionings-562257"
         }
       ]
     },
     {
       "id": "n-2026-12-12-12",
-      "headline": "U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’",
-      "summary": "A 19-year-old man killed one person and injured another in what authorities described as a targeted shooting at the Islamic Dawa Centre in Milwaukee, United States. The local mayor's office confirmed multiple victims, and an investigation into the incident is ongoing.",
-      "why": "It reports on a fatal targeted shooting at a religious center in the United States, which remains under active investigation.",
+      "headline": "Senate passes funding bill to avert US government shutdown",
+      "summary": "The US Senate approved a spending package already passed by the House, averting a government shutdown. The legislation has been sent to President Trump.",
+      "why": "It confirms the passage of crucial federal funding legislation, maintaining uninterrupted operations across the US government.",
       "category": "World",
       "sources": [
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-senate-passes-stopgap-bill-to-avert-govt-shutdown-sends-to-trumps-desk-for-signature/article71806826.ece"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Twisha Sharma Death Case Trial Transfer and Bail Matter",
+    "title": "Twisha Sharma Death Case Trial Transfer and Bail Plea",
     "court": "Supreme Court of India",
     "date": "reported 2026-12-12",
-    "facts": "Twisha Sharma's father sought the transfer of her death case trial from Bhopal to Delhi. Co-accused mother-in-law Giribala Singh, a 64-year-old retired judge and war widow in custody since May 28, 2026, challenged the Madhya Pradesh High Court's denial of bail. The investigation was completed, the chargesheet was filed, and the case was committed for trial.",
-    "issue": "Whether the trial should be transferred to a neutral jurisdiction and whether the accused mother-in-law was entitled to bail after the completion of the investigation.",
-    "holding": "The Supreme Court transferred the trial to Rouse Avenue District Courts in Delhi to ensure it proceeds dispassionately at a neutral place. It also granted bail to Giribala Singh, holding that no further custodial interrogation was required since the probe was complete and the chargesheet had been filed.",
-    "why": "It highlights that trials can be shifted to neutral venues in the interest of both parties, and bail may be granted when custodial interrogation is no longer needed after chargesheeting.",
+    "facts": "Twisha Sharma, a former model and actress, died, and her death case was pending trial in Bhopal. Her father, Navnidhi Sharma, filed a transfer petition seeking to shift the trial outside Bhopal. In the same matter, Twisha's mother-in-law, 64-year-old retired judge and war widow Giribala Singh, moved the court challenging the Madhya Pradesh High Court's refusal to grant her bail. Singh had been in custody since May 28, 2026. By the time of…",
+    "issue": "Whether the trial in the death case should be transferred outside Bhopal to ensure fairness, and whether Giribala Singh should be granted bail.",
+    "holding": "The Supreme Court allowed the transfer petition, transferring the trial from Bhopal to the Rouse Avenue District Courts in Delhi from the stage it had reached, with all connected applications moved to the Delhi High Court. The bench held that it is in the interest of both the victim's family and the accused that the trial be conducted in a dispassionate manner at a neutral venue. The bench also granted bail to Giribala Singh, holding that no…",
+    "why": "It demonstrates the Supreme Court's power to transfer criminal trials to neutral venues to ensure fairness, while granting bail to long-detained accused persons when investigation is complete.",
     "sources": [
       {
         "name": "LiveLaw",
