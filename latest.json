@@ -1,13 +1,56 @@
 {
   "date": "2026-12-13",
-  "updated": "2026-12-13T04:47:48.722Z",
+  "updated": "2026-12-13T07:01:11.940Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-13-1",
+      "headline": "Supreme Court 3-judge bench led by Justice MM Sundresh to hear fresh bail pleas by Umar Khalid, Sharjeel Imam",
+      "summary": "The Supreme Court has formed a three-judge bench of Justices MM Sundresh, PB Varale, and NK Singh to hear fresh bail pleas by Umar Khalid and Sharjeel Imam. The matter arises from the Delhi riots larger conspiracy case. The bench will begin hearing the pleas on December 16.",
+      "why": "It highlights bail litigation progress in high-profile conspiracy cases before special Supreme Court benches.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/supreme-court-3-judge-bench-led-by-justice-mm-sundresh-to-hear-fresh-bail-pleas-by-umar-khalid-sharjeel-imam"
+        },
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-sent-to-justice-sundreshs-3-judge-bench-562332"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-13-2",
+      "headline": "Important MCQs Based On Latest Supreme Court Judgments For Judicial Service Examinations",
+      "summary": "A legal question highlights a case where a defendant admitted property details in a written statement. After the plaintiff completed evidence, the defendant sought to amend the statement to substitute survey numbers based on incomplete records.",
+      "why": "It touches on procedural limits under civil law regarding amending admissions in pleadings after evidence concludes.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/law-exams/judicial-service-examinations-mcqs-supreme-court-judgments-562357"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-13-3",
+      "headline": "S 197 CrPC",
+      "summary": "A Supreme Court bench of Justice BV Nagarathna and another judge explained six principal tests under Section 197 CrPC. The Court clarified that the provision protects public servants from false prosecutions but does not grant immunity for abuse of power.",
+      "why": "Litigators must understand the threshold tests required to invoke or challenge prior government sanction under Section 197.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/s-197-crpc-6-tests-to-determine-if-offence-had-nexus-with-public-servants-official-duty-supreme-court-explains-562309"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-13-4",
       "headline": "Supreme Court Reduces POCSO Convict's Sentence From Life Term To 25 Years Considering He Was Aged 21 Years",
-      "summary": "The Supreme Court reduced a POCSO convict's life sentence to 25 years. The bench noted that life imprisonment till natural death was harsh given his young age of 21 at the crime.",
-      "why": "It illustrates how appellate courts weigh the appellant's age and reform potential in sentencing for heinous crimes.",
+      "summary": "The Supreme Court reduced a convict's sentence from life imprisonment till natural death to 25 years for raping an eight-year-old girl. A bench of Justices Ahsanuddin Amanullah and Manmohan considered that the convict was 21 years old at the time of the offence.",
+      "why": "Demonstrates judicial discretion in moderating life sentences for young offenders in severe POCSO offences.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +60,10 @@
       ]
     },
     {
-      "id": "n-2026-12-13-2",
+      "id": "n-2026-12-13-5",
       "headline": "Supreme Court Directs Contractor To Clear 69 Lakh MT Waste At Ghazipur Dumpsite Within 16 Months",
-      "summary": "The Supreme Court directed the clearance of roughly 69 lakh metric tonnes of legacy waste at Delhi's Ghazipur dumpsite within 16 months using bio-mining and bio-remediation.",
-      "why": "It highlights judicial intervention in environmental compliance and public interest municipal waste management.",
+      "summary": "The Supreme Court directed a contractor to clear approximately 69 lakh metric tonnes of legacy waste at Delhi's Ghazipur dumpsite. A bench of Justices Vikram Nath and Aparesh Kumar Singh ordered clearance via bio-mining within 16 months of agreement signing.",
+      "why": "Emphasizes the court's strict enforcement of public interest timelines and tender milestones in civic cleanup projects.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +73,10 @@
       ]
     },
     {
-      "id": "n-2026-12-13-3",
+      "id": "n-2026-12-13-6",
       "headline": "Advent Of Artificial Intelligence Does Not Diminish Importance Of Human Lawyers: CJI Surya Kant",
-      "summary": "CJI Surya Kant stated that AI cannot diminish the importance of human lawyers. He emphasized that while technology reduces labor, lawyers must retain responsibility for shaping the law.",
-      "why": "It addresses the ethical boundaries and evolving role of legal professionals in the age of artificial intelligence.",
+      "summary": "Chief Justice of India Surya Kant addressed a conference on Artificial Intelligence on December 12. He stated that the advent of AI does not diminish the role of human lawyers, emphasizing that technology cannot relieve advocates of their professional responsibilities.",
+      "why": "Litigators must recognize the evolving boundary between technological tools and legal responsibility.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -43,49 +86,23 @@
       ]
     },
     {
-      "id": "n-2026-12-13-4",
-      "headline": "Public Sector Bank Retirees Entitled To Pension Updation On RBI Pattern From March 2019: Supreme Court",
-      "summary": "The Supreme Court held that retired public sector bank employees are entitled to pension updation on RBI lines. The bench ruled that banks were bound by 1994 negotiation understandings.",
-      "why": "It clarifies statutory and contractual obligations regarding pension parity for public sector retirees.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/public-sector-bank-retirees-entitled-to-pension-updation-on-rbi-pattern-from-march-2019-supreme-court-562314"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-13-5",
-      "headline": "Retiree Deserves Same Fairness & Dignity As Employee In Active Service; Pension Not Charity : Supreme Court",
-      "summary": "The Supreme Court observed that pensioners deserve the same fairness and dignity as active employees. The court allowed appeals by retired PNB officers seeking pension updation.",
-      "why": "It reinforces the legal principle that retirement benefits are enforceable rights, not acts of charity by employers.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/retiree-deserves-same-fairness-dignity-as-employee-in-active-service-pension-not-charity-supreme-court-562312"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-13-6",
-      "headline": "Is Claiming One's Religion As 'The Only True Religion' Offence Under S 295A IPC? Supreme Court Reserves Judgment On Pastor's Plea",
-      "summary": "The Supreme Court reserved its judgment on a plea challenging an Allahabad HC ruling that claiming a religion is the 'only true religion' attracts Section 295A IPC.",
-      "why": "It involves the constitutional scope of free speech and religious preaching versus penalizing outraging of religious sentiments.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/is-claiming-ones-religion-as-the-only-true-religion-offence-under-s-295a-ipc-supreme-court-reserves-judgment-on-pastors-plea-562301"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-13-7",
+      "headline": "Churches' Council Moves Supreme Court Against Madras High Court's Remarks On Christianity & Christian Institutions",
+      "summary": "The National Council of Churches in India has moved the Supreme Court against observations made by the Madras High Court regarding Christianity. The remarks arose during an FCRA registration case, with the petitioner seeking expunction on grounds of objectionable content.",
+      "why": "Highlights appellate remedies available to expunge judicial remarks alleged to disparage religious communities.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/churches-council-moves-supreme-court-against-madras-high-courts-remarks-on-christianity-christian-institutions-562359"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-13-8",
       "headline": "Courts This Week",
-      "summary": "This news summary covers the Allahabad High Court quashing a journalist's NSA detention, CJI's remarks on judicial service, and other key tribunal and court updates.",
-      "why": "It gives litigators a weekly roundup of critical constitutional, civil, and criminal rulings across jurisdictions.",
+      "summary": "A weekly legal roundup highlighted the Allahabad High Court quashing a journalist's NSA detention and stripping a District Magistrate of NSA powers. It also noted CJI Surya Kant's pitch for an All India Judicial Service and key Supreme Court rulings on EWS reservation.",
+      "why": "Keeps litigators informed of key judicial developments across preventive detention and service reforms.",
       "category": "High Courts",
       "sources": [
         {
@@ -95,10 +112,36 @@
       ]
     },
     {
-      "id": "n-2026-12-13-8",
+      "id": "n-2026-12-13-9",
+      "headline": "Allahabad High Court Flags Possible UP Police Practice Of Detaining Persons At Locations Without CCTV Surveillance",
+      "summary": "The Allahabad High Court expressed concern over Uttar Pradesh Police potentially detaining persons at locations lacking CCTV surveillance. A bench of Justices Atul Sreedharan and Achal Sachdev sought footage after a petitioner alleged illegal detention for three days.",
+      "why": "Reinforces the evidentiary weight of CCTV records in curbing illegal detention and police misconduct.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-up-police-detainees-without-cctv-surveillance-562358"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-13-10",
+      "headline": "'Criminal Process Cannot Be Used As Weapon Of Retaliation Against Advocates For Representing Clients': Jharkhand High Court",
+      "summary": "The Jharkhand High Court ruled that criminal proceedings cannot be used as retaliation against advocates for representing clients. A single-judge bench of Justice Sanjay Kumar Dwivedi quashed proceedings against an advocate, warning against undermining the Bar's independence.",
+      "why": "Protects advocates from malicious prosecution or intimidation when fulfilling their professional duties to litigants.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-criminal-process-used-as-weapon-retaliation-against-advocates-562351"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-13-11",
       "headline": "Madras High Court Asks TN Police Not To Arrest DMK MLA Markandayan Till His Anticipatory Bail Plea Is Decided In Case For Comments Against…",
-      "summary": "The Madras High Court directed Tamil Nadu police not to arrest DMK MLA GV Markandayan until his anticipatory bail plea is decided in a case involving abusive statements.",
-      "why": "It showcases interim protections granted by high courts during pending anticipatory bail applications.",
+      "summary": "The Madras High Court directed Tamil Nadu police not to arrest DMK MLA GV Markandayan until his anticipatory bail plea is decided. On December 12, Justice V Lakshminarayan granted interim protection in a case involving alleged abusive comments against an MP.",
+      "why": "Shows how courts balance interim protection against arrest while permitting complainants to implead in bail matters.",
       "category": "High Courts",
       "sources": [
         {
@@ -108,10 +151,10 @@
       ]
     },
     {
-      "id": "n-2026-12-13-9",
+      "id": "n-2026-12-13-12",
       "headline": "National Lok Adalat at Punjab & Haryana High Court Settles 339 of 575 Cases, Awards ₹13.87 Crore",
-      "summary": "The National Lok Adalat at the Punjab and Haryana High Court settled 339 out of 575 cases and awarded ₹13.87 crore under NALSA's nationwide initiative.",
-      "why": "It highlights alternative dispute resolution mechanisms and judicial backlog reduction efforts through Lok Adalats.",
+      "summary": "A National Lok Adalat held at the Punjab and Haryana High Court settled 339 out of 575 cases, awarding Rs 13.87 crore. Five benches were formed to promote amicable resolution under the supervision of the Chief Justice and Justice Suvir Sehgal.",
+      "why": "Demonstrates the effectiveness and scale of Lok Adalats in reducing pending caseloads through settlement.",
       "category": "High Courts",
       "sources": [
         {
@@ -119,55 +162,16 @@
           "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/national-lok-adalat-at-punjab-haryana-high-court-settles-339-of-575-cases-awards-1387-crore-562330"
         }
       ]
-    },
-    {
-      "id": "n-2026-12-13-10",
-      "headline": "Advisory Board's Consideration Cannot Substitute Govt's Independent Examination Of PSA Detenu's Representation: J&K&L High Court",
-      "summary": "The J&K and Ladakh High Court held that the government's independent duty to consider a preventive detention representation is not discharged merely by placing it before the Advisory Board.",
-      "why": "It safeguards detenu rights by enforcing strict procedural compliance in executive reviews under preventive detention laws.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/government-can-consider-psa-detenus-representation-after-advisory-board-opinion-detention-confirmation-if-decision-is-independent-and-expeditious-jkl-high-court-562157"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-13-11",
-      "headline": "2026 LiveLaw (SC) 1290",
-      "summary": "The Supreme Court ruled that the registration of an FIR is not a pre-condition for conducting an SFIO probe.",
-      "why": "It clarifies the procedural prerequisites for statutory corporate fraud investigations by the SFIO.",
-      "category": "New law",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1290-ms-kashish-developers-limited-v-union-of-india-ors-562346"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-13-12",
-      "headline": "2026 LiveLaw (SC) 1288",
-      "summary": "The Supreme Court relaxed a Singapore accused person's bail condition, holding that a foreigner is also entitled to the fundamental right to travel abroad.",
-      "why": "It expands the application of fundamental rights regarding personal liberty and foreign travel to non-citizens.",
-      "category": "New law",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1288-rajesh-bothra-v-central-bureau-of-investigation-562344"
-        }
-      ]
     }
   ],
   "judgment": {
-    "title": "Supreme Court Reduces POCSO Convict's Sentence",
-    "court": "Supreme Court",
+    "title": "Sentence reduction for POCSO convict based on age",
+    "court": "Supreme Court of India",
     "date": "reported 2026-12-13",
-    "facts": "A man was convicted for raping an 8-year-old girl under Section 376AB IPC and Section 10 of the POCSO Act, receiving life imprisonment till natural death. The Chhattisgarh High Court upheld this sentence. He approached the Supreme Court seeking leniency due to being 21 years old at the time of the crime.",
-    "issue": "Whether life imprisonment till natural death is an appropriate sentence for a 21-year-old first-time offender convicted under the POCSO Act and IPC.",
-    "holding": "The Supreme Court reduced the appellant's life sentence to 25 years' imprisonment, observing that life imprisonment till natural death might be harsh considering his young age when he committed the crime.",
-    "why": "It demonstrates how the Supreme Court exercises appellate jurisdiction to balance statutory punishment severity with mitigating factors like young age and reform.",
+    "facts": "The appellant was convicted under Section 376AB of the Indian Penal Code and Section 10 of the POCSO Act for raping an eight-year-old girl and was sentenced to life imprisonment till natural death. The Chhattisgarh High Court upheld the sentence. The appellant appealed to the Supreme Court, arguing he was 21 years old at the time of the offence and had spent over seven and a half years in jail.",
+    "issue": "Whether life imprisonment till natural death was overly harsh considering the appellant was 21 years old when he committed the offence.",
+    "holding": "The Supreme Court reduced the appellant's sentence from life imprisonment till natural death to 25 years' imprisonment, holding that life imprisonment till natural death might be harsh considering the appellant's young age of 21 years at the time of the crime.",
+    "why": "Litigators can see how young age at the time of the offence can serve as a mitigating factor to reduce a life sentence to a fixed term in severe POCSO cases.",
     "sources": [
       {
         "name": "LiveLaw",
