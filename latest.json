@@ -1,30 +1,39 @@
 {
   "date": "2026-12-13",
-  "updated": "2026-12-13T07:01:11.940Z",
+  "updated": "2026-12-13T14:42:40.323Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-13-1",
-      "headline": "Supreme Court 3-judge bench led by Justice MM Sundresh to hear fresh bail pleas by Umar Khalid, Sharjeel Imam",
-      "summary": "The Supreme Court has formed a three-judge bench of Justices MM Sundresh, PB Varale, and NK Singh to hear fresh bail pleas by Umar Khalid and Sharjeel Imam. The matter arises from the Delhi riots larger conspiracy case. The bench will begin hearing the pleas on December 16.",
-      "why": "It highlights bail litigation progress in high-profile conspiracy cases before special Supreme Court benches.",
+      "headline": "Supreme Court showed rare judicial maturity and statesmanship in Article 370 verdict: SG Tushar Mehta",
+      "summary": "Solicitor General Tushar Mehta praised the Supreme Court for showing rare maturity in its Article 370 verdict. Speaking in Bengaluru, he also welcomed its Presidential Reference ruling on Governors' and Presidential powers.",
+      "why": "Shows the Union's legal appraisal of landmark rulings on Article 370 and executive powers.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/supreme-court-3-judge-bench-led-by-justice-mm-sundresh-to-hear-fresh-bail-pleas-by-umar-khalid-sharjeel-imam"
-        },
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-sent-to-justice-sundreshs-3-judge-bench-562332"
+          "url": "https://www.barandbench.com/news/supreme-court-showed-rare-judicial-maturity-and-statesmanship-in-article-370-verdict-sg-tushar-mehta"
         }
       ]
     },
     {
       "id": "n-2026-12-13-2",
+      "headline": "Governments Must Avoid Routine Appeals, Concede Genuine Claims Of Citizens : CJI Surya Kant",
+      "summary": "Chief Justice of India Surya Kant urged State governments to avoid routine appeals and concede valid citizen claims. Addressing the Advocate General of Odisha's office inauguration, he noted State litigation practices can shorten or prolong justice.",
+      "why": "Directs government law officers to avoid unjustified appeals and concede cases that cannot be sustained in law.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/governments-must-avoid-routine-appeals-concede-genuine-claims-of-citizens-cji-surya-kant-562375"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-13-3",
       "headline": "Important MCQs Based On Latest Supreme Court Judgments For Judicial Service Examinations",
-      "summary": "A legal question highlights a case where a defendant admitted property details in a written statement. After the plaintiff completed evidence, the defendant sought to amend the statement to substitute survey numbers based on incomplete records.",
-      "why": "It touches on procedural limits under civil law regarding amending admissions in pleadings after evidence concludes.",
+      "summary": "Judicial service examination practice questions cover civil procedure scenarios, including amending a written statement to alter disputed property survey numbers after evidence completion.",
+      "why": "Highlights procedural questions concerning amendment of pleadings and admissions during civil trials.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -34,10 +43,10 @@
       ]
     },
     {
-      "id": "n-2026-12-13-3",
+      "id": "n-2026-12-13-4",
       "headline": "S 197 CrPC",
-      "summary": "A Supreme Court bench of Justice BV Nagarathna and another judge explained six principal tests under Section 197 CrPC. The Court clarified that the provision protects public servants from false prosecutions but does not grant immunity for abuse of power.",
-      "why": "Litigators must understand the threshold tests required to invoke or challenge prior government sanction under Section 197.",
+      "summary": "The Supreme Court outlined six principal tests for Section 197 CrPC protection for public servants. A bench of Justice BV Nagarathna held that the provision protects against false prosecutions rather than conferring immunity for abuse.",
+      "why": "Explains the legal criteria for requiring prior government sanction to prosecute public servants for official acts.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -47,10 +56,10 @@
       ]
     },
     {
-      "id": "n-2026-12-13-4",
+      "id": "n-2026-12-13-5",
       "headline": "Supreme Court Reduces POCSO Convict's Sentence From Life Term To 25 Years Considering He Was Aged 21 Years",
-      "summary": "The Supreme Court reduced a convict's sentence from life imprisonment till natural death to 25 years for raping an eight-year-old girl. A bench of Justices Ahsanuddin Amanullah and Manmohan considered that the convict was 21 years old at the time of the offence.",
-      "why": "Demonstrates judicial discretion in moderating life sentences for young offenders in severe POCSO offences.",
+      "summary": "The Supreme Court reduced a rape convict's sentence from life imprisonment till natural death to 25 years. Justices Ahsanuddin Amanullah and Manmohan observed that a natural-life term was harsh given he was 21 when he committed the crime against an 8-year-old.",
+      "why": "Illustrates that an offender's young age at the time of an offence may mitigate a whole-life sentence.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -60,36 +69,10 @@
       ]
     },
     {
-      "id": "n-2026-12-13-5",
-      "headline": "Supreme Court Directs Contractor To Clear 69 Lakh MT Waste At Ghazipur Dumpsite Within 16 Months",
-      "summary": "The Supreme Court directed a contractor to clear approximately 69 lakh metric tonnes of legacy waste at Delhi's Ghazipur dumpsite. A bench of Justices Vikram Nath and Aparesh Kumar Singh ordered clearance via bio-mining within 16 months of agreement signing.",
-      "why": "Emphasizes the court's strict enforcement of public interest timelines and tender milestones in civic cleanup projects.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/supreme-court-directs-contractor-to-clear-69-lakh-mt-waste-at-ghazipur-dumpsite-within-16-months-562323"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-13-6",
-      "headline": "Advent Of Artificial Intelligence Does Not Diminish Importance Of Human Lawyers: CJI Surya Kant",
-      "summary": "Chief Justice of India Surya Kant addressed a conference on Artificial Intelligence on December 12. He stated that the advent of AI does not diminish the role of human lawyers, emphasizing that technology cannot relieve advocates of their professional responsibilities.",
-      "why": "Litigators must recognize the evolving boundary between technological tools and legal responsibility.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/cji-surya-kant-advent-of-artificial-intelligence-does-not-diminish-importance-of-lawyers-562315"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-13-7",
       "headline": "Churches' Council Moves Supreme Court Against Madras High Court's Remarks On Christianity & Christian Institutions",
-      "summary": "The National Council of Churches in India has moved the Supreme Court against observations made by the Madras High Court regarding Christianity. The remarks arose during an FCRA registration case, with the petitioner seeking expunction on grounds of objectionable content.",
-      "why": "Highlights appellate remedies available to expunge judicial remarks alleged to disparage religious communities.",
+      "summary": "The National Council of Churches in India moved the Supreme Court seeking to expunge Madras High Court remarks on Christianity and Christian institutions. The observations arose during a matter regarding the denial of FCRA registration to a trust.",
+      "why": "Addresses legal challenges to judicial remarks alleged to amount to hate speech or vilification of a community.",
       "category": "High Courts",
       "sources": [
         {
@@ -99,79 +82,92 @@
       ]
     },
     {
-      "id": "n-2026-12-13-8",
-      "headline": "Courts This Week",
-      "summary": "A weekly legal roundup highlighted the Allahabad High Court quashing a journalist's NSA detention and stripping a District Magistrate of NSA powers. It also noted CJI Surya Kant's pitch for an All India Judicial Service and key Supreme Court rulings on EWS reservation.",
-      "why": "Keeps litigators informed of key judicial developments across preventive detention and service reforms.",
+      "id": "n-2026-12-13-7",
+      "headline": "State Cannot Claim Adverse Possession Over Citizens' Land To Justify Decades Of Unauthorised Occupation: J&K&L High Court",
+      "summary": "The Jammu & Kashmir and Ladakh High Court held the Government cannot claim adverse possession over citizens' land to justify unauthorized occupation. Justice Sanjay Dhar ordered the PWD to initiate acquisition and pay compensation for decades-long occupation.",
+      "why": "Prevents the State from using doctrines designed for trespassers to avoid paying compensation for private land.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/videos/supreme-court-allahabad-high-court-nsa-judiciary-upsc-clat-news-india-562341"
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/govt-cannot-claim-adverse-possession-over-citizens-land-jkl-hc-orders-compensation-for-road-and-building-on-familys-land-occupied-for-decades-562379"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-13-8",
+      "headline": "Government Cannot Impose Contractual Penalty Without Executing Mandatory Written Agreement Under Article 299: J&K&L High Court",
+      "summary": "The Jammu & Kashmir and Ladakh High Court held that the government cannot impose contractual penalties without a written agreement under Article 299(1). Justice M.A. Chowdhary quashed an audit recommendation seeking to recover nearly ₹20 lakh from a supplier.",
+      "why": "Enforces that Article 299(1) written contract requirements are mandatory before the State can enforce contractual penalties.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/government-cannot-impose-contractual-penalty-without-executing-mandatory-written-agreement-under-article-299-jkl-high-court-562354"
         }
       ]
     },
     {
       "id": "n-2026-12-13-9",
-      "headline": "Allahabad High Court Flags Possible UP Police Practice Of Detaining Persons At Locations Without CCTV Surveillance",
-      "summary": "The Allahabad High Court expressed concern over Uttar Pradesh Police potentially detaining persons at locations lacking CCTV surveillance. A bench of Justices Atul Sreedharan and Achal Sachdev sought footage after a petitioner alleged illegal detention for three days.",
-      "why": "Reinforces the evidentiary weight of CCTV records in curbing illegal detention and police misconduct.",
+      "headline": "Former CONFED Employees Absorbed Into Government Departments Entitled To Salary Arrears For Intervening Period: J&K High Court",
+      "summary": "A Division Bench of the Jammu and Kashmir and Ladakh High Court held that former CONFED employees absorbed into government departments are entitled to salary arrears for the intervening period. Justices Sanjeev Kumar and Mohd Yousuf Wani delivered the decision.",
+      "why": "Confirms absorbed public federation employees' entitlement to arrears for the period prior to government absorption.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-up-police-detainees-without-cctv-surveillance-562358"
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/former-confed-employees-absorbed-into-government-departments-entitled-to-salary-arrears-for-intervening-period-jk-high-court-562373"
         }
       ]
     },
     {
       "id": "n-2026-12-13-10",
-      "headline": "'Criminal Process Cannot Be Used As Weapon Of Retaliation Against Advocates For Representing Clients': Jharkhand High Court",
-      "summary": "The Jharkhand High Court ruled that criminal proceedings cannot be used as retaliation against advocates for representing clients. A single-judge bench of Justice Sanjay Kumar Dwivedi quashed proceedings against an advocate, warning against undermining the Bar's independence.",
-      "why": "Protects advocates from malicious prosecution or intimidation when fulfilling their professional duties to litigants.",
+      "headline": "Participation In Unlawful Assembly Can Attract Murder Charge Even Without Specific Fatal Blow: J&K&L High Court Denies Bail",
+      "summary": "The Jammu & Kashmir and Ladakh High Court denied bail to a murder accused, holding that the absence of a specific fatal blow does not dilute liability if one shares an unlawful assembly's common object. Justice Mohd Yousuf Wani cited trial and investigation material.",
+      "why": "Shows that unlawful assembly provisions can support murder liability and defeat bail without proof of a fatal blow.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-criminal-process-used-as-weapon-retaliation-against-advocates-562351"
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/participation-in-unlawful-assembly-can-attract-murder-charge-even-without-specific-fatal-blow-jkl-high-court-denies-bail-to-accused-after-seven-years-in-custody-562355"
         }
       ]
     },
     {
       "id": "n-2026-12-13-11",
-      "headline": "Madras High Court Asks TN Police Not To Arrest DMK MLA Markandayan Till His Anticipatory Bail Plea Is Decided In Case For Comments Against…",
-      "summary": "The Madras High Court directed Tamil Nadu police not to arrest DMK MLA GV Markandayan until his anticipatory bail plea is decided. On December 12, Justice V Lakshminarayan granted interim protection in a case involving alleged abusive comments against an MP.",
-      "why": "Shows how courts balance interim protection against arrest while permitting complainants to implead in bail matters.",
+      "headline": "Advisory Board's Consideration Cannot Substitute Govt's Independent Examination Of PSA Detenu's Representation: J&K&L High Court",
+      "summary": "The Jammu & Kashmir and Ladakh High Court held that referring a detention representation to an Advisory Board does not replace the Government's independent review. A Division Bench held the Government must independently consider the representation without undue delay.",
+      "why": "Clarifies that preventive detention requires an independent executive assessment distinct from Advisory Board review.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-mla-markandayan-not-arrest-till-anticipatory-bail-plea-decided-562347"
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/government-can-consider-psa-detenus-representation-after-advisory-board-opinion-detention-confirmation-if-decision-is-independent-and-expeditious-jkl-high-court-562157"
         }
       ]
     },
     {
       "id": "n-2026-12-13-12",
-      "headline": "National Lok Adalat at Punjab & Haryana High Court Settles 339 of 575 Cases, Awards ₹13.87 Crore",
-      "summary": "A National Lok Adalat held at the Punjab and Haryana High Court settled 339 out of 575 cases, awarding Rs 13.87 crore. Five benches were formed to promote amicable resolution under the supervision of the Chief Justice and Justice Suvir Sehgal.",
-      "why": "Demonstrates the effectiveness and scale of Lok Adalats in reducing pending caseloads through settlement.",
+      "headline": "Education Officer's Prior Approval Required To Appoint Part-Time Shikshan Sevak As Full-Time Assistant Teacher: Bombay High Court",
+      "summary": "The Bombay High Court held that approval as a part-time Shikshan Sevak does not automatically grant approval as a full-time Assistant Teacher. Justices Kishore C. Sant and Jitendra Jain ruled that management must check surplus teacher availability first.",
+      "why": "Mandates that schools must verify surplus teacher availability and secure fresh approval for full-time appointments.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/national-lok-adalat-at-punjab-haryana-high-court-settles-339-of-575-cases-awards-1387-crore-562330"
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/education-officers-prior-approval-required-to-appoint-part-time-shikshan-sevak-as-full-time-assistant-teacher-bombay-high-court-562370"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Sentence reduction for POCSO convict based on age",
+    "title": "Supreme Court Reduces POCSO Convict's Sentence From Life Term To 25 Years",
     "court": "Supreme Court of India",
     "date": "reported 2026-12-13",
-    "facts": "The appellant was convicted under Section 376AB of the Indian Penal Code and Section 10 of the POCSO Act for raping an eight-year-old girl and was sentenced to life imprisonment till natural death. The Chhattisgarh High Court upheld the sentence. The appellant appealed to the Supreme Court, arguing he was 21 years old at the time of the offence and had spent over seven and a half years in jail.",
-    "issue": "Whether life imprisonment till natural death was overly harsh considering the appellant was 21 years old when he committed the offence.",
-    "holding": "The Supreme Court reduced the appellant's sentence from life imprisonment till natural death to 25 years' imprisonment, holding that life imprisonment till natural death might be harsh considering the appellant's young age of 21 years at the time of the crime.",
-    "why": "Litigators can see how young age at the time of the offence can serve as a mitigating factor to reduce a life sentence to a fixed term in severe POCSO cases.",
+    "facts": "The appellant was convicted under Section 376AB of the IPC and Section 10 of the POCSO Act for raping an 8-year-old girl, receiving life imprisonment till natural death. The Chhattisgarh High Court upheld the sentence. The appellant appealed to the Supreme Court seeking leniency, arguing he was 21 at the time of the offence and had spent over seven and a half years in prison.",
+    "issue": "Whether a sentence of life imprisonment till natural death for raping an 8-year-old child should be reduced due to the convict's young age of 21 years at the time of the offence.",
+    "holding": "The Supreme Court reduced the sentence to 25 years' imprisonment, observing that life imprisonment till natural death might be harsh considering the appellant's young age of 21 years when he committed the crime.",
+    "why": "It shows that appellate courts may consider an offender's young age as a mitigating factor to reduce a life sentence till natural death to a term of years under POCSO and IPC provisions.",
     "sources": [
       {
         "name": "LiveLaw",
