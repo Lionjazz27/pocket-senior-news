@@ -1,13 +1,13 @@
 {
   "date": "2026-12-14",
-  "updated": "2026-12-13T22:59:16.428Z",
+  "updated": "2026-12-14T03:56:36.421Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-14-1",
       "headline": "Governments Must Avoid Routine Appeals, Concede Genuine Claims Of Citizens : CJI Surya Kant",
-      "summary": "CJI Surya Kant urged State governments to stop filing appeals routinely and instead concede genuine citizen claims. Speaking at the Odisha Advocate General's office building inauguration, he noted that law officers must recognize when state decisions cannot be sustained in law.",
-      "why": "It highlights the duty of government counsel to prevent unwarranted litigation and reduce court pendency.",
+      "summary": "Chief Justice of India Surya Kant urged State governments on Sunday to avoid routine appeals and concede genuine citizen claims. Speaking in Odisha, he noted that law officers must recognize when decisions cannot be sustained in law.",
+      "why": "Law officers should not reflexively defend unsustainable State actions against citizens.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -19,8 +19,8 @@
     {
       "id": "n-2026-12-14-2",
       "headline": "Important MCQs Based On Latest Supreme Court Judgments For Judicial Service Examinations",
-      "summary": "A legal education update shared multiple-choice questions for judicial service exams based on recent Supreme Court rulings. One question addresses an application to amend a written statement substituting property survey numbers after evidence has commenced.",
-      "why": "It offers practical civil procedure practice for candidates preparing for judicial examinations.",
+      "summary": "A judicial service test question addresses a defendant seeking to amend a written statement. After the plaintiff closed evidence relying on an admission regarding Survey No. 231, the defendant sought to substitute Survey No. 550/1.",
+      "why": "It illustrates litigators' procedural limits when seeking to retract admissions by amendment.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -32,8 +32,8 @@
     {
       "id": "n-2026-12-14-3",
       "headline": "S 197 CrPC",
-      "summary": "The Supreme Court clarified that Section 197 CrPC protects public servants from false prosecutions but does not grant immunity for abuse of power. A bench of Justice BV Nagarathna and Justice explained six principal tests to assess official duty connections.",
-      "why": "It outlines the specific tests required to claim statutory protection against criminal prosecution for official acts.",
+      "summary": "The Supreme Court explained six tests to determine if a public servant's offence reasonably connects to official duties under Section 197 CrPC. A bench of Justice BV Nagarathna noted that Section 197 protects against false prosecution, not abuse.",
+      "why": "Section 197 CrPC sanction protects official acts but cannot shield deliberate abuse of power.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -44,22 +44,9 @@
     },
     {
       "id": "n-2026-12-14-4",
-      "headline": "Supreme Court Reduces POCSO Convict's Sentence From Life Term To 25 Years Considering He Was Aged 21 Years",
-      "summary": "The Supreme Court reduced a POCSO convict's life sentence to 25 years in prison for raping an 8-year-old girl. A bench of Justices Ahsanuddin Amanullah and Manmohan considered that the convict was 21 years old when the crime was committed.",
-      "why": "It clarifies that a convict's youth at the time of an offence may warrant reducing life imprisonment to a fixed-term sentence.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/supreme-court-reduces-pocso-convict-sentence-life-imprisonment-562349"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-14-5",
       "headline": "Churches' Council Moves Supreme Court Against Madras High Court's Remarks On Christianity & Christian Institutions",
-      "summary": "The National Council of Churches in India approached the Supreme Court against remarks made by the Madras High Court regarding Christianity and Christian institutions. The remarks were passed in a matter concerning FCRA registration denial for a charitable trust.",
-      "why": "It tests whether high court observations perceived as biased against a religious community can be expunged by the Supreme Court.",
+      "summary": "The National Council of Churches in India has moved the Supreme Court against remarks by the Madras High Court on Christianity in an FCRA case. The petition argues the remarks amount to hate speech and seeks their expunction.",
+      "why": "Litigants can seek Supreme Court intervention to expunge prejudicial High Court remarks.",
       "category": "High Courts",
       "sources": [
         {
@@ -69,10 +56,88 @@
       ]
     },
     {
+      "id": "n-2026-12-14-5",
+      "headline": "Tripura High Court Quashes Notification Empowering Electricity Regulatory Commission To Act As RERA Appellate Tribunal",
+      "summary": "The Tripura High Court quashed a notification empowering the Tripura Electricity Regulatory Commission as the RERA Appellate Tribunal. Justice S. Datta Purkayastha held that its Chairman lacked the qualifications required under Section 46 of the Act.",
+      "why": "Statutory appellate tribunals must strictly satisfy judicial qualification requirements.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/tripura-high-court/tripura-high-court-quashes-notification-empowering-electricity-regulatory-commission-to-act-as-rera-appellate-tribunal-562385"
+        }
+      ]
+    },
+    {
       "id": "n-2026-12-14-6",
+      "headline": "Bank Cannot Freeze Entire Savings Account Over Cybercrime Complaints Involving Specific Transactions: Gauhati High Court",
+      "summary": "The Gauhati High Court held that banks cannot freeze an entire savings account when cybercrime complaints involve specific transactions. Justice Manish Choudhury stated that freezing should ordinarily be restricted to the amount under investigation.",
+      "why": "Account freezes must be limited to disputed amounts rather than entire bank accounts.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/gauhati-high-court/bank-cannot-freeze-entire-savings-account-over-cybercrime-complaints-involving-specific-transactions-gauhati-high-court-562384"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-14-7",
+      "headline": "Lakshmi Venu Vs Venu Srinivasan: 13 Senior Advocates appear in TVS family dispute in Madras High Court",
+      "summary": "Thirteen Senior Advocates appeared before the Madras High Court in a TVS family partition suit filed by Lakshmi Venu against family members. The counsel include former law officers Mukul Rohatgi, Gopal Subramanium, Kapil Sibal, and Abhishek Manu Singhvi.",
+      "why": "High-value commercial partition disputes can draw extensive representation from top senior bar members.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/lakshmi-venu-vs-venu-srinivasan-13-senior-advocates-appear-in-tvs-family-dispute-in-madras-high-court"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-14-8",
+      "headline": "Karnataka High Court Directs Official Liquidator To Disburse ₹26 Crore Towards Kingfisher Airlines Pilots' Dues",
+      "summary": "The Karnataka High Court directed the Official Liquidator to disburse Rs 26.08 crore towards outstanding dues of former pilots of Kingfisher Airlines. Justice C M Poonacha issued the direction while hearing petitions filed by the pilots.",
+      "why": "Former employees of liquidated firms can obtain court orders for release of pending dues.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-official-liquidator-forthwith-pay-outstanding-dues-former-kingfisher-pilots-562390"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-14-9",
+      "headline": "Businesses can't use songs from social media audio libraries for promotion without licence: Bombay High Court",
+      "summary": "The Bombay High Court held that businesses cannot use songs from social media audio libraries for promotional content without a licence. Justice Kamal Khata granted an ad-interim injunction against Pep Technologies in an action by Sony Music.",
+      "why": "Commercial use of copyrighted audio on social media requires explicit music licences.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/businesses-cant-use-songs-from-social-media-audio-libraries-for-promotion-without-licence-bombay-high-court"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-14-10",
+      "headline": "Top 20 High Court Judgments Of The Week",
+      "summary": "A weekly digest notes the Rajasthan High Court held no petroleum licence is needed for pure biodiesel under Biofuel Rules, 2019. It also notes a Madras High Court ruling that serving an arrest memo cannot substitute written grounds of arrest.",
+      "why": "It tracks key rulings on regulatory fuel licences and statutory arrest procedure rights.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/all-high-courts/most-important-high-court-judgments-of-the-week-562386"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-14-11",
       "headline": "Revenue Officers Cannot Face Criminal Prosecution For Passing Mutation Orders Without Evidence Of Dishonest Intent: J&K&L High Court",
-      "summary": "The Jammu & Kashmir and Ladakh High Court held that revenue officers cannot face criminal prosecution under the PC Act merely for attesting mutations. The court ruled that prosecution requires clear evidence of dishonest or mala fide intention.",
-      "why": "It protects quasi-judicial officers from automatic criminal prosecution for passing mutation orders without proven corrupt intent.",
+      "summary": "The High Court of Jammu & Kashmir and Ladakh held that attesting mutations cannot trigger criminal prosecution without evidence of dishonest intent. The Court ruled that penal and anti-corruption provisions require clear proof of mala fide intention.",
+      "why": "Revenue officers are protected from criminal cases for official orders absent mala fide intent.",
       "category": "High Courts",
       "sources": [
         {
@@ -82,96 +147,35 @@
       ]
     },
     {
-      "id": "n-2026-12-14-7",
-      "headline": "FIR, Chargesheet Alone Cannot Establish Adultery In Matrimonial Proceedings: Jharkhand High Court Sets Aside Divorce Decree",
-      "summary": "The Jharkhand High Court ruled that an FIR or chargesheet alone cannot serve as substantive evidence to establish adultery in matrimonial proceedings. A Division Bench set aside a Family Court divorce decree, holding that adultery allegations require cogent evidence.",
-      "why": "It establishes that criminal charges do not automatically satisfy the standard of proof required to prove adultery in civil family disputes.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-fir-chargesheet-criminal-case-constitute-substantive-evidence-adultery-562377"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-14-8",
-      "headline": "State Cannot Claim Adverse Possession Over Citizens' Land To Justify Decades Of Unauthorised Occupation: J&K&L High Court",
-      "summary": "The Jammu & Kashmir and Ladakh High Court held that the government cannot claim adverse possession over citizens' land to justify unauthorized occupation. Justice Sanjay Dhar ordered the PWD to initiate acquisition proceedings and pay compensation for decades-long occupation in Kupwara.",
-      "why": "It reinforces that the State cannot use doctrines meant for trespassers to usurp private citizens' property without compensation.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/govt-cannot-claim-adverse-possession-over-citizens-land-jkl-hc-orders-compensation-for-road-and-building-on-familys-land-occupied-for-decades-562379"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-14-9",
-      "headline": "Government Cannot Impose Contractual Penalty Without Executing Mandatory Written Agreement Under Article 299: J&K&L High Court",
-      "summary": "The Jammu & Kashmir and Ladakh High Court ruled that the government cannot levy a contractual penalty on a supplier without executing a mandatory written agreement under Article 299(1). Justice M.A. Chowdhary quashed an audit recommendation recovering nearly ₹20 lakh from a firm.",
-      "why": "It affirms that non-compliance with Article 299(1) invalidates state attempts to enforce contractual penalties against suppliers.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/government-cannot-impose-contractual-penalty-without-executing-mandatory-written-agreement-under-article-299-jkl-high-court-562354"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-14-10",
-      "headline": "Former CONFED Employees Absorbed Into Government Departments Entitled To Salary Arrears For Intervening Period: J&K High Court",
-      "summary": "A Division Bench of the Jammu and Kashmir and Ladakh High Court held that former CONFED employees absorbed into government departments are entitled to salary arrears for the intervening period. The ruling followed the government's cabinet decision to wind up CONFED.",
-      "why": "It secures entitlement to intervening salary arrears for public sector employees absorbed into government service.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/former-confed-employees-absorbed-into-government-departments-entitled-to-salary-arrears-for-intervening-period-jk-high-court-562373"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-14-11",
-      "headline": "Participation In Unlawful Assembly Can Attract Murder Charge Even Without Specific Fatal Blow: J&K&L High Court Denies Bail",
-      "summary": "The Jammu & Kashmir and Ladakh High Court denied bail to a murder accused, holding that absence of a specific fatal blow does not dilute liability in an unlawful assembly. Justice Mohd Yousuf Wani observed that participation with a common object sustains murder charges.",
-      "why": "It confirms that unlawful assembly members can face murder liability regardless of who dealt the fatal strike.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/participation-in-unlawful-assembly-can-attract-murder-charge-even-without-specific-fatal-blow-jkl-high-court-denies-bail-to-accused-after-seven-years-in-custody-562355"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-14-12",
-      "headline": "Advisory Board's Consideration Cannot Substitute Govt's Independent Examination Of PSA Detenu's Representation: J&K&L High Court",
-      "summary": "The Jammu & Kashmir and Ladakh High Court held that placing a representation before an Advisory Board does not discharge the government's duty to independently examine a PSA detenu's representation. However, the government can decide the representation after the Board's examination.",
-      "why": "It enforces the requirement of independent executive application of mind when dealing with preventive detention representations.",
-      "category": "High Courts",
+      "headline": "Former Canadian Prime Minister Paul Martin dies at 88",
+      "summary": "Former Canadian Prime Minister Paul Martin has died at the age of 88. His cause of death was not disclosed.",
+      "why": "It marks the demise of a former Canadian head of government.",
+      "category": "World",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/government-can-consider-psa-detenus-representation-after-advisory-board-opinion-detention-confirmation-if-decision-is-independent-and-expeditious-jkl-high-court-562157"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Convict v. State (Appeal arising from Chhattisgarh High Court)",
-    "court": "Supreme Court of India",
+    "title": "Quashing of Notification Designating TERC as RERA Appellate Tribunal",
+    "court": "Tripura High Court",
     "date": "reported 2026-12-14",
-    "facts": "An appellant was convicted under Section 376AB IPC and Section 10 of the POCSO Act for raping an 8-year-old girl and sentenced by the Additional Sessions Judge to life imprisonment until his natural death. The Chhattisgarh High Court dismissed his appeal. The convict appealed to the Supreme Court, arguing he was 21 years old at the time of the offence and had spent over seven and a half years in jail.",
-    "issue": "Whether the sentence of life imprisonment till natural death imposed on the convict under Section 376AB IPC and Section 10 POCSO Act should be reduced due to his young age at the time of the offence.",
-    "holding": "A bench of Justice Ahsanuddin Amanullah and Justice Manmohan reduced the convict's sentence from life imprisonment till his natural death to 25 years' imprisonment, observing that life imprisonment till natural death might be harsh considering his age of 21 years when he committed the crime.",
-    "why": "The decision shows the Supreme Court exercising sentencing discretion to modify a life term to a fixed term of 25 years based on the young age of the offender at the time of committing a serious POCSO offence.",
+    "facts": "A petition challenged an Urban Development Department notification dated August 9, 2018, issued by the Government of Tripura. The notification designated the Tripura Electricity Regulatory Commission as the Appellate Tribunal under the Real Estate (Regulation and Development) Act, 2016.",
+    "issue": "Whether the designation of TERC as the RERA Appellate Tribunal was valid when its Chairman lacked the qualification of being or having been a High Court Judge under Section 46 of the Act.",
+    "holding": "The High Court quashed the notification dated August 9, 2018, holding that Section 46 requires the Chairperson to be or have been a High Court Judge, which was not shown. The Court directed the State to constitute a fresh Appellate Tribunal under Section 46 within two months.",
+    "why": "Statutory appellate tribunals must strictly comply with mandatory judicial qualifications prescribed by the parent enactment.",
     "sources": [
       {
         "name": "LiveLaw",
-        "url": "https://www.livelaw.in/supreme-court/supreme-court-reduces-pocso-convict-sentence-life-imprisonment-562349"
+        "url": "https://www.livelaw.in/high-court/tripura-high-court/tripura-high-court-quashes-notification-empowering-electricity-regulatory-commission-to-act-as-rera-appellate-tribunal-562385"
       }
     ]
   },
