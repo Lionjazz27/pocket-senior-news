@@ -1,183 +1,172 @@
 {
   "date": "2026-12-14",
-  "updated": "2026-12-14T03:56:36.421Z",
+  "updated": "2026-12-14T07:10:55.621Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-14-1",
-      "headline": "Governments Must Avoid Routine Appeals, Concede Genuine Claims Of Citizens : CJI Surya Kant",
-      "summary": "Chief Justice of India Surya Kant urged State governments on Sunday to avoid routine appeals and concede genuine citizen claims. Speaking in Odisha, he noted that law officers must recognize when decisions cannot be sustained in law.",
-      "why": "Law officers should not reflexively defend unsustainable State actions against citizens.",
+      "headline": "Supreme Court Issues Notice On Plea Challenging Anticipatory Bail To Kerala Judge In Minor Son's Benz Car Accident Case",
+      "summary": "The Supreme Court issued notice on Monday on a plea challenging anticipatory bail granted to a Kerala judge by the Kerala High Court. The judge's minor son allegedly drove a Mercedes-Benz that fatally hit a scooterist in Kochi. The victim's family filed the plea.",
+      "why": "It concerns legal challenges to anticipatory bail granted in fatal motor vehicle accident cases involving minor drivers.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/governments-must-avoid-routine-appeals-concede-genuine-claims-of-citizens-cji-surya-kant-562375"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-plea-challenging-anticipatory-bail-to-kerala-judge-in-minor-sons-benz-car-accident-case-562424"
         }
       ]
     },
     {
       "id": "n-2026-12-14-2",
-      "headline": "Important MCQs Based On Latest Supreme Court Judgments For Judicial Service Examinations",
-      "summary": "A judicial service test question addresses a defendant seeking to amend a written statement. After the plaintiff closed evidence relying on an admission regarding Survey No. 231, the defendant sought to substitute Survey No. 550/1.",
-      "why": "It illustrates litigators' procedural limits when seeking to retract admissions by amendment.",
+      "headline": "No urgency: Supreme Court on Abhishek Banerjee plea flagging security downgrade and attacks on him",
+      "summary": "The Supreme Court questioned the urgency of hearing TMC MP Abhishek Banerjee's plea against downgrading his security cover on Monday. His counsel sought urgent listing after alleged attacks. The bench declined an urgent hearing for the next day and said it would examine the request.",
+      "why": "It highlights the criteria and judicial discretion applied by the top court when evaluating urgent listing requests for security cover.",
       "category": "Supreme Court",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/law-exams/judicial-service-examinations-mcqs-supreme-court-judgments-562357"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/no-urgency-supreme-court-on-abhishek-banerjee-plea-flagging-security-downgrade-and-attacks-on-him"
         }
       ]
     },
     {
       "id": "n-2026-12-14-3",
-      "headline": "S 197 CrPC",
-      "summary": "The Supreme Court explained six tests to determine if a public servant's offence reasonably connects to official duties under Section 197 CrPC. A bench of Justice BV Nagarathna noted that Section 197 protects against false prosecution, not abuse.",
-      "why": "Section 197 CrPC sanction protects official acts but cannot shield deliberate abuse of power.",
+      "headline": "Civil Judge Exam : Plea In Supreme Court To Clarify If Practice In SC & HCs Will Qualify For Practice Rule",
+      "summary": "The Punjab and Haryana High Court filed an application in the Supreme Court regarding Civil Judge exam eligibility. It asked whether practice before High Courts and the Supreme Court satisfies the one-year practice requirement. CJI Surya Kant stated the court will list and clarify.",
+      "why": "It is crucial for aspiring judicial candidates to know whether appellate court practice qualifies for lower judiciary eligibility rules.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/s-197-crpc-6-tests-to-determine-if-offence-had-nexus-with-public-servants-official-duty-supreme-court-explains-562309"
+          "url": "https://www.livelaw.in/top-stories/civil-judge-exam-plea-in-supreme-court-to-clarify-if-practice-in-sc-hcs-will-qualify-for-practice-rule-562419"
         }
       ]
     },
     {
       "id": "n-2026-12-14-4",
-      "headline": "Churches' Council Moves Supreme Court Against Madras High Court's Remarks On Christianity & Christian Institutions",
-      "summary": "The National Council of Churches in India has moved the Supreme Court against remarks by the Madras High Court on Christianity in an FCRA case. The petition argues the remarks amount to hate speech and seeks their expunction.",
-      "why": "Litigants can seek Supreme Court intervention to expunge prejudicial High Court remarks.",
-      "category": "High Courts",
+      "headline": "Trinamool MP Abhishek Banerjee Moves Supreme Court Seeking Security, \"No Urgency To Hear Tomorrow,\" Says CJI",
+      "summary": "TMC MP Abhishek Banerjee moved the Supreme Court seeking security after his Z-plus cover was downgraded. Senior Advocate Shoeb Alam sought urgent interim protection following alleged attacks. Chief Justice Surya Kant declined a hearing for the next day, citing lack of urgency.",
+      "why": "It underscores the Supreme Court's reluctance to grant urgent interim security protection when matters can be pursued in High Courts.",
+      "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/churches-council-moves-supreme-court-against-madras-high-courts-remarks-on-christianity-christian-institutions-562359"
+          "url": "https://www.livelaw.in/top-stories/trinamool-mp-abhishek-banerjee-moves-supreme-court-seeking-security-no-urgency-to-hear-tomorrow-says-cji-562413"
         }
       ]
     },
     {
       "id": "n-2026-12-14-5",
-      "headline": "Tripura High Court Quashes Notification Empowering Electricity Regulatory Commission To Act As RERA Appellate Tribunal",
-      "summary": "The Tripura High Court quashed a notification empowering the Tripura Electricity Regulatory Commission as the RERA Appellate Tribunal. Justice S. Datta Purkayastha held that its Chairman lacked the qualifications required under Section 46 of the Act.",
-      "why": "Statutory appellate tribunals must strictly satisfy judicial qualification requirements.",
-      "category": "High Courts",
+      "headline": "Supreme Court Rejects Anand Mohan's Plea To Extend Time To Surrender In IAS Officer's Murder Case",
+      "summary": "The Supreme Court on December 14 rejected former MP Anand Mohan's plea for an eight-week extension to surrender. The case involves the 1994 mob lynching of a Gopalganj District Magistrate. The bench told the former MP to surrender first before seeking relief.",
+      "why": "It demonstrates that convicts must strictly comply with judicial surrender orders before seeking discretionary extensions of time.",
+      "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/tripura-high-court/tripura-high-court-quashes-notification-empowering-electricity-regulatory-commission-to-act-as-rera-appellate-tribunal-562385"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-rejects-anand-mohans-plea-to-extend-time-to-surrender-in-ias-officers-murder-case-562415"
         }
       ]
     },
     {
       "id": "n-2026-12-14-6",
-      "headline": "Bank Cannot Freeze Entire Savings Account Over Cybercrime Complaints Involving Specific Transactions: Gauhati High Court",
-      "summary": "The Gauhati High Court held that banks cannot freeze an entire savings account when cybercrime complaints involve specific transactions. Justice Manish Choudhury stated that freezing should ordinarily be restricted to the amount under investigation.",
-      "why": "Account freezes must be limited to disputed amounts rather than entire bank accounts.",
+      "headline": "TN complies with Madras HC order to remove Periyar statue from temple land; withdraws appeal in Supreme Court",
+      "summary": "On Monday, the Tamil Nadu government withdrew its Supreme Court appeal against a Madras High Court order. The High Court had directed the removal of a Periyar statue from temple land. The State informed the bench of Justices BV Nagarathna and R Mahadevan that it had removed the statue.",
+      "why": "It highlights that compliance with a High Court directive renders a pending appeal before the Supreme Court infructuous.",
       "category": "High Courts",
       "sources": [
         {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/tn-complies-with-madras-hc-order-to-remove-periyar-statue-from-temple-land-withdraws-appeal-in-supreme-court"
+        },
+        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/gauhati-high-court/bank-cannot-freeze-entire-savings-account-over-cybercrime-complaints-involving-specific-transactions-gauhati-high-court-562384"
+          "url": "https://www.livelaw.in/top-stories/tamil-nadu-govt-withdraws-plea-in-supreme-court-challenging-madras-hc-order-to-remove-periyar-statue-from-temple-land-562422"
         }
       ]
     },
     {
       "id": "n-2026-12-14-7",
-      "headline": "Lakshmi Venu Vs Venu Srinivasan: 13 Senior Advocates appear in TVS family dispute in Madras High Court",
-      "summary": "Thirteen Senior Advocates appeared before the Madras High Court in a TVS family partition suit filed by Lakshmi Venu against family members. The counsel include former law officers Mukul Rohatgi, Gopal Subramanium, Kapil Sibal, and Abhishek Manu Singhvi.",
-      "why": "High-value commercial partition disputes can draw extensive representation from top senior bar members.",
+      "headline": "Bombay High Court Rejects Skoda Volkswagen's Challenge To $1.4 Billion Tax Demand",
+      "summary": "The Bombay High Court on December 14 dismissed a petition by Skoda Auto Volkswagen India challenging a USD 1.4 billion tax demand. Customs authorities claimed the company improperly imported parts as individual units instead of completely knocked down units to pay lower duty.",
+      "why": "It affects corporate litigation regarding customs duty assessments and import classifications for foreign auto manufacturers.",
       "category": "High Courts",
       "sources": [
         {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-rejects-skoda-volkswagens-challenge-to-14-billion-tax-demand-562417"
+        },
+        {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/lakshmi-venu-vs-venu-srinivasan-13-senior-advocates-appear-in-tvs-family-dispute-in-madras-high-court"
+          "url": "https://www.barandbench.com/news/setback-to-volkswagen-as-bombay-high-court-dismisses-challenge-to-14-billion-tax-notice"
         }
       ]
     },
     {
       "id": "n-2026-12-14-8",
-      "headline": "Karnataka High Court Directs Official Liquidator To Disburse ₹26 Crore Towards Kingfisher Airlines Pilots' Dues",
-      "summary": "The Karnataka High Court directed the Official Liquidator to disburse Rs 26.08 crore towards outstanding dues of former pilots of Kingfisher Airlines. Justice C M Poonacha issued the direction while hearing petitions filed by the pilots.",
-      "why": "Former employees of liquidated firms can obtain court orders for release of pending dues.",
+      "headline": "The New Indian Express can't host events outside South India: Supreme Court upholds Bombay HC restriction",
+      "summary": "The Supreme Court on Monday dismissed The New Indian Express's plea against a Bombay High Court injunction. The order restricts the newspaper from organizing events outside contractually permitted territories under a family settlement.",
+      "why": "It confirms that territorial trademark restrictions arising from private family settlements will be upheld by the top court.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-official-liquidator-forthwith-pay-outstanding-dues-former-kingfisher-pilots-562390"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/the-new-indian-express-cant-host-events-outside-south-india-supreme-court-upholds-bombay-hc-restriction"
         }
       ]
     },
     {
       "id": "n-2026-12-14-9",
-      "headline": "Businesses can't use songs from social media audio libraries for promotion without licence: Bombay High Court",
-      "summary": "The Bombay High Court held that businesses cannot use songs from social media audio libraries for promotional content without a licence. Justice Kamal Khata granted an ad-interim injunction against Pep Technologies in an action by Sony Music.",
-      "why": "Commercial use of copyrighted audio on social media requires explicit music licences.",
+      "headline": "Law grad sues his college for ₹50 lakh over lack of BCI recognition; Uttarakhand High Court seeks reply",
+      "summary": "On December 3, the Uttarakhand High Court sought responses from a Roorkee law college, the BCI, and others in a damages plea. A 2024 law graduate sued the college for ₹50 lakh. He claimed the college operated without Bar Council of India recognition.",
+      "why": "It directly affects law students and graduates seeking remedies against law colleges functioning without mandatory BCI recognition.",
       "category": "High Courts",
       "sources": [
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/businesses-cant-use-songs-from-social-media-audio-libraries-for-promotion-without-licence-bombay-high-court"
+          "url": "https://www.barandbench.com/news/law-grad-sues-his-college-for-50-lakh-over-lack-of-bci-recognition-uttarakhand-high-court-seeks-reply"
         }
       ]
     },
     {
       "id": "n-2026-12-14-10",
-      "headline": "Top 20 High Court Judgments Of The Week",
-      "summary": "A weekly digest notes the Rajasthan High Court held no petroleum licence is needed for pure biodiesel under Biofuel Rules, 2019. It also notes a Madras High Court ruling that serving an arrest memo cannot substitute written grounds of arrest.",
-      "why": "It tracks key rulings on regulatory fuel licences and statutory arrest procedure rights.",
+      "headline": "LiveLaw Gujarat High Court Weekly Round-Up: December 7 - December 13, 2026",
+      "summary": "LiveLaw released its weekly round-up of Gujarat High Court cases covering December 7 to December 13, 2026. The compilation lists multiple case citations and nominal entries decided during the week.",
+      "why": "It provides litigators with a weekly digest of recent decisions and citations from the Gujarat High Court.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/all-high-courts/most-important-high-court-judgments-of-the-week-562386"
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/livelaw-gujarat-high-court-weekly-round-up-562406"
         }
       ]
     },
     {
       "id": "n-2026-12-14-11",
-      "headline": "Revenue Officers Cannot Face Criminal Prosecution For Passing Mutation Orders Without Evidence Of Dishonest Intent: J&K&L High Court",
-      "summary": "The High Court of Jammu & Kashmir and Ladakh held that attesting mutations cannot trigger criminal prosecution without evidence of dishonest intent. The Court ruled that penal and anti-corruption provisions require clear proof of mala fide intention.",
-      "why": "Revenue officers are protected from criminal cases for official orders absent mala fide intent.",
+      "headline": "'Show Restraint': Calcutta High Court Tells Abhishek Banerjee In Suo Moto Contempt Case Over Comments Against Judiciary",
+      "summary": "The Calcutta High Court on Monday asked TMC MP Abhishek Banerjee to show restraint in a suo motu criminal contempt case. A bench led by Chief Justice RV Ghuge heard the case over comments allegedly blaming the judiciary for an attack on him.",
+      "why": "It emphasizes the judiciary's expectation of restraint and institutional trust from political figures and litigants.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/revenue-orders-cannot-be-criminalised-without-proof-of-dishonest-intent-fir-and-charge-sheet-quashed-over-land-mutations-jkl-high-court-562382"
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/show-some-restraint-calcutta-high-court-tells-abhishek-banerjee-in-suo-moto-contempt-case-over-comments-against-judiciary-562412"
         }
       ]
     },
     {
       "id": "n-2026-12-14-12",
-      "headline": "Former Canadian Prime Minister Paul Martin dies at 88",
-      "summary": "Former Canadian Prime Minister Paul Martin has died at the age of 88. His cause of death was not disclosed.",
-      "why": "It marks the demise of a former Canadian head of government.",
-      "category": "World",
+      "headline": "Employees Who Earn Functional Promotion Cannot Claim Further In-Situ Promotion Under 1996 Pay Scale Rules: J&K&L High Court",
+      "summary": "The Jammu & Kashmir and Ladakh High Court held that employees who secure a functional promotion cannot claim a third in-situ promotion under the 1996 Pay Scale Rules. The bench ruled that the scheme relieves stagnation and is not an additional benefit over regular promotion.",
+      "why": "It clarifies government service rules regarding pay scale stagnation relief versus regular functional career advancement.",
+      "category": "High Courts",
       "sources": [
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/employees-who-earn-functional-promotion-cannot-claim-further-in-situ-promotion-under-1996-pay-scale-rules-jkl-high-court-562397"
         }
       ]
     }
   ],
-  "judgment": {
-    "title": "Quashing of Notification Designating TERC as RERA Appellate Tribunal",
-    "court": "Tripura High Court",
-    "date": "reported 2026-12-14",
-    "facts": "A petition challenged an Urban Development Department notification dated August 9, 2018, issued by the Government of Tripura. The notification designated the Tripura Electricity Regulatory Commission as the Appellate Tribunal under the Real Estate (Regulation and Development) Act, 2016.",
-    "issue": "Whether the designation of TERC as the RERA Appellate Tribunal was valid when its Chairman lacked the qualification of being or having been a High Court Judge under Section 46 of the Act.",
-    "holding": "The High Court quashed the notification dated August 9, 2018, holding that Section 46 requires the Chairperson to be or have been a High Court Judge, which was not shown. The Court directed the State to constitute a fresh Appellate Tribunal under Section 46 within two months.",
-    "why": "Statutory appellate tribunals must strictly comply with mandatory judicial qualifications prescribed by the parent enactment.",
-    "sources": [
-      {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/tripura-high-court/tripura-high-court-quashes-notification-empowering-electricity-regulatory-commission-to-act-as-rera-appellate-tribunal-562385"
-      }
-    ]
-  },
   "items": []
 }
