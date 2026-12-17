@@ -1,13 +1,26 @@
 {
-  "date": "2026-12-17",
-  "updated": "2026-12-17T18:01:03.872Z",
-  "generator": "ai",
+  "date": "2026-12-18",
+  "updated": "2026-12-17T21:27:22.642Z",
+  "generator": "rules",
   "brief": [
     {
-      "id": "n-2026-12-17-1",
+      "id": "n-2026-12-18-1",
+      "headline": "Supreme Court Daily Round-Up : December 17, 2026",
+      "summary": "Links to the reports of December 17 :Supreme Court Collegium Recommends 15 Advocates For Appointment As Allahabad High Court JudgesSupreme Court Collegium Recommends 7 Advocates For Appointment As...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-17-2026-563104"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-18-2",
       "headline": "State Must Create Regular Posts If Temporary Work Is Perennial, Supreme Court Issues Guidelines For Ad-Hoc Appointments",
-      "summary": "The Supreme Court on Wednesday (December 16) issued guidelines directing State Governments to ensure transparency and accountability in hiring temporary, daily-wage, casual, and ad-hoc employees. It observed that such appointments cannot continue indefinitely without scrutiny.",
-      "why": "It restricts the indefinite use of ad-hoc staffing and pushes governments to create regular posts for perennial work.",
+      "summary": "The Supreme Court on Wednesday (December 16) has issued a set of guidelines directing State Governments to ensure transparency and accountability in the engagement of temporary, daily-wage, casual and...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +30,10 @@
       ]
     },
     {
-      "id": "n-2026-12-17-2",
+      "id": "n-2026-12-18-3",
       "headline": "Section 304 Part I IPC Applies When Intention Falls Short Of Murder But Exceeds Mere Knowledge: Supreme Court",
-      "summary": "The Supreme Court on Thursday (December 17) altered a man's conviction from murder under Section 302 IPC to culpable homicide under Section 304 Part I IPC. A bench of Justices Augustine George Masih and Sunita Agarwal held that the prosecution failed to prove the injury was sufficient to cause death.",
-      "why": "It illustrates that Section 304 Part I IPC applies when the accused has intention falling short of murder but exceeding mere knowledge.",
+      "summary": "The Supreme Court on Thursday (December 17) altered a man's conviction under Section 302 IPC to culpable homicide not amounting to murder under Section 304 Part I IPC, holding that the prosecution...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +43,10 @@
       ]
     },
     {
-      "id": "n-2026-12-17-3",
+      "id": "n-2026-12-18-4",
       "headline": "'Over 18 Years In Jail, Good Conduct', Supreme Court Reduces Life Sentence To 20 Years In Aggravated Rape Case",
-      "summary": "The Supreme Court on Thursday (December 17) reduced the life sentence of a man convicted of raping a four-year-old relative to 20 years. A bench of Justices Prashant Kumar Mishra and Shree Chandrashekhar noted he had spent over 18 years in jail, had no prior record, and maintained good conduct.",
-      "why": "It shows that good jail conduct and lengthy incarceration can justify reducing a life sentence when state rules bar remission.",
+      "summary": "The Supreme Court on Thursday (December 17) reduced the life sentence of a man convicted of raping his four-year-old relative to 20 years of imprisonment, considering that he had already spent more...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -43,10 +56,10 @@
       ]
     },
     {
-      "id": "n-2026-12-17-4",
+      "id": "n-2026-12-18-5",
       "headline": "Supreme Court Clarifies Powers Of State Human Rights Commissions : Can Enquire Rights Violations By Private Persons, But Not Private…",
-      "summary": "The Supreme Court on December 17 clarified the powers of State Human Rights Commissions under the Protection of Human Rights Act, 1993. A bench of Justices JB Pardiwala and Manmohan ruled that commissions may inquire into rights violations by private individuals, but cannot decide private disputes.",
-      "why": "It defines the exact jurisdictional limits of State Human Rights Commissions regarding private parties and private disputes.",
+      "summary": "The Court stated that SHRCs may approach the Constitutional Courts to enforce their recommendatins.",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -56,10 +69,10 @@
       ]
     },
     {
-      "id": "n-2026-12-17-5",
+      "id": "n-2026-12-18-6",
       "headline": "'Appeal Pending For 20 Years' : Supreme Court Allows Convict To Obtain Passport, Grants NOC",
-      "summary": "The Supreme Court on Wednesday (December 16) directed passport authorities to consider issuing a passport to a convict under the Prevention of Corruption Act. The bench set aside a High Court order denying an NOC, observing that his criminal appeal had been pending for 20 years.",
-      "why": "It establishes that an accused person's liberty to travel abroad cannot be indefinitely blocked by extreme judicial delays in appeals.",
+      "summary": "The Supreme Court on Wednesday (December 16) directed the passport authorities to consider issuing the appellant, who is a convict under the Prevention of Corruption Act, 1988, a passport so that he...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -69,10 +82,10 @@
       ]
     },
     {
-      "id": "n-2026-12-17-6",
+      "id": "n-2026-12-18-7",
       "headline": "No Construction In Entire Ganga Floodplain, Unauthorised Structures To Be Removed : Supreme Court Directs",
-      "summary": "The Supreme Court on Wednesday (December 16) prohibited all construction across the floodplain zones of the River Ganga and its tributaries. A bench of Justices JB Pardiwala and KV directed Ganga basin States to demolish unauthorized structures and ordered Chief Secretaries to file action reports.",
-      "why": "It enforces an absolute ban on unauthorized developments across Ganga floodplains to protect the river basin.",
+      "summary": "The Supreme Court on Wednesday (December 16) directed that no construction of any nature shall be permitted in any of the floodplain zones of the River Ganga and its tributaries. It also directed the...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -82,23 +95,23 @@
       ]
     },
     {
-      "id": "n-2026-12-17-7",
-      "headline": "Supreme Court bans all construction across Ganga floodplains; orders immediate removal of illegal structures",
-      "summary": "In Ashok Kumar Sinha v. Union of India & Ors., the Supreme Court on December 16 banned all construction across the active floodplains and regulatory zones of the Ganga. The bench ordered 11 basin States to remove illegal structures and directed real-time satellite surveillance to spot encroachments.",
-      "why": "It introduces mandatory satellite monitoring and ordered clearances across multiple designated river regulatory zones.",
-      "category": "Supreme Court",
+      "id": "n-2026-12-18-8",
+      "headline": "UPPSC Quota Row",
+      "summary": "Allahabad High Court hears non-selected candidates' arguments that Section 3(6) of the UP Reservation Act must apply at every stage of UPPSC recruitment.",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/supreme-court-bans-all-construction-across-ganga-floodplains-orders-immediate-removal-of-illegal-structures"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/uppsc-quota-row-unreserved-category-open-to-all-every-stage-allahabad-hc-563114"
         }
       ]
     },
     {
-      "id": "n-2026-12-17-8",
+      "id": "n-2026-12-18-9",
       "headline": "High Cost Of Living Abroad Doesn't Absolve Husband Of Duty To Maintain Wife In India: Delhi High Court",
-      "summary": "The Delhi High Court held that a husband's high cost of living abroad does not excuse him from maintaining his wife residing in India. A division bench enhanced a wife's interim maintenance from Rs. 75,000 to Rs. 2 lakh per month after assessing her estranged husband's foreign income.",
-      "why": "It clarifies that a spouse's overseas living expenses cannot be used to disregard their foreign earnings in maintenance calculations.",
+      "summary": "The Delhi High Court has held that while the high cost of living in a foreign country is a relevant factor in determining a husband's financial capacity to pay maintenance, it cannot be a ground to...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -108,10 +121,10 @@
       ]
     },
     {
-      "id": "n-2026-12-17-9",
+      "id": "n-2026-12-18-10",
       "headline": "Children Can't Be Penalised For Visa Overstay Caused By Parents' Matrimonial Dispute: Delhi High Court",
-      "summary": "The Delhi High Court held that minor children cannot be penalised for overstaying their visas due to parental matrimonial disputes. Justice Amit Mahajan directed authorities to issue Exit Permits to two minor Singapore citizens without requiring them to pay the overstay penalty.",
-      "why": "It establishes that statutory immigration overstay penalties cannot be imposed on minors for circumstances outside their control.",
+      "summary": "The Delhi High Court has held that minor children cannot be made liable to pay penalties for overstaying in India when the circumstances leading to the overstay were beyond their control, observing...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -121,10 +134,10 @@
       ]
     },
     {
-      "id": "n-2026-12-17-10",
+      "id": "n-2026-12-18-11",
       "headline": "Delhi High Court Dismisses Red Bull's Plea Against FSSAI's 'Energy Drink' Notice; Says Maharashtra Courts More Appropriate Forum",
-      "summary": "The Delhi High Court dismissed Red Bull India's plea against an FSSAI show cause notice over the term 'energy drink' on its label. Justice Amit Mahajan ruled the court lacked territorial jurisdiction because the notice was issued by and proceedings were held at FSSAI's Mumbai office.",
-      "why": "It underscores that challenges to regulatory show cause notices must be brought before courts having territorial jurisdiction.",
+      "summary": "The Delhi High Court has dismissed Red Bull India Private Limited's plea challenging a fresh show cause notice issued by the Food Safety and Standards Authority of India (FSSAI) over the use of the...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -134,46 +147,18 @@
       ]
     },
     {
-      "id": "n-2026-12-17-11",
-      "headline": "Education Of Girl Child Must Be Protected, Courts Must Help Young Women Desirous Of Studying: Delhi High Court Restores JNU Student's…",
-      "summary": "The Delhi High Court restored a 20-year-old student's admission to Jawaharlal Nehru University's BA (Hons.) Chinese language course. Justice Jasmeet Singh observed she was likely prevented from attending by parents who opposed her education, affirming that courts must protect education for women.",
-      "why": "It affirms that courts will intervene to safeguard a young woman's right to pursue higher education against parental obstruction.",
+      "id": "n-2026-12-18-12",
+      "headline": "Pregnancy Doesn't By Itself Rule Out Wife's Possible Role In Abetment Of Husband's Suicide: MP High Court",
+      "summary": "The Madhya Pradesh High Court has dismissed a woman's criminal revision challenging the framing of charges against her for abetting her husband's suicide under Section 306, observing that her...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/education-of-girl-child-must-be-protected-courts-must-help-young-women-desirous-of-studying-delhi-high-court-restores-jnu-students-admission-562988"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-17-12",
-      "headline": "LiveLaw Delhi High Court Weekly Round-Up: December 07 To December 13, 2026",
-      "summary": "The Delhi High Court released its weekly round-up covering citations from 2026 LiveLaw (Del) 1165 to 1181 for the period of December 07 to December 13, 2026. The index lists decisions across various matters, including cases involving the Delhi Development Authority and the Union of India.",
-      "why": "It compiles the latest official high court legal citations and rulings for litigators tracking weekly precedents.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/livelaw-delhi-high-court-weekly-round-up-december-07-to-december-13-2026-563097"
+          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-charges-framed-under-section-306-ipc-against-wife-intention-to-abet-husbands-suicide-cannot-be-ruled-out-over-her-pregnancy-563086"
         }
       ]
     }
   ],
-  "judgment": {
-    "title": "Convict's Passport NOC Plea in Long-Pending Appeal",
-    "court": "Supreme Court",
-    "date": "reported 2026-12-17",
-    "facts": "The appellant was convicted under the Prevention of Corruption Act in 2006 and appealed immediately. The appeal remained pending for 20 years. He approached the Madhya Pradesh High Court for an NOC to obtain a passport to visit his son in Germany. The High Court refused the NOC on the grounds that the appeal was listed for hearing and that the son's employment in Germany was not a sufficient ground.",
-    "issue": "Whether a convict whose criminal appeal has remained pending for 20 years is entitled to an NOC to obtain a passport to travel abroad.",
-    "holding": "The Supreme Court set aside the High Court's order and directed passport authorities to consider issuing the passport, ordering that its ruling be treated as the NOC. It held that the High Court misled itself, observing that justice cannot feign loss of vision regarding the hardships caused to an accused by prolonged pendency of appeals.",
-    "why": "It ensures that convicts are not deprived of travel documents when the judicial system fails to dispose of their appeals over decades.",
-    "sources": [
-      {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/top-stories/supreme-court-allows-convict-pending-appeal-passport-563074"
-      }
-    ]
-  },
   "items": []
 }
