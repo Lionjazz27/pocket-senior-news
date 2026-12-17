@@ -1,177 +1,185 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-16T23:30:45.405Z",
+  "updated": "2026-12-17T07:30:00.938Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-17-1",
-      "headline": "Supreme Court Daily Round-Up : December 16, 2026",
-      "summary": "The Supreme Court round-up reported key filings and orders on December 16, 2026. These included UP's challenge against quashing an NSA detention, a plea on duplicate draft voter entries, and a ruling on TET for special educators.",
-      "why": "It outlines notable litigation developments, including election list reviews and detention challenges in the Supreme Court.",
+      "headline": "Supreme Court Asks BCI, NLU Consortium To Frame Policy On Menstrual Health Needs Of Law Students",
+      "summary": "The Supreme Court asked the Bar Council of India and the Consortium of National Law Universities to examine framing a policy on the mental health needs of law students.",
+      "why": "It highlights institutional measures for student welfare and mental health within legal education.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-16-2026-562893"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-asks-bci-nlu-consortium-to-frame-policy-on-mental-health-needs-of-law-students-562953"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/supreme-court-asks-bci-to-consider-framing-menstrual-leave-policy-for-law-students"
         }
       ]
     },
     {
       "id": "n-2026-12-17-2",
-      "headline": "'Not Fit To Sit In Family Court Even For A Day': Supreme Court Criticises Judge For 'Nasty Remarks' On Wife's 'Pious Duties'",
-      "summary": "On December 16, the Supreme Court strongly criticised a Pune Family Court judge in a child custody dispute. The bench remarked that the judicial officer was not fit to sit in a Family Court even for a day after making nasty observations about a mother's pious duties.",
-      "why": "It shows that higher courts actively scrutinise inappropriate remarks and personal moral biases expressed by trial judges in custody disputes.",
+      "headline": "Supreme Court Directs NABARD To Pay Rs 74.75 Crore To Kolhapur DCC Bank In Settlement Of 2008 Farm Loan Dispute",
+      "summary": "The Supreme Court on December 17, 2026, disposed of a farm loan dispute after NABARD agreed to pay Rs 74.75 crore to Kolhapur DCC Bank under the 2008 debt relief scheme.",
+      "why": "It resolves a long-standing financial dispute concerning agricultural debt waiver schemes.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/not-fit-to-sit-in-family-court-even-for-a-day-supreme-court-criticises-judge-for-nasty-remarks-on-wifes-pious-duties-562813"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-562972"
         }
       ]
     },
     {
       "id": "n-2026-12-17-3",
-      "headline": "'What Kind Of Police Is This?' Supreme Court Grills MP Cops Over Medical Records Mismatch In Murder Case",
-      "summary": "The Supreme Court warned on December 16 that it may hand over a Madhya Pradesh murder case to the CBI. The bench suspected clear destruction of evidence after noticing discrepancies in medical records relied on by the police, and it summoned the DGP.",
-      "why": "Litigators should note the Supreme Court's willingness to invoke CBI oversight when police records reveal discrepancies and potential destruction of evidence.",
+      "headline": "Accused not entitled to RTI disclosure of info on criminal case if it impedes pending trial: Supreme Court",
+      "summary": "The Supreme Court ruled that an accused cannot get information under the RTI Act if disclosure impedes a pending criminal trial, setting aside Delhi HC orders.",
+      "why": "It clarifies the limits of the RTI Act when disclosure impacts an ongoing criminal trial.",
       "category": "Supreme Court",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/what-kind-of-police-is-this-supreme-court-grills-mp-cops-over-medical-records-mismatch-in-murder-case-562892"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/accused-not-entitled-to-rti-disclosure-of-info-on-criminal-case-if-it-impedes-pending-trial-supreme-court"
         }
       ]
     },
     {
       "id": "n-2026-12-17-4",
-      "headline": "Supreme Court Collegium Recommends P&H CJ Justice Ashwani Kumar Mishra As Judge Of Supreme Court",
-      "summary": "The Supreme Court Collegium recommended elevating Justice Ashwani Kumar Mishra as a judge of the Supreme Court. Justice Mishra currently serves as Chief Justice of the High Court of Punjab and Haryana, with his parent court being the Allahabad High Court.",
-      "why": "It flags an impending elevation to the apex court, affecting future bench compositions and hearings.",
+      "headline": "Supreme Court Transfers Maharashtra FIR Against Comedian Pranit More Over Rs 370 Biryani Joke To Gurugram",
+      "summary": "The Supreme Court transferred an FIR against comedian Pranit More from Maharashtra to Gurugram over a 'Rs 370 Biryani' comment made during a show.",
+      "why": "It addresses the clubbing and transfer of multiple FIRs arising from the same incident.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-collegium-recommends-ph-cj-justice-ashwani-kumar-mishra-as-judge-of-supreme-court-562885"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-transfers-maharashtra-fir-against-comedian-pranit-more-over-rs-370-biryani-joke-to-gurugram-562978"
         }
       ]
     },
     {
       "id": "n-2026-12-17-5",
-      "headline": "Take Steps To Simplify eKYC Process For Visually Challenged Persons : Supreme Court Tells Centre",
-      "summary": "The Supreme Court asked the Union government to simplify eKYC processes for visually impaired persons. Hearing a miscellaneous application, the bench directed the Centre to establish a mechanism ensuring visually challenged individuals are not forced to visit banks for eKYC.",
-      "why": "It mandates greater accessibility and practical accommodations in digital banking and e-governance procedures for persons with disabilities.",
+      "headline": "Don't judges have human rights? Supreme Court objects to repeated requests for urgent hearing",
+      "summary": "The Supreme Court objected to repeated requests for urgent hearings ahead of the winter vacation, with the CJI noting the heavy workload of judges.",
+      "why": "It reflects the operational pressures and high caseloads faced by the apex court.",
       "category": "Supreme Court",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/take-steps-to-simplify-ekyc-process-for-visually-challenged-persons-supreme-court-tells-centre-562878"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/dont-judges-have-human-rights-supreme-court-objects-to-repeated-requests-for-urgent-hearing"
         }
       ]
     },
     {
       "id": "n-2026-12-17-6",
-      "headline": "Umar Khalid, Sharjeel Imam Bail Pleas: Supreme Court To Hear Arguments On January 11; Declines To Consider Interim Bail",
-      "summary": "On December 16, the Supreme Court posted the bail pleas of Umar Khalid and Sharjeel Imam in the Delhi riots larger conspiracy case for hearing on January 11, 2027. The bench declined interim bail and stated it will hear arguments day-to-day to decide the matter finally.",
-      "why": "The order signals day-to-day hearings for high-profile conspiracy bail pleas while strictly refusing interim bail.",
+      "headline": "Human Rights Commissions can inquire into human right violations by private persons in certain cases: Supreme Court",
+      "summary": "The Supreme Court ruled that human rights commissions can inquire into human rights violations by private persons in certain circumstances, excluding purely private disputes.",
+      "why": "It defines the statutory scope and jurisdiction of human rights commissions under the 1993 Act.",
       "category": "Supreme Court",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-supreme-court-to-hear-arguments-on-january-8-declines-to-consider-interim-bail-562829"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/human-rights-commissions-can-inquire-into-human-right-violations-by-private-persons-in-certain-cases-supreme-court"
         }
       ]
     },
     {
       "id": "n-2026-12-17-7",
-      "headline": "Maharashtra Local Body Elections",
-      "summary": "The Supreme Court on December 16 extended the deadline for conducting pending local body elections in Maharashtra to April 30, 2027. The bench cited drought conditions, electoral roll revisions, Census work, and board exams, clarifying no further extension will be given.",
-      "why": "It sets a final, non-extendable deadline for holding pending civic polls in Maharashtra despite administrative delays.",
-      "category": "Supreme Court",
+      "headline": "West Bengal says will review security threat to Abhishek Banerjee; Supreme Court asks Calcutta HC to reconsider Banerjee's plea",
+      "summary": "The Supreme Court asked the Calcutta High Court to reexamine Abhishek Banerjee's plea on security cover after West Bengal agreed to review threat perceptions.",
+      "why": "It demonstrates judicial oversight regarding state-provided security and threat assessments.",
+      "category": "High Courts",
       "sources": [
         {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/west-bengal-says-will-review-security-threat-to-abhishek-banerjee-supreme-court-asks-calcutta-hc-to-reconsider-banerjees-plea"
+        },
+        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/maharashtra-local-body-elections-supreme-court-extends-deadline-till-april-30-2027-562852"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-trinamool-congress-mp-abhishek-banerjee-plea-security-cover-convoy-attacks-562960"
         }
       ]
     },
     {
       "id": "n-2026-12-17-8",
-      "headline": "Hotels Must Obtain Separate Copyright Licence To Play Music In Guest Rooms Through TVs : Supreme Court",
-      "summary": "On December 16, the Supreme Court upheld an interim injunction granted to IPRS against a hotel playing repertoire songs via TVs in guest rooms. The court noted neither the hotel nor its cable operator held an IPRS licence, and the broadcaster's licence excluded hotels.",
-      "why": "It clarifies that hotels need an independent copyright licence to transmit protected music to guest rooms through televisions.",
-      "category": "Supreme Court",
+      "headline": "'HC Is Broadly Correct, But It's Better We Also Say Something': Supreme Court On Plea Against Resignations Of 6 AIADMK MLAs Who Backed TVK",
+      "summary": "The Supreme Court issued notice on a plea challenging the Madras HC verdict upholding the acceptance of resignations of six AIADMK MLAs who backed TVK.",
+      "why": "It tests the legal validity of assembly speaker decisions on MLA resignations.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/hotels-must-obtain-separate-copyright-licence-to-play-music-in-guest-rooms-through-tvs-supreme-court-562869"
+          "url": "https://www.livelaw.in/top-stories/hc-is-broadly-correct-but-we-also-prefer-to-say-something-supreme-court-on-plea-against-resignations-of-6-aiadmk-mlas-who-backed-tvk-562968"
         }
       ]
     },
     {
       "id": "n-2026-12-17-9",
-      "headline": "S.138 NI Act",
-      "summary": "The Supreme Court set aside a High Court order that allowed a complainant to file a fresh Section 138 NI Act complaint for cheques dishonoured in 2019. The bench ruled that limitation began upon the dismissal of the premature first complaint and could not be saved by futile litigation.",
-      "why": "It establishes that limitation under Section 138 cannot be paused or extended by pursuing futile proceedings after a premature complaint's dismissal.",
-      "category": "Supreme Court",
+      "headline": "'Accused Cannot Remain In Jail Merely Because He Cannot Arrange Surety': Jharkhand High Court Grants Relief To Man",
+      "summary": "The Jharkhand High Court held that an accused granted bail cannot remain in jail merely due to inability to arrange sureties, ordering release on a personal bond.",
+      "why": "It reinforces personal liberty and prevents prolonged detention due to financial constraints.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/s138-ni-act-prosecution-of-premature-complaint-wont-save-limitation-for-fresh-complaint-supreme-court-562863"
+          "url": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-grants-relief-order-not-treated-precedent-562943"
         }
       ]
     },
     {
       "id": "n-2026-12-17-10",
-      "headline": "Supreme Court Dismisses Ex-BJP MLA Yatnal's Plea To Quash Criminal Defamation Case Over 'Pakistan Agent' Remark On Congress MLA",
-      "summary": "On December 16, the Supreme Court dismissed expelled BJP MLA Basanagouda Patil Yatnal's plea to quash criminal defamation proceedings filed by Congress MLA Shivananda S Patil. The bench refused to interfere with the Karnataka High Court's refusal to quash the case.",
-      "why": "It confirms that criminal defamation trials can proceed when political utterances prima facie harm an individual's character and integrity.",
-      "category": "Supreme Court",
+      "headline": "Rajasthan High Court Directs SBI To Consider Posting Husband & Wife Together In Jaipur To Care For Their Autistic Child",
+      "summary": "The Rajasthan High Court directed SBI to consider posting an employee couple together in Jaipur to care for their autistic child.",
+      "why": "It establishes compassionate employment considerations for parents of children with special needs.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-dismisses-ex-bjp-mla-yatnals-plea-to-quash-criminal-defamation-case-over-pakistan-agent-remark-on-congress-mla-562860"
+          "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-asks-sbi-consider-couple-jaipur-transfer-562974"
         }
       ]
     },
     {
       "id": "n-2026-12-17-11",
-      "headline": "UP Govt Moves Supreme Court Challenging High Court Judgment Quashing NSA Detention Of Journalist Satyam Verma",
-      "summary": "The State of Uttar Pradesh filed a Special Leave Petition in the Supreme Court challenging an Allahabad High Court judgment that quashed journalist Satyam Verma's detention under the National Security Act. The High Court had also passed strictures against the Noida District Magistrate.",
-      "why": "It tests whether preventive detention orders under the NSA can survive appellate scrutiny after severe High Court strictures against executive authorities.",
+      "headline": "Darjeeling Bandh: Calcutta High Court Directs State To Ensure Uninterrupted Movement Of Tourists, Functioning Of Essential Services",
+      "summary": "The Calcutta High Court directed the West Bengal government to ensure uninterrupted services and tourist movement during an indefinite Darjeeling bandh.",
+      "why": "It balances public protest rights with the maintenance of essential services and movement.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/up-govt-moves-supreme-court-challenging-high-court-judgment-quashing-nsa-detention-of-journalist-satyam-verma-562747"
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/darjeeling-bandh-calcutta-high-court-directs-state-to-ensure-uninterrupted-movement-of-tourists-functioning-of-essential-services-562979"
         }
       ]
     },
     {
       "id": "n-2026-12-17-12",
-      "headline": "Supreme Court Stays Kerala HC Order Allowing Setting Up Of Kiosks At Kochi's Queen's Walkway",
-      "summary": "The Supreme Court stayed a Kerala High Court judgment that allowed the Goshree Islands Development Authority to set up commercial kiosks at Queen's Walkway in Kochi. The bench issued notices to the authority and its successful tenderer, returnable on January 18.",
-      "why": "It halts the commercial use and setup of kiosks at Kochi's Queen's Walkway pending further review by the apex court.",
+      "headline": "Allahabad High Court Questions Practice Of Litigants Bypassing Statutory Appeals To Directly Invoke Writ Jurisdiction",
+      "summary": "The Allahabad High Court questioned litigants bypassing statutory appeals to directly invoke Article 226 writ jurisdiction, adding avoidable burden.",
+      "why": "It emphasizes the necessity of exhausting alternative statutory remedies before filing writ petitions.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-stays-kerala-hc-order-allowing-setting-up-of-kiosks-at-kochis-queens-walkway-562880"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-writ-jurisdiction-statutory-remedy-562977"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Basanagouda Ramanagouda Patil Yatnal v. Shivananda S Patil",
+    "title": "National Bank for Agriculture and Rural Development (NABARD) v. Kolhapur District Central Cooperative Bank",
     "court": "Supreme Court of India",
-    "date": "reported 2026-12-17",
-    "facts": "Expelled BJP MLA Basanagouda Ramanagouda Patil Yatnal allegedly made personal attacks during a YouTube interview against Congress MLA Shivananda S Patil. Yatnal questioned Patil's parentage, alleged he changed his surname to 'Patil' for political reasons, described him as corrupt, and labelled him an agent of Pakistan. Patil filed a criminal defamation complaint against Yatnal.",
-    "issue": "Whether the criminal defamation proceedings against Yatnal should be quashed.",
-    "holding": "The Supreme Court dismissed Yatnal's plea and refused to interfere with the Karnataka High Court's judgment. The High Court had found that the remarks prima facie cast serious aspersions on Patil's integrity and character, were inherently capable of lowering his reputation, and noted that an independent witness need not state their own view of the complainant was lowered.",
-    "why": "It reinforces that public statements attacking an opponent's patriotism, character, and parentage warrant facing a criminal defamation trial rather than quashing.",
+    "date": "2026-12-17",
+    "facts": "KDCCB claimed Rs 293.78 crore under the 2008 Central Government Agricultural Debt Waiver and Debt Relief Scheme. NABARD released Rs 203.27 crore. Later audits revealed loans beyond credit limits were included, leading to disputes and high court litigation.",
+    "issue": "Whether the dispute between NABARD and KDCCB regarding loans waived under the 2008 scheme could be settled based on NABARD's agreement to pay Rs 74.75 crore.",
+    "holding": "The Supreme Court disposed of the appeal by recording the settlement, directing NABARD to pay Rs 74.75 crore within four weeks, and modifying the Bombay High Court judgment accordingly.",
+    "why": "It shows how financial disputes involving statutory schemes and cooperative banks reach finality via settlement.",
     "sources": [
       {
         "name": "LiveLaw",
-        "url": "https://www.livelaw.in/top-stories/supreme-court-dismisses-ex-bjp-mla-yatnals-plea-to-quash-criminal-defamation-case-over-pakistan-agent-remark-on-congress-mla-562860"
+        "url": "https://www.livelaw.in/top-stories/supreme-court-562972"
       }
     ]
   },
