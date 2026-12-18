@@ -1,164 +1,195 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-17T21:27:22.642Z",
-  "generator": "rules",
+  "updated": "2026-12-18T06:53:58.164Z",
+  "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-18-1",
-      "headline": "Supreme Court Daily Round-Up : December 17, 2026",
-      "summary": "Links to the reports of December 17 :Supreme Court Collegium Recommends 15 Advocates For Appointment As Allahabad High Court JudgesSupreme Court Collegium Recommends 7 Advocates For Appointment As...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "headline": "SC Collegium Recommends Appointment Of Additional Solicitor General KM Nataraj As Supreme Court Judge",
+      "summary": "The Supreme Court Collegium recommended Additional Solicitor General KM Nataraj for appointment as a Supreme Court Judge. Nataraj currently serves as ASG and has represented the Union Government in several key matters before the apex court.",
+      "why": "It marks the potential elevation of a sitting Additional Solicitor General to the bench of the Supreme Court.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-17-2026-563104"
+          "url": "https://www.livelaw.in/top-stories/sc-collegium-recommends-appointment-of-additional-solicitor-general-km-nataraj-as-supreme-court-judge-563149"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/law-policy/collegium-recommends-appointment-of-asg-km-nataraj-as-supreme-court-judge"
         }
       ]
     },
     {
       "id": "n-2026-12-18-2",
-      "headline": "State Must Create Regular Posts If Temporary Work Is Perennial, Supreme Court Issues Guidelines For Ad-Hoc Appointments",
-      "summary": "The Supreme Court on Wednesday (December 16) has issued a set of guidelines directing State Governments to ensure transparency and accountability in the engagement of temporary, daily-wage, casual and...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "headline": "Supreme Court refuses to close trial against Congress leader Pawan Khera for bungling PM Modi's name",
+      "summary": "The Supreme Court rejected Congress leader Pawan Khera's plea for discharge in a case over botching PM Narendra Modi's name. A bench of Justices PS Narasimha and Alok Aradhe affirmed the High Court order. The Court ordered the trial court to decide the trial within 8 months.",
+      "why": "It demonstrates that criminal proceedings can be directed to proceed on a fixed 8-month timeline despite discharge applications.",
       "category": "Supreme Court",
       "sources": [
         {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/supreme-court-refuses-to-close-trial-against-congress-leader-pawan-khera-for-bungling-pm-modis-name"
+        },
+        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/state-must-create-regular-posts-if-temporary-work-is-perennial-supreme-court-issues-guidelines-for-ad-hoc-appointments-563105"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-discharge-congress-leader-pawan-khera-in-criminal-case-over-remarks-on-prime-minister-modi-563136"
         }
       ]
     },
     {
       "id": "n-2026-12-18-3",
-      "headline": "Section 304 Part I IPC Applies When Intention Falls Short Of Murder But Exceeds Mere Knowledge: Supreme Court",
-      "summary": "The Supreme Court on Thursday (December 17) altered a man's conviction under Section 302 IPC to culpable homicide not amounting to murder under Section 304 Part I IPC, holding that the prosecution...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "headline": "Bilkis Bano Case: Supreme Court Dismisses Convict's Review Petition Against 2022 Order Upholding Conviction",
+      "summary": "The Supreme Court dismissed a review petition filed by Bilkis Bano case convict Ramesh Rupabhai Chandana against a 2022 order upholding his conviction. A bench of Justices MM Sundresh and Prasanna B Varale dismissed the plea on December 9, 2026, finding an inordinate delay of 1,431 days and no merits.",
+      "why": "It reinforces that review petitions filed after excessive delay without merit will be dismissed by the Supreme Court.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/fatal-injuries-cannot-be-attributed-to-one-accused-when-medical-evidence-cannot-distinguish-assailants-supreme-court-563101"
+          "url": "https://www.livelaw.in/top-stories/bilkis-bano-case-supreme-court-dismisses-convicts-review-petition-against-2022-order-upholding-conviction-563155"
         }
       ]
     },
     {
       "id": "n-2026-12-18-4",
-      "headline": "'Over 18 Years In Jail, Good Conduct', Supreme Court Reduces Life Sentence To 20 Years In Aggravated Rape Case",
-      "summary": "The Supreme Court on Thursday (December 17) reduced the life sentence of a man convicted of raping his four-year-old relative to 20 years of imprisonment, considering that he had already spent more...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "headline": "Supreme Court Orders Training For Magistrate Who Denied Bail In Defiance Of SC Order; Orders Recovery Of ₹1 Lakh Compensation From Salary",
+      "summary": "The Supreme Court ordered Bihar to pay ₹1 lakh compensation to a man denied bail by a Magistrate despite top court orders. On December 18, the Court directed recovering the sum from the judicial officer's salary. It also barred the officer from criminal jurisdiction until he completes training.",
+      "why": "It enforces strict judicial accountability and financial penalties against lower court judges who defy Supreme Court bail orders.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/over-18-years-in-jail-good-conduct-supreme-court-reduces-life-sentence-to-20-years-in-aggravated-rape-case-563098"
+          "url": "https://www.livelaw.in/supreme-court/supreme-court-orders-training-for-magistrate-who-denied-bail-in-defiance-of-sc-order-orders-recovery-of-1-lakh-compensation-from-salary-563142"
         }
       ]
     },
     {
       "id": "n-2026-12-18-5",
-      "headline": "Supreme Court Clarifies Powers Of State Human Rights Commissions : Can Enquire Rights Violations By Private Persons, But Not Private…",
-      "summary": "The Court stated that SHRCs may approach the Constitutional Courts to enforce their recommendatins.",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "headline": "Sambhal Mosque Dispute : Supreme Court Asks Trial Court To Hear Objections To Commissioner's Report & Decide Plaint Rejection Plea",
+      "summary": "The Supreme Court disposed of a plea by the Shahi Jama Masjid Committee against appointing an Advocate Commissioner to survey the Sambhal mosque. Justices PS Narasimha and Alok Aradhe directed the trial court to decide the plaint rejection plea uninfluenced by High Court observations.",
+      "why": "It clarifies that trial courts must independently evaluate plaint rejection pleas without being guided by High Court observations.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-clarifies-powers-of-state-human-rights-commissions-cant-entertain-private-disputes-recommendations-not-binding-563011"
+          "url": "https://www.livelaw.in/top-stories/sambhal-mosque-dispute-supreme-court-asks-trial-court-to-hear-objections-to-commissioners-report-decide-plaint-rejection-plea-563137"
         }
       ]
     },
     {
       "id": "n-2026-12-18-6",
-      "headline": "'Appeal Pending For 20 Years' : Supreme Court Allows Convict To Obtain Passport, Grants NOC",
-      "summary": "The Supreme Court on Wednesday (December 16) directed the passport authorities to consider issuing the appellant, who is a convict under the Prevention of Corruption Act, 1988, a passport so that he...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "headline": "Supreme Court refuses to interfere with civil court order for Sambhal mosque survey, allows trial to proceed",
+      "summary": "The Supreme Court refused to interfere with a civil court order directing a survey of the Shahi Jama Masjid in Sambhal. Justices PS Narasimha and Alok Aradhe directed the trial court to handle the commissioner's report under Order 26 Rule 10 CPC after hearing objections from all parties.",
+      "why": "It affirms that commissioner survey reports in property disputes must be scrutinized by trial courts under Order 26 Rule 10 of the CPC.",
       "category": "Supreme Court",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-allows-convict-pending-appeal-passport-563074"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/supreme-court-refuses-to-interfere-with-civil-court-order-for-sambhal-mosque-survey-allows-trial-to-proceed"
         }
       ]
     },
     {
       "id": "n-2026-12-18-7",
-      "headline": "No Construction In Entire Ganga Floodplain, Unauthorised Structures To Be Removed : Supreme Court Directs",
-      "summary": "The Supreme Court on Wednesday (December 16) directed that no construction of any nature shall be permitted in any of the floodplain zones of the River Ganga and its tributaries. It also directed the...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "headline": "North East Supreme Court Women Lawyers Consortium formed; Justices Ujjal Bhuyan and N Kotiswar Singh hail move",
+      "summary": "Supreme Court Justices Ujjal Bhuyan and N Kotiswar Singh welcomed the launch of the North East Supreme Court Women Lawyers Consortium. They noted the initiative promotes representation, diversity, and access to justice for women lawyers from north-eastern states.",
+      "why": "It highlights efforts to improve professional solidarity and regional representation for women lawyers in the Supreme Court.",
       "category": "Supreme Court",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-directs-construction-entire-ganga-floodplain-unauthorised-structures-removed-563072"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/north-east-supreme-court-women-lawyers-consortium-formed-justices-ujjal-bhuyan-and-n-kotiswar-singh-hail-move"
         }
       ]
     },
     {
       "id": "n-2026-12-18-8",
-      "headline": "UPPSC Quota Row",
-      "summary": "Allahabad High Court hears non-selected candidates' arguments that Section 3(6) of the UP Reservation Act must apply at every stage of UPPSC recruitment.",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
+      "headline": "Essential Commodities Act",
+      "summary": "On December 17, the Supreme Court struck down provisions of the Essential Commodities (Amendment and Validation) Act, 2009. The Court ruled that the government cannot exclude State Advised Prices paid to sugarcane farmers when determining levy sugar prices for mills, ordering their refixation.",
+      "why": "It prevents arbitrary government exclusions of farmer cane prices from calculations when fixing levy sugar rates for mills.",
+      "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/uppsc-quota-row-unreserved-category-open-to-all-every-stage-allahabad-hc-563114"
+          "url": "https://www.livelaw.in/supreme-court/essential-commodities-act-supreme-court-strikes-down-2009-law-excluding-state-advised-cane-price-from-levy-sugar-price-fixation-563126"
         }
       ]
     },
     {
       "id": "n-2026-12-18-9",
-      "headline": "High Cost Of Living Abroad Doesn't Absolve Husband Of Duty To Maintain Wife In India: Delhi High Court",
-      "summary": "The Delhi High Court has held that while the high cost of living in a foreign country is a relevant factor in determining a husband's financial capacity to pay maintenance, it cannot be a ground to...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "Senior Advocate KP Satheesan Elected President Of Kerala High Court Advocates' Association",
+      "summary": "The Kerala High Court Advocates' Association elected new executive members to represent it for the year 2027. Senior Advocate Dr. KP Satheesan was elected as the President of the association.",
+      "why": "It establishes the newly elected advocate leadership representing the High Court Bar for the upcoming year.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/high-cost-of-living-abroad-doesnt-absolve-husband-of-duty-to-maintain-wife-in-india-delhi-high-court-563077"
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-advocates-association-khcaa-election-results-563139"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/senior-advocate-kp-satheesan-elected-president-of-kerala-high-court-advocates-association"
         }
       ]
     },
     {
       "id": "n-2026-12-18-10",
-      "headline": "Children Can't Be Penalised For Visa Overstay Caused By Parents' Matrimonial Dispute: Delhi High Court",
-      "summary": "The Delhi High Court has held that minor children cannot be made liable to pay penalties for overstaying in India when the circumstances leading to the overstay were beyond their control, observing...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "Courts Can Order Inventory Of Jewellery In Joint Bank Locker Amid Matrimonial Dispute Over Stridhan: Rajasthan High Court",
+      "summary": "The Rajasthan High Court held that courts can appoint a Commissioner to inventory jewellery in a joint bank locker during matrimonial disputes. The bench clarified that recording physical contents does not determine ownership, even if the woman claims the items as stridhan.",
+      "why": "It enables parties to preserve an objective record of locker contents without prejudging substantive ownership disputes.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/children-cant-be-penalised-for-visa-overstay-caused-by-parents-matrimonial-dispute-delhi-high-court-562994"
+          "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-allows-inventory-joint-bank-locker-matrimonial-dispute-563135"
         }
       ]
     },
     {
       "id": "n-2026-12-18-11",
-      "headline": "Delhi High Court Dismisses Red Bull's Plea Against FSSAI's 'Energy Drink' Notice; Says Maharashtra Courts More Appropriate Forum",
-      "summary": "The Delhi High Court has dismissed Red Bull India Private Limited's plea challenging a fresh show cause notice issued by the Food Safety and Standards Authority of India (FSSAI) over the use of the...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "A Person Can Seek Inclusion Of Their Name In Birth Register At Any Time; Imposing Time Limit Violates Article 14: Kerala High Court",
+      "summary": "The Kerala High Court ruled that a person can seek inclusion of their name in the Register of Births at any time without a deadline. Justice Bechu Kurian Thomas held that imposing a time limit on such an application violates Article 14 of the Constitution.",
+      "why": "It establishes that citizens cannot be arbitrarily denied birth register name additions based on elapsed time.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-dismisses-red-bulls-plea-against-fssais-energy-drink-notice-says-maharashtra-courts-more-appropriate-forum-562990"
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-birth-register-name-inclusion-timeline-563138"
         }
       ]
     },
     {
       "id": "n-2026-12-18-12",
-      "headline": "Pregnancy Doesn't By Itself Rule Out Wife's Possible Role In Abetment Of Husband's Suicide: MP High Court",
-      "summary": "The Madhya Pradesh High Court has dismissed a woman's criminal revision challenging the framing of charges against her for abetting her husband's suicide under Section 306, observing that her...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "Unrecorded Change In Partnership Firm's Constitution Not Automatically Invalid: Rajasthan High Court",
+      "summary": "The Rajasthan High Court held that a Registrar cannot reject a partnership firm's constitution change application merely because it was not previously recorded. The Court ruled that non-recording does not automatically invalidate a contractually effected change.",
+      "why": "It protects valid partnership agreements from being invalidated solely due to administrative recording delays by the Registrar.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-charges-framed-under-section-306-ipc-against-wife-intention-to-abet-husbands-suicide-cannot-be-ruled-out-over-her-pregnancy-563086"
+          "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-partnership-firm-reconstitution-rejected-change-not-recorded-563133"
         }
       ]
     }
   ],
+  "judgment": {
+    "title": "Pawan Khera Discharge Plea Case",
+    "court": "Supreme Court of India",
+    "date": "reported 2026-12-18",
+    "facts": "At a February 2023 press conference, Congress spokesperson Pawan Khera botched Prime Minister Narendra Modi's name while seeking a Joint Parliamentary Committee probe. He was deplaned at Delhi airport and held by Assam Police. After the Supreme Court clubbed and transferred FIRs from UP and Assam to Lucknow, Khera sought discharge in the criminal case registered against him.",
+    "issue": "Whether Pawan Khera was entitled to be discharged in the criminal case registered against him for botching Prime Minister Narendra Modi's name.",
+    "holding": "A bench of Justices PS Narasimha and Alok Aradhe affirmed the Allahabad High Court order refusing discharge, directing the trial court to take up the trial and decide the case within 8 months.",
+    "why": "It illustrates that criminal proceedings against public figures can be ordered to continue without discharge, with the Supreme Court setting expedited timelines for trial completion.",
+    "sources": [
+      {
+        "name": "Bar & Bench",
+        "url": "https://www.barandbench.com/news/litigation/supreme-court-refuses-to-close-trial-against-congress-leader-pawan-khera-for-bungling-pm-modis-name"
+      },
+      {
+        "name": "LiveLaw",
+        "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-discharge-congress-leader-pawan-khera-in-criminal-case-over-remarks-on-prime-minister-modi-563136"
+      }
+    ]
+  },
   "items": []
 }
