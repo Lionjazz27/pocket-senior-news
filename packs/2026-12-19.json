@@ -1,13 +1,26 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T13:27:49.964Z",
+  "updated": "2026-12-19T17:15:47.778Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-19-1",
+      "headline": "What Justifies The Supersession? On Collegium Picking Justice Ashwani Kumar Mishra For Supreme Court",
+      "summary": "On December 17, 2026, the Supreme Court Collegium announced the recommendation of Justice Ashwani Kumar Mishra to join the apex court. The selection supersedes 24 judges. The decision has drawn attention regarding the factors justifying this supersession.",
+      "why": "Judicial appointments and supersession criteria directly impact judicial seniority and the transparency of collegium decisions.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/articles/collegiums-supreme-court-appointment-choice-justice-ashwani-kumar-mishra-563407"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-19-2",
       "headline": "Transgender Amendment Act, 2026: Feminist Groups Move Supreme Court Challenging Removal Of Right To Self-Perceived Gender Identity",
-      "summary": "Feminist groups have moved the Supreme Court challenging provisions of the Transgender Persons Amendment Act, 2026. The petition challenges the replacement of self-perceived gender identity with biological sex.",
-      "why": "It tests the constitutional validity of statutory curbs on transgender rights and self-identification.",
+      "summary": "The Supreme Court issued notice on petitions challenging the Transgender Persons (Protection of Rights) Amendment Act, 2026. A bench led by CJI Surya Kant tagged the matter with pending pleas. The challenge concerns replacing self-perceived gender identity with biological sex.",
+      "why": "It tests whether statutory amendments replacing self-perceived gender identity with biological sex pass constitutional scrutiny.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +30,10 @@
       ]
     },
     {
-      "id": "n-2026-12-19-2",
+      "id": "n-2026-12-19-3",
       "headline": "Non-Disclosure Of Income By Husband Invites Adverse Inference In Maintenance Proceedings : Supreme Court",
-      "summary": "The Supreme Court reiterated that when a husband fails to disclose his income under Section 125 CrPC maintenance proceedings, courts may draw an adverse inference against him.",
-      "why": "It strengthens maintenance jurisprudence by penalizing non-disclosure of income by husbands.",
+      "summary": "The Supreme Court reiterated on December 17 that courts may draw an adverse inference if a husband hides his income in maintenance cases under Section 125 CrPC. A bench of Justice Vikram Nath and Justice Aparesh Kumar Singh estimated a teacher's salary using DA revisions.",
+      "why": "Litigators can urge courts to draw adverse inferences and reconstruct income from official indices when respondents suppress earnings.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +43,10 @@
       ]
     },
     {
-      "id": "n-2026-12-19-3",
+      "id": "n-2026-12-19-4",
       "headline": "Supreme Court Equally Divides Deceased Employee's Retirement Benefits Between Two Women Claiming To Be His Wife",
-      "summary": "The Supreme Court invoked Article 142 to equally divide a deceased employee's retirement benefits between two women claiming to be his wives, leaving marital status open.",
-      "why": "Demonstrates the use of Article 142 to resolve complex domestic and benefit distribution disputes.",
+      "summary": "On December 18, the Supreme Court directed equal division of a deceased employee's retirement benefits between two women claiming to be his spouses. A bench of Justices Dipankar Datta and Sheel Nagu invoked Article 142 while leaving their marital status open.",
+      "why": "Shows how the Supreme Court uses Article 142 powers to distribute retiral dues equitably without deciding substantive marital status.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -43,10 +56,10 @@
       ]
     },
     {
-      "id": "n-2026-12-19-4",
+      "id": "n-2026-12-19-5",
       "headline": "Delhi Riots Larger Conspiracy Case: Court Grants 4-Day Interim Bail To Umar Khalid To Visit Ailing Mother",
-      "summary": "A Delhi Court granted 4-day interim bail to Umar Khalid from December 22 to December 26 in the 2020 Delhi riots UAPA case, to visit his ailing mother.",
-      "why": "Highlights judicial discretion on interim bail grounds in high-profile UAPA prosecutions.",
+      "summary": "On December 19, a Delhi Court granted four days of interim bail to activist Umar Khalid in the 2020 Delhi riots larger conspiracy case. Additional Sessions Judge Sameer Bajpai permitted bail from December 22 to December 26 for his mother's heart surgery.",
+      "why": "Highlights the consideration of personal humanitarian grounds for interim bail in serious cases under UAPA and BNSS.",
       "category": "High Courts",
       "sources": [
         {
@@ -60,23 +73,62 @@
       ]
     },
     {
-      "id": "n-2026-12-19-5",
-      "headline": "Supreme Court Restrains CSI Administrator From Commencing Election Process For CSI Trust Till Madras HC Decides Appeal",
-      "summary": "The Supreme Court restrained the CSI administrator from starting the CSI Trust Association election process while an appeal is pending before the Madras High Court.",
-      "why": "Shows appellate oversight over single-judge administrative appointments and institutional elections.",
+      "id": "n-2026-12-19-6",
+      "headline": "CMRL-Exalogic Case: Former Minister's Associate Claims Coercion By ED In Recording Statement, Seeks Protection Before Kerala High Court",
+      "summary": "Shyjal K, an associate of former Minister P.A. Mohammed Riyas, told the Kerala High Court that Enforcement Directorate officials coerced him into affirming an inaccurate statement. He alleged prolonged detention and intimidation in the CMRL-Exalogic pay-off case.",
+      "why": "Illustrates witness protection claims against alleged investigative coercion and involuntary statements during PMLA inquiries.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-restrains-csi-administrator-from-commencing-election-process-for-csi-trust-till-madras-hc-decides-appeal-563349"
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-retracting-statement-allegedly-recorded-by-ed-cmrl-case-563408"
         }
       ]
     },
     {
-      "id": "n-2026-12-19-6",
+      "id": "n-2026-12-19-7",
+      "headline": "Bombay High Court restrains The Akasaa Group from using Akasa Air trademark",
+      "summary": "On December 16, the Bombay High Court granted an ad-interim injunction restraining The Akasaa Group from using the mark 'Akasaa'. Justice Kamal Khata held that the mark is phonetically identical and visually deceptive to SNV Aviation's Akasa Air trademark.",
+      "why": "Reaffirms that deceptive phonetic and visual similarity that causes public confusion warrants interim injunctive relief.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/bombay-high-court-restrains-the-akasaa-group-from-using-akasa-air-trademark"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-19-8",
+      "headline": "ED forced me to sign statement on PA Mohammad Riyas: Witness in CMRL-Exalogic case tells Kerala High Court",
+      "summary": "A witness in the CMRL-Exalogic case told the Kerala High Court that ED officers coerced him into signing a false statement about former Minister PA Mohammed Riyas. In an affidavit before Justice Murali Purushothaman, Shyjal K alleged threats of lock-up and arrest.",
+      "why": "Relevant for litigation challenging the voluntariness and credibility of witness statements recorded by investigative agencies.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/ed-forced-me-to-sign-statement-on-pa-mohammad-riyas-witness-in-cmrl-exalogic-case-tells-kerala-high-court"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-19-9",
+      "headline": "Deliberately Hitting Person With Vehicle Not Automatically Murder: J&K&L High Court Converts S.302 Conviction To Culpable Homicide",
+      "summary": "The Jammu & Kashmir and Ladakh High Court held that intentionally hitting someone with a vehicle does not automatically constitute murder. A Division Bench converted an accused's conviction from Section 302 RPC to Section 304 Part II RPC for lack of requisite murder intention.",
+      "why": "Clarifies that vehicular collisions require proof of specific intention or knowledge under murder provisions to sustain Section 302 convictions.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/deliberately-hitting-person-with-vehicle-not-automatically-murder-jkl-high-court-converts-302-rpc-conviction-to-culpable-homicide-563333"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-19-10",
       "headline": "Calcutta High Court Discharges Two From SC/ST Act Case Over Alleged Use Of 'Junglee Holchu' Slur Against Tribal Doctor",
-      "summary": "The Calcutta High Court discharged two persons from an SC/ST Act case, ruling that the slur 'Junglee Holchu' does not attract the Act as 'Holchu' is not a notified tribe in the Andaman and Nicobar Islands.",
-      "why": "Clarifies the strict statutory thresholds required to invoke offences under the SC/ST Act.",
+      "summary": "The Calcutta High Court discharged two persons under the SC/ST Act for allegedly calling a tribal doctor 'Junglee Holchu'. Justice Krishna Rao ruled that 'Holchu' is not a notified Scheduled Tribe community in the Andaman and Nicobar Islands, failing statutory ingredients.",
+      "why": "Confirms that an insult must target a specifically notified community to attract penal provisions under the SC/ST Act.",
       "category": "High Courts",
       "sources": [
         {
@@ -86,10 +138,10 @@
       ]
     },
     {
-      "id": "n-2026-12-19-7",
+      "id": "n-2026-12-19-11",
       "headline": "UP Assistant Professor Recruitment 2026",
-      "summary": "The Allahabad High Court expects UPESSC to apply merit-based migration for reserved-category candidates during the Assistant Professor Recruitment 2026 results.",
-      "why": "Reaffirms the application of judicial precedents on reserved category migration in public recruitment.",
+      "summary": "The Allahabad High Court stated it expects the UP Education Service Selection Commission to follow established law on merit-based migration of reserved candidates. The observation came regarding the written exam results for the Assistant Professor Recruitment 2026.",
+      "why": "Reinforces the procedural mandate for recruiting bodies to migrate meritorious reserved-category candidates to unreserved vacancies.",
       "category": "High Courts",
       "sources": [
         {
@@ -99,10 +151,10 @@
       ]
     },
     {
-      "id": "n-2026-12-19-8",
+      "id": "n-2026-12-19-12",
       "headline": "LiveLaw Gujarat High Court Monthly Digest: November 2026",
-      "summary": "LiveLaw published the Gujarat High Court Monthly Digest for November 2026, indexing judgments ranging from criminal to civil matters.",
-      "why": "Provides practitioners with a structured monthly compilation of judicial precedents from the Gujarat HC.",
+      "summary": "LiveLaw released its monthly digest of Gujarat High Court judgments for November 2026. The digest compiles citations spanning 2026 LiveLaw (Guj) 302 to 326, indexing various criminal and civil decisions rendered by the High Court.",
+      "why": "Serves as a jurisdictional reference and case-law index for advocates practicing before or researching the Gujarat High Court.",
       "category": "High Courts",
       "sources": [
         {
@@ -110,72 +162,16 @@
           "url": "https://www.livelaw.in/high-court/gujarat-high-court/livelaw-gujarat-high-court-monthly-digest-563294"
         }
       ]
-    },
-    {
-      "id": "n-2026-12-19-9",
-      "headline": "Right To Shelter Does Not Confer Right To Occupy Public Land: Calcutta High Court Upholds Eviction Of 500 Families From Railway Land",
-      "summary": "The Calcutta High Court upheld an Eastern Railway eviction notice, ruling that the right to shelter does not give citizens the right to occupy public railway land without authority.",
-      "why": "Balances welfare rights against statutory powers to remove unauthorized encroachments on public land.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/calcutta-high-court/decades-of-residence-on-railway-land-cannot-justify-unauthorised-occupation-calcutta-high-court-dismisses-residents-plea-563346"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-19-10",
-      "headline": "Unmarried Daughter Can't Be Denied Family Pension Due To Objections From Siblings: Tripura High Court",
-      "summary": "The Tripura High Court held that an unmarried daughter entitled to family pension cannot be denied the benefit due to objections raised by her married siblings.",
-      "why": "Protects statutory family pension entitlements of dependent unmarried daughters from collateral sibling disputes.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/tripura-high-court/unmarried-daughter-cant-be-denied-family-pension-due-to-objections-from-siblings-tripura-high-court-563353"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-19-11",
-      "headline": "Calcutta High Court Awards Compensation To Family Of Man Who Fell From Moving Train; Cites Mother's Eyewitness Testimony",
-      "summary": "The Calcutta High Court awarded Rs 8 lakh compensation for a train accident death, holding that non-recovery of a ticket cannot defeat an untoward incident claim supported by eyewitness testimony.",
-      "why": "Eases evidentiary burdens for victims' families seeking statutory compensation from railways.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-awards-compensation-to-family-of-man-who-fell-from-moving-train-cites-mothers-eyewitness-testimony-563336"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-19-12",
-      "headline": "Centre targeting Opposition leaders to divert attention from pressing issues: A.P. Congress",
-      "summary": "Rouse Avenue Court’s order directing registration of an FIR against Sonia Gandhi is an act of political vendetta, alleges party leader Kolanukonda Shivaji",
-      "why": "Governance decisions often end up challenged in court.",
-      "category": "Politics",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/centre-targeting-opposition-leaders-to-divert-attention-from-pressing-issues-ap-congress/article71835071.ece"
-        },
-        {
-          "name": "Indian Express",
-          "url": "https://indianexpress.com/article/india/sonia-gandhi-fir-congress-political-vendetta-11012952/"
-        }
-      ]
     }
   ],
   "judgment": {
-    "title": "Umar Khalid v. State",
-    "court": "Delhi Court (Karkardooma Courts)",
+    "title": "Delhi Riots Larger Conspiracy Case (FIR 59 of 2020)",
+    "court": "Additional Sessions Judge Sameer Bajpai, Karkardooma…",
     "date": "2026-12-19",
-    "facts": "Umar Khalid, an accused in the 2020 North-East Delhi riots larger conspiracy case under the UAPA and IPC, sought 14 days of interim bail to visit his mother who was scheduled to undergo heart surgery.",
-    "issue": "Whether interim bail should be granted to the accused on the ground of a family medical emergency under Section 483 BNSS and Section 439 CrPC.",
-    "holding": "The court granted 4-day interim bail from December 22 to December 26, directing him to surrender on December 26, rejecting the 14-day prayer as other relatives were available.",
-    "why": "Illustrates how trial courts balance humanitarian grounds against state opposition when adjudicating interim bail in UAPA cases.",
+    "facts": "Umar Khalid, an accused in the 2020 North-East Delhi riots conspiracy case (FIR 59/2020) under IPC and UAPA, sought 14-day interim bail under Section 483 BNSS and Section 439 CrPC for his mother's heart surgery. The Delhi Police opposed the plea, arguing the surgery did not warrant two weeks of release and other relatives could care for his mother.",
+    "issue": "Whether the accused is entitled to interim bail on the ground of his mother's heart surgery in a case registered under the IPC and UAPA.",
+    "holding": "Additional Sessions Judge Sameer Bajpai granted Umar Khalid 4-day interim bail from December 22 to December 26, ordering him to surrender on December 26.",
+    "why": "Demonstrates the scope and limits of interim bail granted on compassionate medical grounds during ongoing prosecution under anti-terror legislation.",
     "sources": [
       {
         "name": "LiveLaw",
