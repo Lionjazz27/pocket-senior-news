@@ -1,104 +1,86 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-18T21:17:56.106Z",
+  "updated": "2026-12-19T06:40:30.780Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-19-1",
-      "headline": "Supreme Court Daily Round-Up : December 18, 2026",
-      "summary": "On December 18, 2026, the Supreme Court struck down a 2009 law excluding State-Advised Cane Price from levy sugar price fixation under the Essential Commodities Act. It also refused to discharge Congress leader Pawan Khera and upheld an ex-parte survey order in the Sambhal mosque dispute.",
-      "why": "It outlines key Supreme Court actions on commodity price regulation, criminal proceedings against a political figure, and religious site survey disputes.",
+      "headline": "KM Nataraj poised to be first serving Central government law officer appointed as Supreme Court judge in 27 years",
+      "summary": "The Supreme Court Collegium, headed by CJI Surya Kant, has recommended ASG KM Nataraj for appointment as a Supreme Court judge. If appointed, he will be the first serving Union law officer elevated in nearly 28 years and the third ever.",
+      "why": "It highlights a rare direct elevation of a sitting government law officer to the Supreme Court bench.",
       "category": "Supreme Court",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-18-2026-563305"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/km-nataraj-poised-to-be-first-serving-central-government-law-officer-appointed-as-supreme-court-judge-in-27-years"
         }
       ]
     },
     {
       "id": "n-2026-12-19-2",
-      "headline": "After Mix-Up Of Murder Case Records, Supreme Court Directs MP DGP To Put Checks Against Probe Lapses",
-      "summary": "The Supreme Court directed the Madhya Pradesh DGP on Friday to file an affidavit within two weeks outlining checks on police lapses. This came after medical records from another case were mistakenly attached to a murder chargesheet, which the bench called 'incompetence from top to bottom'.",
-      "why": "It shows the Supreme Court enforcing supervisory accountability on senior police leadership when gross investigative lapses occur in criminal prosecutions.",
+      "headline": "Supreme Court quashes abrupt rollback of safeguards for sugar mills, retrospective changes to sugar pricing law",
+      "summary": "The Supreme Court struck down a 2010 Central amendment to the Sugarcane (Control) Order, 1966. The amendment had shifted the burden of higher sugarcane prices from States to sugar mills. The bench held it lacked cogent justification and violated Article 14.",
+      "why": "It sets a precedent that regulatory changes driven by political pressure without economic justification violate Article 14.",
       "category": "Supreme Court",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/after-mix-up-of-murder-case-records-supreme-court-directs-mp-dgp-to-put-checks-against-probe-lapses-563303"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/supreme-court-quashes-abrupt-rollback-of-safeguards-for-sugar-mills-retrospective-changes-to-sugar-pricing-law"
         }
       ]
     },
     {
       "id": "n-2026-12-19-3",
-      "headline": "Sambhal Mosque Dispute : Supreme Court Upholds Ex-Parte Survey Order, Asks Trial Court To Hear Objections To Commissioner's Report",
-      "summary": "On Friday, the Supreme Court upheld a trial court's ex-parte order appointing an Advocate Commissioner to inspect the Sambhal Shahi Jama Masjid. The Court ruled that under Order XXVI Rule 9 CPC, an Advocate Commissioner may be appointed ex-parte if urgency or alteration of subject matter exists.",
-      "why": "It confirms that civil courts can appoint local commissioners under Order XXVI Rule 9 CPC without prior notice in urgent situations.",
+      "headline": "S. 125 CrPC",
+      "summary": "The Supreme Court held that a woman cannot claim maintenance under Section 125 CrPC as a 'wife' solely based on a relationship when both parties had subsisting marriages. Justices BV Nagarathna and R. Mahadevan ruled this extended interpretation cannot apply mechanically.",
+      "why": "It clarifies the legal limits of who qualifies as a 'wife' for maintenance under Section 125 CrPC.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/sambhal-mosque-dispute-supreme-court-asks-trial-court-to-hear-objections-to-commissioners-report-decide-plaint-rejection-plea-563137"
+          "url": "https://www.livelaw.in/supreme-court/s-125-crpc-married-woman-in-relationship-with-married-man-not-entitled-to-maintenance-as-wife-supreme-court-563337"
         }
       ]
     },
     {
       "id": "n-2026-12-19-4",
-      "headline": "Supreme Court Refuses To Discharge Congress Leader Pawan Khera In Criminal Case Over Remarks On Prime Minister Modi",
-      "summary": "A Supreme Court bench of Justice PS Narasimha and Justice Alok Aradhe dismissed Congress leader Pawan Khera's plea seeking discharge over remarks against PM Narendra Modi. Affirming the High Court order, the Supreme Court directed the trial court to conclude the trial within eight months.",
-      "why": "It establishes that trial proceedings will continue under a strict eight-month timeline after challenges to discharge and charge framing failed.",
-      "category": "Supreme Court",
+      "headline": "Delhi High Court upholds ban on carrying e-cigarettes on flights",
+      "summary": "The Delhi High Court upheld the prohibition on carrying e-cigarettes and electronic nicotine delivery systems at airports and on flights. Justice Swarana Kanta Sharma ruled there is no fundamental right to carry such devices during air travel.",
+      "why": "It confirms that air travel restrictions on e-cigarettes are proportionate safety measures under Indian law.",
+      "category": "High Courts",
       "sources": [
         {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/delhi-high-court-upholds-ban-on-carrying-e-cigarettes-on-flights"
+        },
+        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-discharge-congress-leader-pawan-khera-in-criminal-case-over-remarks-on-prime-minister-modi-563136"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/no-fundamental-right-to-carry-or-use-e-cigarettes-at-airports-or-on-flights-delhi-high-court-563313"
         }
       ]
     },
     {
       "id": "n-2026-12-19-5",
-      "headline": "Toll Cannot Be Levied If Highway Is Incomplete Or Poorly Maintained : Supreme Court",
-      "summary": "The Supreme Court ruled on Friday, December 18, that highway tolls under Section 7 of the National Highways Act cannot be levied at the full rate if the road is incomplete, unusable, or poorly maintained. The Court observed that toll is a fee charged in consideration of travel-fit roads.",
-      "why": "It establishes that full toll fees cannot be extracted under Section 7 of the National Highways Act when highway infrastructure is incomplete or substandard.",
-      "category": "Supreme Court",
+      "headline": "National Herald case: Delhi court orders Subramanian Swamy to appear before it; says no more adjournments",
+      "summary": "A Delhi court directed BJP leader Subramanian Swamy to appear on January 13, 2027, for cross-examination in the National Herald case. The court stated that no more adjournments will be granted as the trial resumes after a five-year stay.",
+      "why": "It marks the resumption of trial proceedings against political leaders in the long-pending National Herald case.",
+      "category": "High Courts",
       "sources": [
         {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/national-herald-case-delhi-court-orders-subramanian-swamy-to-appear-before-it-says-no-more-adjournments"
+        },
+        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/toll-cannot-be-levied-if-highway-is-incomplete-or-poorly-maintained-supreme-court-563214"
+          "url": "https://www.livelaw.in/news-updates/national-herald-case-delhi-court-directs-subramanian-swamy-to-appear-physically-for-cross-examination-on-january-13-563329"
         }
       ]
     },
     {
       "id": "n-2026-12-19-6",
-      "headline": "Punjab DA Dues",
-      "summary": "On Friday, December 18, the Supreme Court directed the Punjab Government to submit a detailed affidavit explaining its plan to clear Dearness Allowance (DA) arrears for employees and pensioners. The bench noted that the State's earlier affidavit failed to specifically address the outstanding DA dues.",
-      "why": "It highlights judicial scrutiny over a state government's delay in clearing specific Dearness Allowance dues owed to public employees and pensioners.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/punjab-da-dues-supreme-court-seeks-specific-timeline-for-clearing-arrears-asks-state-to-file-fresh-affidavit-563190"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-19-7",
-      "headline": "Grounds Of Arrest Given 15 Minutes Before Remand Hearing: P&H High Court Declares Arrest Illegal, Applies Supreme Court's 'Two-Hour' Rule",
-      "summary": "The Punjab and Haryana High Court declared a man's arrest illegal and quashed his police remand in a 2008 land-fraud case. The court found written grounds of arrest were handed over just 15 minutes prior to the remand hearing, violating the Supreme Court's mandatory two-hour advance rule.",
-      "why": "It enforces the mandatory procedural requirement that written grounds of arrest must be supplied at least two hours before a remand hearing.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-declares-arrest-illegal-applies-supreme-courts-two-hour-rule-563288"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-19-8",
       "headline": "Punjab DA Case",
-      "summary": "On Friday, December 18, the Supreme Court stayed contempt proceedings initiated by the Punjab and Haryana High Court against Punjab officials regarding Dearness Allowance arrears. The Supreme Court had previously stayed proceedings on November 5 and directed that no connected proceedings should continue.",
-      "why": "It underscores the Supreme Court's authority to enforce its stay orders when a High Court continues contempt proceedings in the same dispute.",
+      "summary": "The Supreme Court stayed contempt proceedings initiated by the Punjab and Haryana High Court against State officials over unpaid Dearness Allowance arrears. Justices BV Nagarathna and R. Mahadevan expressed strong disapproval because the High Court proceeded despite an earlier stay.",
+      "why": "It reinforces judicial discipline and the binding effect of Supreme Court stay orders on High Courts.",
       "category": "High Courts",
       "sources": [
         {
@@ -108,70 +90,96 @@
       ]
     },
     {
-      "id": "n-2026-12-19-9",
-      "headline": "'How Can Clerks Have Quota In Prosecutors' Appointment?' : Supreme Court Upholds MP HC Order Striking Down 10% Promotion Quota",
-      "summary": "The Supreme Court dismissed an SLP on Friday, upholding a Madhya Pradesh High Court judgment that struck down a 10% promotion quota for clerical staff to become Assistant District Public Prosecutors. The petitioner argued the quota had existed for 24 years, but the Court refused to interfere.",
-      "why": "It affirms the invalidation of clerical promotion quotas for appointments to public prosecutor posts.",
+      "id": "n-2026-12-19-7",
+      "headline": "Supreme Court Restrains CSI Administrator From Commencing Election Process For CSI Trust Till Madras HC Decides Appeal",
+      "summary": "The Supreme Court restrained CSI administrator Justice P. Jyothimani from starting elections for CSI Trust Association office bearer posts. Justices Joymalya Bagchi and Alok Aradhe directed that current office bearers continue while an appeal is pending before the Madras High Court.",
+      "why": "It halts administrative elections while an appeal against the appointment of the administrator is pending.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/how-can-clerks-have-quota-in-prosecutors-appointment-supreme-court-upholds-mp-hc-order-striking-down-10-promotion-quota-563300"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-restrains-csi-administrator-from-commencing-election-process-for-csi-trust-till-madras-hc-decides-appeal-563349"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-19-8",
+      "headline": "Telangana High Court Declines Admission In PG Medical Course To Candidate Who Failed To Register, Says No Wild Card Entry In Ongoing Process",
+      "summary": "The Telangana High Court dismissed an MBBS graduate's plea for PG medical admission under the Management Quota after the first round concluded. The court held that the candidate could not seek a 'wild card entry' into an ongoing process after failing to register initially.",
+      "why": "It establishes that candidates failing to register at the start cannot disrupt ongoing medical admission rounds.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-refuses-wild-card-entry-pg-medical-counselling-candidate-563285"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-19-9",
+      "headline": "LiveLaw Andhra Pradesh High Court Monthly Digest: November 2026",
+      "summary": "LiveLaw released its Andhra Pradesh High Court monthly digest for November 2026. The digest compiles citations and nominal indexes of various cases decided by the High Court during that period.",
+      "why": "It provides a consolidated index of monthly rulings from the Andhra Pradesh High Court for legal research.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/andhra-pradesh-high-court-monthly-digest-november2026-563289"
         }
       ]
     },
     {
       "id": "n-2026-12-19-10",
-      "headline": "Kerala High Court Grants Regular Bail To Dr. Johnson K Varghese In Rape Case",
-      "summary": "On Friday, December 18, the Kerala High Court granted regular bail to Dr. Johnson K. Varghese in a rape case. The court had previously granted him interim bail upon noting he was arrested while his anticipatory bail application was pending, a day after the court indicated interim protection.",
-      "why": "It demonstrates the grant of regular bail following an arrest executed during the pendency of anticipatory bail proceedings.",
+      "headline": "Spouse Can Withdraw Consent To Mutual Divorce Despite Earlier Mediation Settlement: Delhi High Court",
+      "summary": "The Delhi High Court held that a spouse can withdraw consent for mutual divorce despite an earlier mediation settlement or undertaking. The Division Bench observed that consent under Section 13B of the Hindu Marriage Act must continue until the final decree is passed.",
+      "why": "It protects a party's statutory right to reconsider consent in mutual divorce petitions until decree passage.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-doctor-johnson-varghese-bail-rape-case-563286"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/spouse-can-withdraw-consent-to-mutual-divorce-despite-earlier-mediation-settlement-delhi-high-court-563315"
         }
       ]
     },
     {
       "id": "n-2026-12-19-11",
-      "headline": "Karnataka High Court Issues Notice On Publisher's Plea Challenging Govt Order Directing Seizure Of 'Basava Mantapa' Book",
-      "summary": "The Karnataka High Court issued notice to the state government on a petition by Vishwavani Pustaka challenging a November 22 order. The impugned order, issued under Section 98(1) BNSS, directed the forfeiture and seizure of the book 'Basava Mantapa' for allegedly derogatory references to Basavanna.",
-      "why": "It tests the state's power under Section 98(1) of the BNSS to forfeit and seize published books alleged to contain derogatory content.",
+      "headline": "'Voice Is Personal To A Singer': Bombay High Court Restrains AI Exploitation Of Shreya Ghoshal's Voice, Protects Her Rights",
+      "summary": "The Bombay High Court restrained the unauthorised AI-based exploitation of singer Shreya Ghoshal's name, voice, images, and likeness. Justice Kamal Khata held that a singer's voice is as personal as their face or body and cannot be appropriated without permission.",
+      "why": "It provides judicial protection against unauthorized AI replication and commercial use of a performer's voice.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-issued-notice-plea-filed-publisher-objectionable-book-basava-mantapa-563281"
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-restrains-ai-exploitation-singer-shreya-ghoshal-voice-563345"
         }
       ]
     },
     {
       "id": "n-2026-12-19-12",
-      "headline": "Reasons For Delay In Cane Price Payment Can't Be Ignored While Reducing Reserved Area: Allahabad High Court",
-      "summary": "The Allahabad High Court held that the Cane Commissioner, while fixing a sugar factory's reserved area under the U.P. Sugarcane Act, 1953, cannot ignore explanations for past cane price payment defaults. While past defaults may be considered, an absolute disregard of default circumstances is impermissible.",
-      "why": "It requires regulatory authorities under the U.P. Sugarcane Act to consider a factory's explanations before penalizing it with reduced reserved areas.",
+      "headline": "Length Of Service And Continued Discharge Of Duties Can't Cure Fundamental Illegality In Selection: Allahabad High Court",
+      "summary": "The Allahabad High Court held that length of service and continued discharge of duties cannot cure a fundamental illegality in a selection process. The court refused to protect the appointments of Principals and Headmasters where public recruitment rules were breached.",
+      "why": "It affirms that equitable considerations cannot override constitutional mandates in public recruitment.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-default-cane-price-payment-ignored-reducing-reserved-area-563249"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-length-service-continued-discharge-duties-cure-fundamental-illegality-selection-563284"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Supreme Court Directs MP DGP to Check Probe Lapses in Murder Case",
+    "title": "Bajaj Hindusthan Limited & Anr v Union of India & Ors",
     "court": "Supreme Court",
     "date": "reported 2026-12-19",
-    "facts": "In a bail plea arising from a murder case, medical evidence attached to the chargesheet did not belong to the complainant but was a medical record from an entirely different case. This discrepancy went undetected by the police despite the injured informant repeatedly disputing the incorrect medico-legal report before the trial court.",
-    "issue": "Whether senior police officials failed in their supervisory duty to detect critical investigation errors, and what measures must be instituted to prevent such investigative collapses.",
-    "holding": "The Supreme Court found a serious failure of supervision and incompetence. It directed MP DGP Kailash Makwana to file a detailed affidavit within two weeks outlining proposed measures to ensure lapses in police investigations are detected by senior officers.",
-    "why": "It emphasizes that senior police officers have a legal duty to supervise investigations and detect investigative errors rather than allowing flawed chargesheets to collapse prosecutions.",
+    "facts": "The Central government enacted a 2010 amendment withdrawing Clause 3-B from the Sugarcane (Control) Order, 1966. This provision had previously protected sugar mills from bearing additional financial costs when States set sugarcane prices higher than Central rates. The amendment shifted this burden onto the sugar mills following intense political pressure and widespread farmers' protests.",
+    "issue": "Whether the Central government's abrupt withdrawal of safeguards protecting sugar mills from bearing additional sugarcane costs was justified and constitutionally valid under Article 14.",
+    "holding": "The Supreme Court struck down the 2010 amendment under Article 14. It held that the abrupt rollback of Clause 3-B lacked any cogent economic justification and was driven by political pressure, failing the requirements of stability, predictability, and legal certainty.",
+    "why": "The judgment establishes that the government cannot arbitrarily shift financial burdens to private industry without an objective economic rationale, even when facing political pressure or public protests.",
     "sources": [
       {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/top-stories/after-mix-up-of-murder-case-records-supreme-court-directs-mp-dgp-to-put-checks-against-probe-lapses-563303"
+        "name": "Bar & Bench",
+        "url": "https://www.barandbench.com/news/litigation/supreme-court-quashes-abrupt-rollback-of-safeguards-for-sugar-mills-retrospective-changes-to-sugar-pricing-law"
       }
     ]
   },
