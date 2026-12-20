@@ -1,13 +1,26 @@
 {
   "date": "2026-12-20",
-  "updated": "2026-12-19T20:27:32.316Z",
-  "generator": "ai",
+  "updated": "2026-12-20T06:47:21.424Z",
+  "generator": "rules",
   "brief": [
     {
       "id": "n-2026-12-20-1",
+      "headline": "IBC",
+      "summary": "The Supreme Court has held that a company whose management has changed under an approved resolution plan cannot shift its registered office from one State to another while an appeal challenging the...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/ibc-company-cannot-relocate-registered-office-while-appeal-against-resolution-plan-is-pending-supreme-court-563411"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-20-2",
       "headline": "What Justifies The Supersession? On Collegium Picking Justice Ashwani Kumar Mishra For Supreme Court",
-      "summary": "On December 17, 2026, the Supreme Court Collegium announced Justice Ashwani Kumar Mishra's name for the Supreme Court. The selection involves superseding twenty-four judges, prompting calls for transparency regarding his merits.",
-      "why": "It highlights transparency in judicial appointments and the controversial supersession of senior judges in the apex court.",
+      "summary": "The stakeholders are entitled to know what are the overwhelming factors which necessitate the supersession of 24 judges.",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +30,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-2",
+      "id": "n-2026-12-20-3",
       "headline": "Transgender Amendment Act, 2026: Feminist Groups Move Supreme Court Challenging Removal Of Right To Self-Perceived Gender Identity",
-      "summary": "The Supreme Court issued notice on a petition challenging the Transgender Persons Amendment Act, 2026. The petition contests provisions replacing self-perceived gender identity with biological sex, heard by a bench including CJI Surya Kant.",
-      "why": "It tests the constitutional validity of legislative changes affecting transgender rights and legal identity recognition.",
+      "summary": "The Supreme Court recently issued notice on a petition challenging the constitutional validity of several provisions of the Transgender Persons (Protection of Rights) Amendment Act, 2026 over the...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +43,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-3",
+      "id": "n-2026-12-20-4",
       "headline": "Non-Disclosure Of Income By Husband Invites Adverse Inference In Maintenance Proceedings : Supreme Court",
-      "summary": "On December 17, 2026, the Supreme Court reiterated that a husband's non-disclosure of income in maintenance proceedings under the CrPC (now BNSS) invites an adverse inference. The bench enhanced maintenance based on DA revisions.",
-      "why": "It reinforces evidentiary standards and judicial discretion in assessing maintenance claims when parties conceal financial data.",
+      "summary": "The Supreme Court on Thursday (December 17) has reiterated that where a husband does not disclose his income in maintenance proceedings under Section 125 of the Code of Criminal Procedure, 1973 (CrPC,...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -43,36 +56,23 @@
       ]
     },
     {
-      "id": "n-2026-12-20-4",
-      "headline": "Supreme Court Equally Divides Deceased Employee's Retirement Benefits Between Two Women Claiming To Be His Wife",
-      "summary": "On December 18, 2026, the Supreme Court invoked Article 142 to equally divide a deceased employee's retirement benefits between two women claiming to be his wives. Sri Venkateshwara University was directed to pay the shares with interest.",
-      "why": "It demonstrates the court's equitable powers to resolve domestic benefit disputes without finalising complex marital statuses.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/supreme-court/supreme-court-equally-divides-deceased-employees-retirement-benefits-between-two-women-claiming-to-be-his-wife-563361"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-20-5",
-      "headline": "Supreme Court Restrains CSI Administrator From Commencing Election Process For CSI Trust Till Madras HC Decides Appeal",
-      "summary": "The Supreme Court restrained the CSI administrator from conducting elections for the CSI Trust Association. The interim order was passed pending a Madras High Court Division Bench appeal against a Single Judge order.",
-      "why": "It clarifies appellate oversight and interim protection measures concerning administrative takeovers of religious and public trusts.",
+      "headline": "LiveLaw Delhi High Court Monthly Digest: November 2026 [Citations 1055 - 1157]",
+      "summary": "Citations 2026 LiveLaw (Del) 1055 to 2026 LiveLaw (Del) 1157NOMINAL INDEXGURMUKH DASS KOHLI v. GOVERNMENT OF NATIONAL CAPITAL TERRITORY OF DELHI AND ORS 2026 LiveLaw (Del) 1055Angomcha Bimol Akoijam...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-restrains-csi-administrator-from-commencing-election-process-for-csi-trust-till-madras-hc-decides-appeal-563349"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/livelaw-delhi-high-court-monthly-digest-november-2026-citations-1055-1157-563293"
         }
       ]
     },
     {
       "id": "n-2026-12-20-6",
       "headline": "CMRL-Exalogic Case: Former Minister's Associate Claims Coercion By ED In Recording Statement, Seeks Protection Before Kerala High Court",
-      "summary": "An associate of former Minister P.A. Mohammed Riyas told the Kerala High Court that ED officials subjected him to prolonged detention and coercion to sign a statement in the CMRL-Exalogic pay-off case.",
-      "why": "It raises serious procedural challenges regarding alleged investigative misconduct and coerced witness statements by enforcement agencies.",
+      "summary": "Former Minister P.A. Mohammed Riyas's associate Shyjal K, summoned by the ED in the PMLA case relating to CMRL-Exalogic pay off case, told the Kerala High Court that ED officials subjected him to...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -83,22 +83,22 @@
     },
     {
       "id": "n-2026-12-20-7",
-      "headline": "ED forced me to sign statement on PA Mohammad Riyas: Witness in CMRL-Exalogic case tells Kerala High Court",
-      "summary": "A witness in the CMRL-Exalogic case filed an affidavit before the Kerala High Court alleging ED officers threatened him with lock-up to force a false signature on a statement implicating former Minister PA Mohammed Riyas.",
-      "why": "It highlights legal challenges against alleged coercive tactics used by investigative agencies during witness depositions.",
+      "headline": "Bombay High Court restrains The Akasaa Group from using Akasa Air trademark",
+      "summary": "The Bombay High Court on December 16 granted an ad-interim injunction in favour of SNV Aviation Private Limited, the operator of Akasa Air airlines, in a trademark infringement case against travel brand The Akasaa Group ",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/ed-forced-me-to-sign-statement-on-pa-mohammad-riyas-witness-in-cmrl-exalogic-case-tells-kerala-high-court"
+          "url": "https://www.barandbench.com/news/bombay-high-court-restrains-the-akasaa-group-from-using-akasa-air-trademark"
         }
       ]
     },
     {
       "id": "n-2026-12-20-8",
       "headline": "Deliberately Hitting Person With Vehicle Not Automatically Murder: J&K&L High Court Converts S.302 Conviction To Culpable Homicide",
-      "summary": "The J&K&L High Court held that deliberately hitting a person with a vehicle does not automatically constitute murder under Section 300 RPC. The court converted a murder conviction to culpable homicide not amounting to murder.",
-      "why": "It refines the legal test for distinguishing between murder and culpable homicide based on intent in motor vehicle incidents.",
+      "summary": "The Jammu & Kashmir and Ladakh High Court has held that deliberately hitting a person with a vehicle, even where the act is motivated by an existing dispute, does not automatically constitute murder...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -110,8 +110,8 @@
     {
       "id": "n-2026-12-20-9",
       "headline": "Calcutta High Court Discharges Two From SC/ST Act Case Over Alleged Use Of 'Junglee Holchu' Slur Against Tribal Doctor",
-      "summary": "The Calcutta High Court discharged two persons from an SC/ST Act case, ruling that calling a tribal doctor 'Junglee Holchu' was not an offence since 'Holchu' is not a notified tribe in the Andaman and Nicobar Islands.",
-      "why": "It clarifies the strict statutory thresholds and community notification requirements necessary to establish offences under the SC/ST Act.",
+      "summary": "The Calcutta High Court has discharged two persons from offences under the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989, observing that allegedly calling a Scheduled...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -123,8 +123,8 @@
     {
       "id": "n-2026-12-20-10",
       "headline": "UP Assistant Professor Recruitment 2026",
-      "summary": "The Allahabad High Court expected the UPESSC to apply merit-based migration of reserved-category candidates to unreserved vacancies for the Assistant Professor Recruitment 2026 based on established judicial precedents.",
-      "why": "It guides recruitment bodies on correctly applying reservation policies and merit-based migration during public employment selections.",
+      "summary": "UPESSC could not give a categorical reply on whether meritorious reserved candidates would be migrated to unreserved vacancies.",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -135,22 +135,9 @@
     },
     {
       "id": "n-2026-12-20-11",
-      "headline": "LiveLaw Gujarat High Court Monthly Digest: November 2026",
-      "summary": "LiveLaw published its Gujarat High Court Monthly Digest for November 2026, listing various judgments and nominal indices from citations 2026 LiveLaw (Guj) 302 to 326.",
-      "why": "It offers litigators a structured monthly index of relevant jurisdictional case law and citations from the Gujarat High Court.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/gujarat-high-court/livelaw-gujarat-high-court-monthly-digest-563294"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-20-12",
       "headline": "Right To Shelter Does Not Confer Right To Occupy Public Land: Calcutta High Court Upholds Eviction Of 500 Families From Railway Land",
-      "summary": "The Calcutta High Court upheld an Eastern Railway eviction notice against 500 families in Howrah, ruling that prolonged occupation of railway land creates no legal right. The court granted a one-week protection period for appeal.",
-      "why": "It balances the constitutional right to shelter against statutory powers of authorities to remove unauthorized occupants from public land.",
+      "summary": "The Calcutta High Court has upheld an eviction notice issued by the Eastern Railway against residents of Sukanta Pally in Howrah, holding that prolonged occupation of railway land does not confer any...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -158,22 +145,20 @@
           "url": "https://www.livelaw.in/high-court/calcutta-high-court/decades-of-residence-on-railway-land-cannot-justify-unauthorised-occupation-calcutta-high-court-dismisses-residents-plea-563346"
         }
       ]
+    },
+    {
+      "id": "n-2026-12-20-12",
+      "headline": "Unmarried Daughter Can't Be Denied Family Pension Due To Objections From Siblings: Tripura High Court",
+      "summary": "The Tripura High Court has held that an unmarried daughter entitled to family pension cannot be denied the benefit merely because her married siblings have objected to its release.Justice Biswajit...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/tripura-high-court/unmarried-daughter-cant-be-denied-family-pension-due-to-objections-from-siblings-tripura-high-court-563353"
+        }
+      ]
     }
   ],
-  "judgment": {
-    "title": "Calcutta High Court Eviction Case (Sukanta Pally Residents v. Eastern Railway)",
-    "court": "Calcutta High Court",
-    "date": "reported 2026-12-20",
-    "facts": "Residents of Sukanta Pally (Sukanta Colony) in Howrah challenged an eviction notice issued on November 30, 2026, by Eastern Railway under Section 147(2) of the Railways Act, 1989. About 500 families had resided there for decades, relying on Aadhaar cards, voter IDs, electricity bills, and a 1996 State Government memorandum.",
-    "issue": "Whether prolonged occupation of public railway land confers a legal right to continue possession, and whether railway authorities can evict unauthorized occupants without prior notice or proceedings under the Public Premises Act, 1971?",
-    "holding": "The Court held that prolonged occupation of railway land does not confer a legal right to continue in possession without lawful authority. Railway authorities are empowered under Section 147(2) of the Railways Act to remove unauthorised occupants without necessarily initiating Public Premises Act proceedings or issuing prior notice. The court dismissed the petition but granted one week's protection to appeal.",
-    "why": "It clarifies the limits of the right to shelter over public property and affirms statutory eviction powers of railway authorities.",
-    "sources": [
-      {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/calcutta-high-court/decades-of-residence-on-railway-land-cannot-justify-unauthorised-occupation-calcutta-high-court-dismisses-residents-plea-563346"
-      }
-    ]
-  },
   "items": []
 }
