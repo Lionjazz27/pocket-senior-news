@@ -1,13 +1,13 @@
 {
   "date": "2026-12-20",
-  "updated": "2026-12-20T13:37:12.184Z",
-  "generator": "ai",
+  "updated": "2026-12-20T17:29:29.681Z",
+  "generator": "rules",
   "brief": [
     {
       "id": "n-2026-12-20-1",
       "headline": "IBC",
-      "summary": "The Supreme Court held that a company cannot shift its registered office across states under the Companies Rules while an appeal against its resolution plan is pending. Justices P.S. Narasimha and Alok Aradhe ruled that the Regional Director cannot permit relocation during such pending appeals.",
-      "why": "It stops companies from shifting jurisdictions while challenges to their resolution plans are actively being decided.",
+      "summary": "The Supreme Court has held that a company whose management has changed under an approved resolution plan cannot shift its registered office from one State to another while an appeal challenging the...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -18,39 +18,22 @@
     },
     {
       "id": "n-2026-12-20-2",
-      "headline": "What Justifies The Supersession? On Collegium Picking Justice Ashwani Kumar Mishra For Supreme Court",
-      "summary": "On December 17, 2026, the Supreme Court Collegium recommended Justice Ashwani Kumar Mishra for appointment to the Supreme Court. The appointment will supersede 24 judges with established judicial records, raising questions about the lack of public justification for this supersession.",
-      "why": "It highlights transparency concerns in judicial appointments when senior judges are bypassed for elevation to the apex court.",
-      "category": "Supreme Court",
+      "headline": "CLAT UG 2027: Plea In Jharkhand High Court Challenges Final Answer Key, Seeks Fresh Evaluation",
+      "summary": "A plea has been filed before the Jharkhand High Court challenging the fairness and accuracy of Common Law Admission Test (CLAT) UG 2027 final answer key, alleging that several questions contain...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/articles/collegiums-supreme-court-appointment-choice-justice-ashwani-kumar-mishra-563407"
+          "url": "https://www.livelaw.in/high-court/jharkhand-high-court/clat-ug-2027-plea-in-jharkhand-high-court-challenges-final-answer-key-seeks-fresh-evaluation-563424"
         }
       ]
     },
     {
       "id": "n-2026-12-20-3",
-      "headline": "CLAT UG 2027: Plea In Delhi High Court Challenges Final Answer Key, Seeks Stay On Counselling",
-      "summary": "Flames CLAT founder Priyanshu Raj and four candidates filed a petition in the Delhi High Court challenging the CLAT UG 2027 Final Answer Key and results declared on December 18. The plea alleges errors in at least six questions, an opaque evaluation process, and seeks a stay on counselling.",
-      "why": "A challenge to entrance answer keys and results directly affects law school admissions and candidate rankings.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/clat-ug-2027-plea-in-delhi-high-court-challenges-final-answer-key-seeks-stay-on-counselling-563423"
-        },
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/plea-filed-in-delhi-high-court-challenging-clat-2027-results-and-answer-key"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-20-4",
       "headline": "LiveLaw Gauhati High Court Monthly Digest: November 2026",
-      "summary": "LiveLaw published its monthly digest of Gauhati High Court cases for November 2026. The compilation covers citations ranging from 2026 LiveLaw (Gau) 182 to 2026 LiveLaw (Gau) 234, including cases like Kulchan Begum and Pranab Doley against the Union of India.",
-      "why": "It provides a consolidated monthly index of High Court judgments useful for tracking legal precedents in the region.",
+      "summary": "Citations: 2026 LiveLaw (Gau) 182–2026 LiveLaw (Gau) 234Nominal Index1. Kulchan Begum v. Union of India & Ors. — 2026 LiveLaw (Gau) 1822. Pranab Doley v. Union of India & Ors. — 2026 LiveLaw (Gau)...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -60,10 +43,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-5",
+      "id": "n-2026-12-20-4",
       "headline": "Allahabad High Court Orders Replacement Of Entire Police Station Staff Over 14-Day Delay In Acting On '112 Emergency' Call",
-      "summary": "The Allahabad High Court directed the replacement of the entire staff of Powayan police station in Shahjahanpur over a 14-day delay in acting on a 112 emergency call. The Bench also ordered the SP to hold an inquiry and directed UP to explain its emergency call protocol.",
-      "why": "It reinforces accountability for police personnel when responding to urgent distress calls from citizens.",
+      "summary": "The court directs the Shahjahanpur SP to inquire into the police response and seeks the UP Government's protocol for handling 112 emergency calls.",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -73,36 +56,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-6",
-      "headline": "CMRL-Exalogic Case: Former Minister's Associate Claims Coercion By ED In Recording Statement, Seeks Protection Before Kerala High Court",
-      "summary": "Shyjal K, an associate of former Minister P.A. Mohammed Riyas summoned by the ED as a witness in the CMRL-Exalogic pay-off case, approached the Kerala High Court. He filed an affidavit alleging prolonged detention and mental pressure by officials to confirm a statement not reflecting his version.",
-      "why": "It raises concerns about coercive tactics used by investigative agencies while questioning witnesses under the PMLA.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-retracting-statement-allegedly-recorded-by-ed-cmrl-case-563408"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-20-7",
-      "headline": "Deliberately Hitting Person With Vehicle Not Automatically Murder: J&K&L High Court Converts S.302 Conviction To Culpable Homicide",
-      "summary": "The Jammu & Kashmir and Ladakh High Court held that intentionally hitting someone with a vehicle does not automatically constitute murder without proof of requisite intent or knowledge under Section 300 RPC. A Division Bench converted an accused's conviction from murder to culpable homicide.",
-      "why": "It clarifies that vehicular attacks require explicit proof of murderous intent to sustain a murder conviction.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/deliberately-hitting-person-with-vehicle-not-automatically-murder-jkl-high-court-converts-302-rpc-conviction-to-culpable-homicide-563333"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-20-8",
+      "id": "n-2026-12-20-5",
       "headline": "Is Hospital Stay To Retrieve Contraband 'Detention' Under Art. 22(2)? Delhi HC Refers Question To Larger Bench",
-      "summary": "In Lucy Wanjiku Njau v. Customs, a Delhi High Court Single Judge referred two questions in three connected bail pleas to a larger bench. The reference addresses whether a suspect's hospital stay to extract ingested narcotics is detention under Article 22(2) and the validity of subsequent arrest.",
-      "why": "It will determine constitutional safeguards and detention timelines for suspects hospitalized to retrieve ingested contraband.",
+      "summary": "Recently, in Lucy Wanjiku Njau v. Customs, in a connected batch of three (3) bail applications before the Delhi High Court, a reference has been made by a Single Judge bench to a larger bench of the...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -112,10 +69,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-9",
+      "id": "n-2026-12-20-6",
       "headline": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
-      "summary": "ACJM Vinod Joshi at Rouse Avenue Courts directed the Tughlak Road police station to register an FIR against Congress leader Sonia Gandhi. The order addresses allegations of using forged documents to enter electoral rolls in 1980, three years prior to obtaining Indian citizenship.",
-      "why": "It shows courts can order FIRs into historical voter enrolment and citizenship document allegations against public figures.",
+      "summary": "The allegations levelled in the complaint duly disclose commission of cognizable offences, the Court observed.",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -125,10 +82,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-10",
+      "id": "n-2026-12-20-7",
       "headline": "MSMED Amendment Act: Promise And Perils Of Partial Commencement",
-      "summary": "The MSMED (Amendment) Act, 2026 addresses extensive delays in resolving supplier claims. Between 2022-23 and February 1, 2026, 1,48,697 applications were filed on the MSME Samadhaan portal, with 76,448 remaining unresolved according to government data given in the Lok Sabha.",
-      "why": "It highlights massive backlogs in MSME payment dispute resolutions that recent legislative reforms seek to tackle.",
+      "summary": "A fabricator in Rajkot that supplied steel to a state-run organisation in 2023 may have already submitted an application to the Micro and Small Enterprises Facilitation Council (MSEFC). And like many...",
+      "why": "New laws, bills and notifications change what applies from the day they take effect.",
       "category": "New law",
       "sources": [
         {
@@ -138,10 +95,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-11",
+      "id": "n-2026-12-20-8",
       "headline": "Many Gen Z Are Misdirected, Focused On Destruction: Justice Rajesh Bindal",
-      "summary": "On December 19, NCLAT Chairperson and former Supreme Court judge Justice Rajesh Bindal stated that many members of Gen Z are misdirected and focused on destruction. Speaking at the All-India Federation of Tax Practitioners, he remarked that youth are drawing inspiration from neighbouring unrest.",
-      "why": "It reflects judicial commentary on social unrest, youth behaviour, and stability concerns in the country.",
+      "summary": "Former Supreme Court judge Justice Rajesh Bindal, presently the Chairperson of the National Company Law Appellate Tribunal, on Saturday (December 19) remarked that many among the Gen Z generation in...",
+      "why": "New laws, bills and notifications change what applies from the day they take effect.",
       "category": "New law",
       "sources": [
         {
@@ -151,10 +108,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-12",
+      "id": "n-2026-12-20-9",
       "headline": "2026 LiveLaw (SC) 1333",
-      "summary": "The Supreme Court ruled that a company cannot relocate its registered office to another state while an appeal against its resolution plan remains pending, as reported in 2026 LiveLaw (SC) 1333 under the Insolvency and Bankruptcy Code.",
-      "why": "It restricts corporate seat transfers during ongoing corporate insolvency appellate proceedings.",
+      "summary": "IBC | Company Cannot Relocate Registered Office While Appeal Against Resolution Plan Is Pending: Supreme Court",
+      "why": "New laws, bills and notifications change what applies from the day they take effect.",
       "category": "New law",
       "sources": [
         {
@@ -164,20 +121,5 @@
       ]
     }
   ],
-  "judgment": {
-    "title": "Puran Lal v. State of U.P. and Others",
-    "court": "Allahabad High Court",
-    "date": "reported 2026-12-20",
-    "facts": "Puran Lal dialed the 112 Police Helpline on November 19, 2026, seeking protection from his brother regarding threats to his life and property. A constable recorded his statement the same day, but police recorded his statement again on November 30 and challaned both parties under Sections 126/135 BNSS. The final action taken report was submitted on December 4, roughly 14 days after the call.",
-    "issue": "Whether the police's 14-day delay in submitting an action taken report following an emergency 112 helpline call warranted judicial intervention and administrative action.",
-    "holding": "The High Court ordered the replacement of the entire staff of Police Station Powayan in Shahjahanpur. It also directed the Shahjahanpur SP to conduct an inquiry and submit a report, and ordered the Additional Chief Secretary (Home), Uttar Pradesh, to file an affidavit setting out the protocol for responding to 112 helpline calls.",
-    "why": "The decision establishes that police inaction and undue delay in responding to citizens' emergency calls on helpline numbers can lead to strict judicial orders, including mass transfer of police station staff.",
-    "sources": [
-      {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-replaces-police-station-staff-112-emergency-call-delay-563418"
-      }
-    ]
-  },
   "items": []
 }
