@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-20",
-  "updated": "2026-12-20T17:29:29.681Z",
-  "generator": "rules",
+  "date": "2026-12-21",
+  "updated": "2026-12-20T20:39:08.691Z",
+  "generator": "ai",
   "brief": [
     {
-      "id": "n-2026-12-20-1",
+      "id": "n-2026-12-21-1",
       "headline": "IBC",
-      "summary": "The Supreme Court has held that a company whose management has changed under an approved resolution plan cannot shift its registered office from one State to another while an appeal challenging the...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "The Supreme Court ruled that a company cannot shift its registered office to another State while an appeal against its resolution plan is pending. Justices P.S. Narasimha and Alok Aradhe held that the Regional Director cannot permit such relocation under the 2014 Rules.",
+      "why": "It prevents companies undergoing management changes under IBC resolution plans from moving jurisdictions during pending appellate proceedings.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +17,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-2",
+      "id": "n-2026-12-21-2",
       "headline": "CLAT UG 2027: Plea In Jharkhand High Court Challenges Final Answer Key, Seeks Fresh Evaluation",
-      "summary": "A plea has been filed before the Jharkhand High Court challenging the fairness and accuracy of Common Law Admission Test (CLAT) UG 2027 final answer key, alleging that several questions contain...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "A plea has been moved before the Jharkhand High Court challenging the CLAT UG 2027 final answer key and merit list. Candidate Sarthak Agarwal alleged that several questions contain incorrect answers, ambiguities, and mathematical inconsistencies.",
+      "why": "It directly impacts the fairness, evaluation accuracy, and final merit rankings of law aspirants across India.",
       "category": "High Courts",
       "sources": [
         {
@@ -30,10 +30,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-3",
+      "id": "n-2026-12-21-3",
       "headline": "LiveLaw Gauhati High Court Monthly Digest: November 2026",
-      "summary": "Citations: 2026 LiveLaw (Gau) 182–2026 LiveLaw (Gau) 234Nominal Index1. Kulchan Begum v. Union of India & Ors. — 2026 LiveLaw (Gau) 1822. Pranab Doley v. Union of India & Ors. — 2026 LiveLaw (Gau)...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "LiveLaw released the Gauhati High Court Monthly Digest for November 2026. The digest indexes multiple decisions delivered by the High Court, spanning citations from 2026 LiveLaw (Gau) 182 to 234.",
+      "why": "It offers litigators a structured index of recent precedents and decisions from the Gauhati High Court.",
       "category": "High Courts",
       "sources": [
         {
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-4",
+      "id": "n-2026-12-21-4",
       "headline": "Allahabad High Court Orders Replacement Of Entire Police Station Staff Over 14-Day Delay In Acting On '112 Emergency' Call",
-      "summary": "The court directs the Shahjahanpur SP to inquire into the police response and seeks the UP Government's protocol for handling 112 emergency calls.",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Allahabad High Court directed the replacement of the entire staff of Powayan police station in Shahjahanpur. A bench observed a nearly 14-day delay in taking final action on a 112 emergency police helpline call made by a citizen seeking protection.",
+      "why": "It enforces strict accountability on police personnel regarding emergency helpline response times and adherence to protocols.",
       "category": "High Courts",
       "sources": [
         {
@@ -56,10 +56,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-5",
+      "id": "n-2026-12-21-5",
       "headline": "Is Hospital Stay To Retrieve Contraband 'Detention' Under Art. 22(2)? Delhi HC Refers Question To Larger Bench",
-      "summary": "Recently, in Lucy Wanjiku Njau v. Customs, in a connected batch of three (3) bail applications before the Delhi High Court, a reference has been made by a Single Judge bench to a larger bench of the...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "A Delhi High Court Single Judge bench referred questions to a larger bench in Lucy Wanjiku Njau v. Customs. The bench seeks clarity on whether a suspect's hospital stay to remove ingested contraband counts as detention under Article 22(2).",
+      "why": "The decision will clarify constitutional detention protections and arrest procedures for persons suspected of ingesting contraband.",
       "category": "High Courts",
       "sources": [
         {
@@ -69,10 +69,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-6",
+      "id": "n-2026-12-21-6",
       "headline": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
-      "summary": "The allegations levelled in the complaint duly disclose commission of cognizable offences, the Court observed.",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "ACJM Vinod Joshi of Rouse Avenue Courts directed Delhi Police to register an FIR against Congress leader Sonia Gandhi. The order addresses allegations that her name was added to the 1980 electoral rolls using forged documents before she gained Indian citizenship.",
+      "why": "It underscores that courts will mandate FIR registration when complaints disclose cognizable offences concerning electoral documentation.",
       "category": "High Courts",
       "sources": [
         {
@@ -82,10 +82,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-7",
+      "id": "n-2026-12-21-7",
       "headline": "MSMED Amendment Act: Promise And Perils Of Partial Commencement",
-      "summary": "A fabricator in Rajkot that supplied steel to a state-run organisation in 2023 may have already submitted an application to the Micro and Small Enterprises Facilitation Council (MSEFC). And like many...",
-      "why": "New laws, bills and notifications change what applies from the day they take effect.",
+      "summary": "The Micro, Small and Medium Enterprises Development (Amendment) Act, 2026 aims to tackle substantial delays in resolving supplier claims. Lok Sabha data showed that 76,448 out of 1,48,697 applications before facilitation councils remained outstanding as of February 1, 2026.",
+      "why": "It highlights statutory efforts to clear the backlog of unresolved payment disputes faced by micro and small enterprises.",
       "category": "New law",
       "sources": [
         {
@@ -95,10 +95,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-8",
+      "id": "n-2026-12-21-8",
       "headline": "Many Gen Z Are Misdirected, Focused On Destruction: Justice Rajesh Bindal",
-      "summary": "Former Supreme Court judge Justice Rajesh Bindal, presently the Chairperson of the National Company Law Appellate Tribunal, on Saturday (December 19) remarked that many among the Gen Z generation in...",
-      "why": "New laws, bills and notifications change what applies from the day they take effect.",
+      "summary": "Former Supreme Court judge and NCLAT Chairperson Justice Rajesh Bindal remarked on Saturday that many in the Gen Z generation are misdirected. Speaking at a conference, he expressed concern that youth are drawing inspiration from unrest in neighbouring nations.",
+      "why": "It reflects judicial observations on contemporary youth behavior, societal direction, and engagement with destructive activities.",
       "category": "New law",
       "sources": [
         {
@@ -108,10 +108,10 @@
       ]
     },
     {
-      "id": "n-2026-12-20-9",
+      "id": "n-2026-12-21-9",
       "headline": "2026 LiveLaw (SC) 1333",
-      "summary": "IBC | Company Cannot Relocate Registered Office While Appeal Against Resolution Plan Is Pending: Supreme Court",
-      "why": "New laws, bills and notifications change what applies from the day they take effect.",
+      "summary": "The Supreme Court held that a company cannot relocate its registered office while an appeal against an approved resolution plan is pending. The decision was reported under 2026 LiveLaw (SC) 1333.",
+      "why": "Litigators handling insolvency proceedings must note that corporate office relocations are barred during pending resolution plan appeals.",
       "category": "New law",
       "sources": [
         {
@@ -121,5 +121,20 @@
       ]
     }
   ],
+  "judgment": {
+    "title": "Puran Lal Petition Regarding Powayan Police Station Delay",
+    "court": "Allahabad High Court",
+    "date": "reported 2026-12-21",
+    "facts": "Puran Lal dialled the 112 Police Helpline Number on November 19, 2026, seeking protection for himself and his family from alleged threats to life and property by his brother. A constable visited and recorded his statement that day. Police later recorded his statement again on November 30 and challaned both parties under Sections 126/135 BNSS. The final action taken report came on December 4.",
+    "issue": "Whether the police's 14-day delay in submitting a final action taken report on an emergency 112 call warranted judicial intervention and replacement of police station staff.",
+    "holding": "The High Court directed the replacement of the entire staff of Police Station Powayan. It ordered the SP of Shahjahanpur to conduct an inquiry and submit a report. It also directed the UP Additional Chief Secretary (Home) to file an affidavit detailing the protocol for citizen calls to the 112 Helpline Number.",
+    "why": "The decision affirms that the 112 Helpline is strictly meant for emergencies, holding an entire police station accountable for prolonged delays in acting on emergency distress calls.",
+    "sources": [
+      {
+        "name": "LiveLaw",
+        "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-replaces-police-station-staff-112-emergency-call-delay-563418"
+      }
+    ]
+  },
   "items": []
 }
