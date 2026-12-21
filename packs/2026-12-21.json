@@ -1,187 +1,172 @@
 {
   "date": "2026-12-21",
-  "updated": "2026-12-21T07:32:49.331Z",
-  "generator": "ai",
+  "updated": "2026-12-21T16:59:51.710Z",
+  "generator": "rules",
   "brief": [
     {
       "id": "n-2026-12-21-1",
-      "headline": "Farmers Can Invoke Private Defence To Protect Crops : Supreme Court Acquits Accused In 1997 Double Murder Case",
-      "summary": "The Supreme Court acquitted farmers convicted of a double murder, holding they validly exercised their right of private defence of property against a group trying to forcibly harvest their crop under Section 103 IPC.",
-      "why": "It clarifies the scope of the right of private defence of property under criminal law for individuals protecting their land.",
+      "headline": "Supreme Court Refuses To Allow Termination Of 32-Week Pregnancy, Cites 99% Chance Of Foetus Being Born Alive",
+      "summary": "The Supreme Court today (December 21) refused to grant relief to a 33-year-old unmarried woman seeking termination of her 32-week pregnancy, observing that the medical opinion indicated a 99% chance...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-acquits-accused-1997double-murder-case-563463"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-allow-termination-of-32-week-pregnancy-cites-99-chance-of-foetus-being-born-alive-563564"
         }
       ]
     },
     {
       "id": "n-2026-12-21-2",
-      "headline": "Arbitration",
-      "summary": "The Supreme Court held that under Section 34 of the Arbitration and Conciliation Act, award holders defending an award can also file additional materials and evidence affidavits, not just the challenging party.",
-      "why": "It ensures equal procedural opportunity for award holders to present supporting evidence in Section 34 proceedings.",
+      "headline": "Centre Notifies Appointments Of Justice Ashwini Kumar Mishra And ASG KM Nataraj As Judges Of Supreme Court",
+      "summary": "The Central Government has notified the elevation of Justice Ashwani Kumar Mishra, Chief Justice, High Court of Punjab and Haryana, and Additional Solicitor General of India, KM Nataraj, as a Judge of...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-award-holder-file-evidence-section34-arbitration-proceedings-563460"
+          "url": "https://www.livelaw.in/top-stories/centre-notifies-appointments-of-justice-ashwini-kumar-mishra-and-asg-km-nataraj-as-judges-of-supreme-court-563544"
         }
       ]
     },
     {
       "id": "n-2026-12-21-3",
-      "headline": "Reinstatement Of Worker Is Not Automatic Even If Termination Was Unjust; Lumpsum Compensation Can Be Awarded : Supreme Court",
-      "summary": "The Supreme Court held that reinstatement is not automatic upon finding a termination unjust, and courts may award lump sum compensation instead, enhancing a workman's compensation to Rs 5,00,000 with interest.",
-      "why": "It guides labor law practitioners on the judicial discretion to award monetary compensation instead of mandatory reinstatement.",
+      "headline": "Supreme Court Inquiry Against Public Service Commission Members Will Not End Their Term : SC",
+      "summary": "The Supreme Court has answered a legal question arising out of a Presidential Reference under Article 317(1) of the Constitution, opining that an inquiry by the Supreme Court against them does not...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-reinstatement-automatic-termination-unjust-563454"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-inquiry-against-public-service-commission-members-will-not-end-their-term-sc-563529"
         }
       ]
     },
     {
       "id": "n-2026-12-21-4",
-      "headline": "CLAT 2027 answer key challenged before Punjab & Haryana, Patna and Jharkhand High Courts; fresh plea in Delhi HC",
-      "summary": "Petitions challenging the final CLAT 2027 answer key released on December 18 were filed before the Punjab & Haryana, Patna, Jharkhand, and Delhi High Courts, seeking key corrections before seat allotments.",
-      "why": "It highlights active litigation regarding standardization and accuracy in national entrance examination key evaluations.",
-      "category": "High Courts",
+      "headline": "S. 141 NI Act",
+      "summary": "The Supreme Court has held that a company director cannot be prosecuted for cheque dishonour merely because the complaint describes him as being in charge of and responsible for the company's...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "category": "Supreme Court",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/clat-2027-answer-key-challenged-before-punjab-haryana-patna-and-jharkhand-high-courts-fresh-plea-in-delhi-hc"
-        },
-        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jharkhand-high-court/clat-ug-2027-plea-in-jharkhand-high-court-challenges-final-answer-key-seeks-fresh-evaluation-563424"
+          "url": "https://www.livelaw.in/supreme-court/s-141-ni-act-factual-assertion-regarding-company-directors-role-necessary-for-liability-for-cheque-dishonour-supreme-court-563533"
         }
       ]
     },
     {
       "id": "n-2026-12-21-5",
-      "headline": "ED Officers Attack: Kerala High Court Calls For Status Report On Police Investigation, Seeks Response On Plea Seeking CBI Probe",
-      "summary": "The Kerala High Court sought a status report on the police investigation regarding the alleged attack on ED officials during a search at Pinarayi Vijayan's residence, while considering a plea for a CBI probe.",
-      "why": "It addresses jurisdictional and investigative oversight questions in high-profile cases involving federal agency officials.",
+      "headline": "Bombay High Court Strikes Down Maharashtra Law Allowing Homoeopaths To Practise Allopathy After One-Year Certificate Course",
+      "summary": "The Bombay High Court on Monday struck down key provisions of a 2014 law that allowed registered homeopathic practitioners to practice modern scientific medicine (allopathy) after completing a one-year certificate course",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-ed-officials-attack-cbi-probe-563462"
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-strikes-down-maharashtra-law-allowing-homoeopaths-to-practise-allopathy-after-one-year-certificate-course-563563"
         },
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/ed-moves-kerala-high-court-seeking-cbi-probe-into-attack-on-ed-officials-who-searched-former-cms-house"
+          "url": "https://www.barandbench.com/news/bombay-high-court-strikes-down-state-law-allowing-homeopaths-to-practice-allopathy-after-certificate-course"
         }
       ]
     },
     {
       "id": "n-2026-12-21-6",
-      "headline": "Sanctioning ₹1 Crore Won't Make Consumer Fora Functional Without Adequate Staff: Kerala High Court Seeks Decision On Creation Of 229 Posts",
-      "summary": "The Kerala High Court directed the Principal Secretary of Finance to disclose the final decision on creating 229 posts for consumer commissions across the State during a PIL hearing on infrastructure.",
-      "why": "It emphasizes the operational necessity of adequate staffing for effective consumer dispute redressal mechanisms.",
+      "headline": "Excise Policy: Delhi High Court To Hear CBI's Plea Against Discharge Of Arvind Kejriwal & Others On Merits Before Deciding Maintainability",
+      "summary": "The Delhi High Court on Monday deferred its decision on the objections raised by Aam Aadmi Party (AAP) leaders to the maintainability of the revision petition filed by the Central Bureau of Investigation (CBI) against th",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-seeks-finance-departments-final-decision-on-creation-of-229-posts-in-consumer-commissions-563469"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-decide-cbi-plea-discharge-arvind-kejriwal-maintainability-563556"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/excise-policy-case-delhi-high-court-says-maintainability-of-cbis-petition-against-discharge-will-be-decided-along-with-merits"
         }
       ]
     },
     {
       "id": "n-2026-12-21-7",
-      "headline": "J&K&L High Court Acquits Man Sentenced To Death In 2005 Murder Of Six-Year-Old Girl, Declines Death Reference",
-      "summary": "The J&K&L High Court acquitted a man sentenced to death for the 2005 murder and sexual assault of a child, declining the death reference because the prosecution failed to prove an unbroken circumstantial chain.",
-      "why": "It reinforces that grave offenses cannot lower the strict standard of proof required in criminal trials.",
+      "headline": "Appeals Against Orders Of Food Safety Appellate Tribunal Are Civil In Nature: MP High Court",
+      "summary": "The Madhya Pradesh High Court has held that an appeal arising under the Food Safety and Standards Act are civil in nature and therefore directed the Registry to convert the criminal appeal into a...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-acquits-man-sentenced-to-death-in-2005-murder-of-six-year-old-girl-declines-death-reference-563472"
+          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-appeals-from-food-safety-and-standard-act-is-civil-563501"
         }
       ]
     },
     {
       "id": "n-2026-12-21-8",
-      "headline": "LiveLaw Kerala High Court Weekly Round-Up: December 14 - December 20, 2026",
-      "summary": "The Kerala High Court Weekly Round-Up details judgments and orders issued by the court between December 14 and December 20, 2026, bearing citations 2026 LiveLaw (Ker) 680 to 691.",
-      "why": "It provides legal professionals with a consolidated weekly overview of precedents set by the Kerala High Court.",
+      "headline": "Online RTI Facility Extended To Regional, District & Village-Level Offices: State Informs Kerala High Court",
+      "summary": "The Kerala High Court has disposed of a writ petition seeking to integrate regional, district and Village level departments within online RTI Portal after taking on record the affidavit by the State...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-weekly-round-up-december-2026-563468"
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-pil-integrate-departments-online-rti-portal-implementation-563560"
         }
       ]
     },
     {
       "id": "n-2026-12-21-9",
-      "headline": "Calcutta High Court Closes Contempt Proceedings Against 4 Advocates After Accepting Apology For Abusing, Threatening Civil Judge",
-      "summary": "The Calcutta High Court closed criminal contempt proceedings against four advocates after accepting their unconditional apologies for abusing and threatening a Civil Judge at Alipore in July.",
-      "why": "It demonstrates judicial restraint and the acceptance of genuine remorse in criminal contempt matters involving advocates.",
+      "headline": "'Can't Trust Police Now, Every Ruling Party Being Favoured': Bombay High Court Flags Political Interference In Murder Probe",
+      "summary": "The Bombay High Court while denying anticipatory bail to a man booked in a murder case, noted that a letter was written by a worker of the Republican Party of India (Athawale) RPI (A) to the police to...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-closes-contempt-proceedings-against-4-advocates-after-accepting-apology-for-abusing-threatening-civil-judge-563470"
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/cant-trust-police-now-every-ruling-party-being-favoured-bombay-high-court-flags-political-interference-in-murder-probe-563558"
         }
       ]
     },
     {
       "id": "n-2026-12-21-10",
-      "headline": "Citing Shortage Of Space In Chennai, Madras High Court Directs Family Waqf Burial Ground Be Opened To All Muslims",
-      "summary": "Citing severe burial space shortages in Chennai, the Madras High Court ordered that a family waqf burial ground be opened to the entire Muslim community.",
-      "why": "It shows courts balancing traditional waqf restrictions with pressing community needs and public welfare.",
+      "headline": "Plea Moved In Patna High Court Challenging 2027 CLAT-UG Final Answer Key",
+      "summary": "A plea has been moved in the Patna High Court seeking a direction to the Consortium of National Law Universities to correct the final answer key dated 18.12.2026 of the Common Law Admission Test (UG)...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-wakf-property-use-as-burial-ground-all-muslims-563467"
+          "url": "https://www.livelaw.in/high-court/patna-high-court/plea-moved-in-patna-high-court-challenging-2027-clat-ug-final-answer-key-563557"
         }
       ]
     },
     {
       "id": "n-2026-12-21-11",
-      "headline": "Motor Accident Claims",
-      "summary": "The Allahabad High Court held that contributory negligence cannot be attributed to a deceased driver merely because of a head-on collision or site plan positioning without direct or corroborative evidence.",
-      "why": "It protects claimants from arbitrary findings of contributory negligence in motor accident compensation claims.",
+      "headline": "Jammu & Kashmir and Ladakh High Court Weekly Roundup December 14 – December 20, 2026",
+      "summary": "Nominal Index:Gh. Rasool Mir & Ors. v. State of J&K & Ors. 2026 LiveLaw (JKL) 594Pardeep Singh and Others v. Union Territory of J&K and Others 2026 LiveLaw (JKL) 595Mohammad Abid Malik and Another v....",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/motor-accident-claims-head-on-collision-position-of-vehicles-in-site-plan-dont-by-themselves-establish-contributory-negligence-allahabad-high-court-563452"
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jammu-kashmir-and-ladakh-high-court-weekly-roundupdecember-14-december-20-2026-563475"
         }
       ]
     },
     {
       "id": "n-2026-12-21-12",
-      "headline": "Delay In Considering Seasonal Employee's Candidature Alone Can't Confer Right To Retrospective Appointment Or Seniority: Allahabad High…",
-      "summary": "The Allahabad High Court held that administrative delays in considering a candidate do not grant a right to retrospective appointment or seniority, and seasonal service cannot count as regular substantive service.",
-      "why": "It clarifies service jurisprudence rules regarding retrospective seniority and the status of seasonal employees.",
+      "headline": "Madras High Court Dismisses Plea Challenging Negative Marking Method In NIRF Ranking",
+      "summary": "The Madras High Court has dismissed a plea challenging the negative marking introduced for the 2026 NIRF rankings. The court had previously deferred the ranking in 4 categories. Dismissing a plea...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/administrative-delay-in-considering-candidature-of-seasonal-employee-cant-confer-right-to-retrospective-appointment-or-seniority-allahabad-high-court-563448"
+          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-nirf-negative-marking-method-challenge-plea-dismissed-563554"
         }
       ]
     }
   ],
-  "judgment": {
-    "title": "Farmers Can Invoke Private Defence To Protect Crops : Supreme Court Accused In 1997 Double Murder Case",
-    "court": "Supreme Court",
-    "date": "reported 2026-12-21",
-    "facts": "A land dispute arose over property recorded in the name of Sukwaro Bai, whose sons were Accused 1 to 4. The prosecution claimed the deceased and three relatives went to harvest paddy when the accused assaulted them. The accused claimed they possessed and sowed the crop, and acted in private defence when the complainants forcibly tried to harvest it, leading to two deaths. The trial court and Chhattisgarh High Court convicted the accused of…",
-    "issue": "Whether the accused farmers validly exercised their right of private defence of property under Section 103 IPC (now Section 41 BNS) when protecting their crops from being forcibly harvested.",
-    "holding": "The Supreme Court set aside the concurrent findings of the lower courts, held that the accused validly exercised their right of private defence of property under Section 103 IPC, found the prosecution case unreliable due to contradictory post-mortem and eyewitness evidence, and acquitted the accused.",
-    "why": "It reaffirms the legal boundaries and protections afforded by the right of private defence of property to farmers safeguarding their harvest.",
-    "sources": [
-      {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/top-stories/supreme-court-acquits-accused-1997double-murder-case-563463"
-      }
-    ]
-  },
   "items": []
 }
