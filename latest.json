@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-21",
-  "updated": "2026-12-21T16:59:51.710Z",
-  "generator": "rules",
+  "date": "2026-12-22",
+  "updated": "2026-12-21T21:13:41.310Z",
+  "generator": "ai",
   "brief": [
     {
-      "id": "n-2026-12-21-1",
+      "id": "n-2026-12-22-1",
       "headline": "Supreme Court Refuses To Allow Termination Of 32-Week Pregnancy, Cites 99% Chance Of Foetus Being Born Alive",
-      "summary": "The Supreme Court today (December 21) refused to grant relief to a 33-year-old unmarried woman seeking termination of her 32-week pregnancy, observing that the medical opinion indicated a 99% chance...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "The Supreme Court refused relief to a 33-year-old unmarried woman seeking to terminate her 32-week pregnancy. A vacation bench of CJI Surya Kant and Justice Joymalya Bagchi cited a 99% chance of the foetus being born alive and asked the Karnataka High Court to consider further prayers.",
+      "why": "It illustrates the legal limits on terminating late-stage pregnancies when there is a high likelihood of the foetus being born alive.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +17,10 @@
       ]
     },
     {
-      "id": "n-2026-12-21-2",
+      "id": "n-2026-12-22-2",
       "headline": "Centre Notifies Appointments Of Justice Ashwini Kumar Mishra And ASG KM Nataraj As Judges Of Supreme Court",
-      "summary": "The Central Government has notified the elevation of Justice Ashwani Kumar Mishra, Chief Justice, High Court of Punjab and Haryana, and Additional Solicitor General of India, KM Nataraj, as a Judge of...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "The Central Government notified the elevation of Justice Ashwani Kumar Mishra and Additional Solicitor General KM Nataraj as Supreme Court judges. This brings the Supreme Court to its full sanctioned strength of 38 judges.",
+      "why": "It highlights the filling of judicial vacancies to achieve the full sanctioned strength of the apex court.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +30,10 @@
       ]
     },
     {
-      "id": "n-2026-12-21-3",
+      "id": "n-2026-12-22-3",
       "headline": "Supreme Court Inquiry Against Public Service Commission Members Will Not End Their Term : SC",
-      "summary": "The Supreme Court has answered a legal question arising out of a Presidential Reference under Article 317(1) of the Constitution, opining that an inquiry by the Supreme Court against them does not...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "The Supreme Court answered a Presidential Reference under Article 317(1), holding that an inquiry against a Public Service Commission chairman or member does not become infructuous if they retire or resign during its pendency.",
+      "why": "It clarifies the continuity of constitutional disciplinary inquiries even after the tenure of the targeted public official ends.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "id": "n-2026-12-21-4",
+      "id": "n-2026-12-22-4",
       "headline": "S. 141 NI Act",
-      "summary": "The Supreme Court has held that a company director cannot be prosecuted for cheque dishonour merely because the complaint describes him as being in charge of and responsible for the company's...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "The Supreme Court held that a company director cannot be prosecuted under Section 141 of the NI Act merely because a complaint labels them as being in charge of day-to-day affairs without factual basis.",
+      "why": "It sets a protective standard for corporate directors against arbitrary cheque dishonour prosecutions without specific factual backing.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -56,44 +56,23 @@
       ]
     },
     {
-      "id": "n-2026-12-21-5",
+      "id": "n-2026-12-22-5",
       "headline": "Bombay High Court Strikes Down Maharashtra Law Allowing Homoeopaths To Practise Allopathy After One-Year Certificate Course",
-      "summary": "The Bombay High Court on Monday struck down key provisions of a 2014 law that allowed registered homeopathic practitioners to practice modern scientific medicine (allopathy) after completing a one-year certificate course",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Bombay High Court struck down a Maharashtra law allowing homoeopaths to practise allopathy after completing a one-year certificate course. The court ruled the State lacked constitutional competence to enact it.",
+      "why": "It defines the limits of state legislative competence regarding medical qualifications and the practice of modern medicine.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
           "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-strikes-down-maharashtra-law-allowing-homoeopaths-to-practise-allopathy-after-one-year-certificate-course-563563"
-        },
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/bombay-high-court-strikes-down-state-law-allowing-homeopaths-to-practice-allopathy-after-certificate-course"
         }
       ]
     },
     {
-      "id": "n-2026-12-21-6",
-      "headline": "Excise Policy: Delhi High Court To Hear CBI's Plea Against Discharge Of Arvind Kejriwal & Others On Merits Before Deciding Maintainability",
-      "summary": "The Delhi High Court on Monday deferred its decision on the objections raised by Aam Aadmi Party (AAP) leaders to the maintainability of the revision petition filed by the Central Bureau of Investigation (CBI) against th",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-decide-cbi-plea-discharge-arvind-kejriwal-maintainability-563556"
-        },
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/excise-policy-case-delhi-high-court-says-maintainability-of-cbis-petition-against-discharge-will-be-decided-along-with-merits"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-21-7",
+      "id": "n-2026-12-22-6",
       "headline": "Appeals Against Orders Of Food Safety Appellate Tribunal Are Civil In Nature: MP High Court",
-      "summary": "The Madhya Pradesh High Court has held that an appeal arising under the Food Safety and Standards Act are civil in nature and therefore directed the Registry to convert the criminal appeal into a...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Madhya Pradesh High Court held that appeals arising under the Food Safety and Standards Act are civil in nature. It directed the Registry to convert a criminal appeal into a miscellaneous appeal.",
+      "why": "It clarifies the proper classification of statutory appeals under the Food Safety and Standards Act for court registries.",
       "category": "High Courts",
       "sources": [
         {
@@ -103,10 +82,10 @@
       ]
     },
     {
-      "id": "n-2026-12-21-8",
+      "id": "n-2026-12-22-7",
       "headline": "Online RTI Facility Extended To Regional, District & Village-Level Offices: State Informs Kerala High Court",
-      "summary": "The Kerala High Court has disposed of a writ petition seeking to integrate regional, district and Village level departments within online RTI Portal after taking on record the affidavit by the State...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Kerala High Court disposed of a writ petition after the State informed it that the online RTI facility has been extended to regional, district, and village-level offices.",
+      "why": "It reflects the judicial push for transparent governance through the expansion of digital RTI portals to local bodies.",
       "category": "High Courts",
       "sources": [
         {
@@ -116,10 +95,10 @@
       ]
     },
     {
-      "id": "n-2026-12-21-9",
+      "id": "n-2026-12-22-8",
       "headline": "'Can't Trust Police Now, Every Ruling Party Being Favoured': Bombay High Court Flags Political Interference In Murder Probe",
-      "summary": "The Bombay High Court while denying anticipatory bail to a man booked in a murder case, noted that a letter was written by a worker of the Republican Party of India (Athawale) RPI (A) to the police to...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Bombay High Court denied anticipatory bail in a murder case, criticizing police for favoring ruling parties after an RPI(A) worker wrote a letter to defend the absconding accused.",
+      "why": "It highlights judicial concern over alleged political interference and bias in police investigations.",
       "category": "High Courts",
       "sources": [
         {
@@ -129,10 +108,10 @@
       ]
     },
     {
-      "id": "n-2026-12-21-10",
+      "id": "n-2026-12-22-9",
       "headline": "Plea Moved In Patna High Court Challenging 2027 CLAT-UG Final Answer Key",
-      "summary": "A plea has been moved in the Patna High Court seeking a direction to the Consortium of National Law Universities to correct the final answer key dated 18.12.2026 of the Common Law Admission Test (UG)...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "A plea was filed in the Patna High Court challenging the 2027 CLAT-UG final answer key and seeking a revision of results, correction of answers, and a stay on admissions.",
+      "why": "It concerns legal challenges to competitive entrance examination answer keys and admission processes.",
       "category": "High Courts",
       "sources": [
         {
@@ -142,10 +121,23 @@
       ]
     },
     {
-      "id": "n-2026-12-21-11",
+      "id": "n-2026-12-22-10",
+      "headline": "Excise Policy: Delhi High Court To Hear CBI's Plea Against Discharge Of Arvind Kejriwal & Others On Merits Before Deciding Maintainability",
+      "summary": "The Delhi High Court decided to hear the CBI's revision petition challenging the discharge of Arvind Kejriwal and others in the excise policy case on its merits before deciding preliminary maintainability objections.",
+      "why": "It demonstrates procedural sequencing in high-profile corruption cases regarding maintainability and merits.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-decide-cbi-plea-discharge-arvind-kejriwal-maintainability-563556"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-22-11",
       "headline": "Jammu & Kashmir and Ladakh High Court Weekly Roundup December 14 – December 20, 2026",
-      "summary": "Nominal Index:Gh. Rasool Mir & Ors. v. State of J&K & Ors. 2026 LiveLaw (JKL) 594Pardeep Singh and Others v. Union Territory of J&K and Others 2026 LiveLaw (JKL) 595Mohammad Abid Malik and Another v....",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Jammu & Kashmir and Ladakh High Court published its weekly roundup of judgments and nominal indices for December 14 to December 20, 2026.",
+      "why": "It provides practitioners with an organized index of recent regional High Court pronouncements.",
       "category": "High Courts",
       "sources": [
         {
@@ -155,10 +147,10 @@
       ]
     },
     {
-      "id": "n-2026-12-21-12",
+      "id": "n-2026-12-22-12",
       "headline": "Madras High Court Dismisses Plea Challenging Negative Marking Method In NIRF Ranking",
-      "summary": "The Madras High Court has dismissed a plea challenging the negative marking introduced for the 2026 NIRF rankings. The court had previously deferred the ranking in 4 categories. Dismissing a plea...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Madras High Court dismissed a plea by a university faculty association challenging the negative marking method introduced for the 2026 NIRF rankings.",
+      "why": "It reinforces judicial deference toward expert bodies in formulating academic ranking parameters.",
       "category": "High Courts",
       "sources": [
         {
@@ -168,5 +160,20 @@
       ]
     }
   ],
+  "judgment": {
+    "title": "Termination of 32-Week Pregnancy Case",
+    "court": "Supreme Court of India",
+    "date": "2026-12-21",
+    "facts": "A 33-year-old unmarried woman sought permission to terminate her 32-week pregnancy, which resulted from a brief consensual relationship. The matter was already pending before a Division Bench of the Karnataka High Court, scheduled for January 6, 2027, after a single judge order on November 30.",
+    "issue": "Whether the Supreme Court should permit the termination of a 32-week pregnancy where medical opinion indicates a 99% chance of the foetus being born alive.",
+    "holding": "The Supreme Court refused to grant relief or interfere at this stage given the 32-week gestational age and 99% chance of live birth, but disposed of the SLP by requesting the Karnataka High Court to consider any further prayers sympathetically.",
+    "why": "It outlines the judiciary's approach to late-stage pregnancy termination requests and the weight given to foetal viability.",
+    "sources": [
+      {
+        "name": "LiveLaw",
+        "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-allow-termination-of-32-week-pregnancy-cites-99-chance-of-foetus-being-born-alive-563564"
+      }
+    ]
+  },
   "items": []
 }
