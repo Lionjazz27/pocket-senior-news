@@ -1,10 +1,23 @@
 {
   "date": "2026-12-23",
-  "updated": "2026-12-22T19:34:14.935Z",
+  "updated": "2026-12-22T22:20:00.294Z",
   "generator": "rules",
   "brief": [
     {
       "id": "n-2026-12-23-1",
+      "headline": "CLAT-UG 2027: NLU Consortium To Move Supreme Court To Club Petitions Challenging Final Answer Key, Counselling To Remain On Hold",
+      "summary": "The Consortium of National Law Universities on Tuesday (December 22) said that it will be approaching the Supreme Court seeking consolidated hearing of multiple petitions challenging final answer of...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/nlu-consortium-to-move-supreme-court-for-consolidated-hearing-of-challenge-to-final-answer-key-counselling-to-remain-on-hold-563724"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-23-2",
       "headline": "Why Autism Stem Cell Therapy Trials Restricted To Children Aged 3-7 Years? Supreme Court Asks Centre",
       "summary": "The Supreme Court has sought further clarification from the Union Government on the scientific and clinical basis for restricting participation in its proposed stem cell clinical trials for Autism...",
       "why": "Supreme Court rulings bind every court in India (Art. 141).",
@@ -17,41 +30,7 @@
       ]
     },
     {
-      "id": "n-2026-12-23-2",
-      "headline": "Madras High Court Quashes Backward Class Reservation For Several Christian Communities, Protects Existing Employments",
-      "summary": "The Madras High Court on Tuesday struck down the inclusion of several Christian communities in Tamil Nadu’s list of Backward Classes (BCs) and Most Backward Classes (MBCs) for reservation in government jobs. [ G Kodeeswa",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-backward-class-community-reservation-christian-quashed-563742"
-        },
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/madras-high-court-strikes-down-backward-class-reservation-for-several-christian-communities-in-tamil-nadu"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-23-3",
-      "headline": "CLAT 2027: Rajasthan High Court issues notice on plea challenging final answer key",
-      "summary": "Rajasthan High Court on Tuesday issued notice to the Consortium of National Law Universities on a plea challenging the final answer key of the Common Law Admission Test (CLAT) UG 2027. [Manaswi Nandan Singh v Consortium ",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/clat-2027-rajasthan-high-court-issues-notice-on-plea-challenging-final-answer-key"
-        },
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/nlu-consortium-to-move-supreme-court-for-consolidated-hearing-of-challenge-to-final-answer-key-counselling-to-remain-on-hold-563724"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-23-4",
       "headline": "LiveLaw High Courts Daily Highlights: December 22, 2026",
       "summary": "Gauhati High Court Pulls Up Foreigners' Tribunal For 'Manufacturing Evidence' To Declare Woman ForeignerMizoram Govt Likely To Amend Marriage & Inheritance Law Excluding Mizo Women Married To Non-Mizo...",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
@@ -64,7 +43,7 @@
       ]
     },
     {
-      "id": "n-2026-12-23-5",
+      "id": "n-2026-12-23-4",
       "headline": "Yusuf Pathan Moves Delhi High Court Against Mahua Moitra For Calling Him 'Traitor'",
       "summary": "Former cricketer-turned-MP Yusuf Pathan has filed a defamation suit before the Delhi High Court against TMC leader Mahua Moitra after she allegedly called him a \\\"traitor\\\".Justice Manoj Jain will hear...",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
@@ -73,6 +52,19 @@
         {
           "name": "LiveLaw",
           "url": "https://www.livelaw.in/high-court/delhi-high-court/yusuf-pathan-moves-delhi-high-court-against-mahua-moitra-for-calling-him-traitor-563744"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-23-5",
+      "headline": "Madras High Court Quashes Backward Class Reservation For Several Christian Communities, Protects Existing Employments",
+      "summary": "The Madras High Court has declared unconstitutional the inclusion of several Christian communities in the Backward Class and Most Backward Class communities, for the purpose of reservation in...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-backward-class-community-reservation-christian-quashed-563742"
         }
       ]
     },
