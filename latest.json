@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
-  "updated": "2026-12-22T15:11:15.357Z",
+  "date": "2026-12-23",
+  "updated": "2026-12-22T19:34:14.935Z",
   "generator": "rules",
   "brief": [
     {
-      "id": "n-2026-12-22-1",
+      "id": "n-2026-12-23-1",
       "headline": "Why Autism Stem Cell Therapy Trials Restricted To Children Aged 3-7 Years? Supreme Court Asks Centre",
       "summary": "The Supreme Court has sought further clarification from the Union Government on the scientific and clinical basis for restricting participation in its proposed stem cell clinical trials for Autism...",
       "why": "Supreme Court rulings bind every court in India (Art. 141).",
@@ -17,15 +17,32 @@
       ]
     },
     {
-      "id": "n-2026-12-22-2",
-      "headline": "CLAT 2027: Consortium of NLUs says it will move Supreme Court to transfer answer key challenges to one High Court",
-      "summary": "The Consortium of National Law Universities (NLUs) on Tuesday said that it would approach the Supreme Court to have all petitions against the Common Law Admission Test (CLAT) UG 2027 final answer key be heard by a common",
+      "id": "n-2026-12-23-2",
+      "headline": "Madras High Court Quashes Backward Class Reservation For Several Christian Communities, Protects Existing Employments",
+      "summary": "The Madras High Court on Tuesday struck down the inclusion of several Christian communities in Tamil Nadu’s list of Backward Classes (BCs) and Most Backward Classes (MBCs) for reservation in government jobs. [ G Kodeeswa",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-backward-class-community-reservation-christian-quashed-563742"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/madras-high-court-strikes-down-backward-class-reservation-for-several-christian-communities-in-tamil-nadu"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-23-3",
+      "headline": "CLAT 2027: Rajasthan High Court issues notice on plea challenging final answer key",
+      "summary": "Rajasthan High Court on Tuesday issued notice to the Consortium of National Law Universities on a plea challenging the final answer key of the Common Law Admission Test (CLAT) UG 2027. [Manaswi Nandan Singh v Consortium ",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/clat-2027-consortium-of-nlus-says-it-will-move-supreme-court-to-transfer-answer-key-challenges-to-one-high-court"
+          "url": "https://www.barandbench.com/news/litigation/clat-2027-rajasthan-high-court-issues-notice-on-plea-challenging-final-answer-key"
         },
         {
           "name": "LiveLaw",
@@ -34,7 +51,59 @@
       ]
     },
     {
-      "id": "n-2026-12-22-3",
+      "id": "n-2026-12-23-4",
+      "headline": "LiveLaw High Courts Daily Highlights: December 22, 2026",
+      "summary": "Gauhati High Court Pulls Up Foreigners' Tribunal For 'Manufacturing Evidence' To Declare Woman ForeignerMizoram Govt Likely To Amend Marriage & Inheritance Law Excluding Mizo Women Married To Non-Mizo...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-22-2026-563750"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-23-5",
+      "headline": "Yusuf Pathan Moves Delhi High Court Against Mahua Moitra For Calling Him 'Traitor'",
+      "summary": "Former cricketer-turned-MP Yusuf Pathan has filed a defamation suit before the Delhi High Court against TMC leader Mahua Moitra after she allegedly called him a \\\"traitor\\\".Justice Manoj Jain will hear...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/yusuf-pathan-moves-delhi-high-court-against-mahua-moitra-for-calling-him-traitor-563744"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-23-6",
+      "headline": "Delhi High Court Imposes ₹2 Lakh Costs On Husband For Concealing Previous Appeal Against Interim Maintenance",
+      "summary": "The Delhi High Court has imposed costs of ₹2 lakh on a husband for concealing material facts relating to an earlier appeal while seeking a reduction in interim maintenance payable to his wife. The...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-imposes-2-lakh-costs-on-husband-for-concealing-previous-appeal-against-interim-maintenance-563620"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-23-7",
+      "headline": "CLAT-UG 2027: Rajasthan High Court Declines Interim Relief Against Counselling, Seeks Clarity On Undertaking Before Delhi HC",
+      "summary": "The Rajasthan High Court on Tuesday (December 22) declined to grant interim relief against the counselling process for the Common Law Admission Test (CLAT) UG 2027, observing that the future of...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-directs-consortium-to-give-undertaking-similar-to-one-given-in-delhi-high-court-563711"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-23-8",
       "headline": "Courts Must Seek Evidence Of Income & Assets Before Fixing Permanent Alimony Ex Parte: Allahabad High Court",
       "summary": "The Allahabad High Court has held that filing a written application is the rule for the grant of permanent alimony under Section 25 of the Hindu Marriage Act, 1955. It held that no quantum of...",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
@@ -47,7 +116,7 @@
       ]
     },
     {
-      "id": "n-2026-12-22-4",
+      "id": "n-2026-12-23-9",
       "headline": "Order Rejecting Teacher's Salary Claim Must Be Tested On Reasons It Records, State Can't Add Fresh Grounds Through Counter Affidavit:…",
       "summary": "The Allahabad High Court has held that an order rejecting a teacher's claim for salary must be tested on the reasons recorded in it, and the authority cannot supplement or improve those reasons by...",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
@@ -60,20 +129,7 @@
       ]
     },
     {
-      "id": "n-2026-12-22-5",
-      "headline": "Delhi High Court allows disabled life convict to keep battery-operated kettle in jail on medical grounds",
-      "summary": "The Delhi High Court recently came to the aid of a diabetic disabled life convict by allowing him to keep a battery-operated kettle to heat water for medical reasons [ Rajinder @ Jinder vs State (NCT of Delhi) ]. Justice",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/delhi-high-court-allows-disabled-life-convict-to-keep-battery-operated-kettle-in-jail-on-medical-grounds"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-22-6",
+      "id": "n-2026-12-23-10",
       "headline": "Kerala High Court Asks State If Car Involved In Mangalapuram Rape Case Violated Motor Vehicle Rule On Tinted Glass",
       "summary": "The Kerala High Court has sought the State's response as to whether there was any violation of the Central Motor Vehicles on tinting of vehicle windows in the recent rape case of a schoolgirl inside a...",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
@@ -86,20 +142,7 @@
       ]
     },
     {
-      "id": "n-2026-12-22-7",
-      "headline": "Yusuf Pathan files defamation case before Delhi High Court against TMC MP Mahua Moitra",
-      "summary": "Former cricketer and Nationalist Citizens Party of India (NCPI) MP Yusuf Pathan has filed a defamation case against Trinamool Congress MP Mahua Moitra before the Delhi High Court after Moitra allegedly called him a \"trai",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/yusuf-pathan-files-defamation-case-before-delhi-high-court-against-tmc-mp-mahua-moitra"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-22-8",
+      "id": "n-2026-12-23-11",
       "headline": "Chemist Can't Be Booked For Cheating Without Allegation Of Knowingly Selling Spurious Medicine: P&H High Court",
       "summary": "The Punjab and Haryana High Court has quashed an FIR for cheating and forgery against a retail chemist accused of selling a spurious blood-pressure medicine. It held that evidence that a medicine may...",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
@@ -112,7 +155,7 @@
       ]
     },
     {
-      "id": "n-2026-12-22-9",
+      "id": "n-2026-12-23-12",
       "headline": "Hindi, English Versions Of 2017 Service Rules Differ On Educational Posts: Patna High Court Refers Issue To Bihar Govt",
       "summary": "The Patna HC has taken note of differences between the Hindi and English versions of the Lalit Narayan Mishra Institute of Economic Development and Social Change Service Conditions Rules, 2017, while...",
       "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
@@ -121,49 +164,6 @@
         {
           "name": "LiveLaw",
           "url": "https://www.livelaw.in/high-court/patna-high-court/patna-high-court-notes-differences-service-rules-retirement-age-dispute-education-department-563647"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-22-10",
-      "headline": "Grandparents Have Right To Visit & Maintain Association With Grand Children: Orissa High Court",
-      "summary": "The Orissa High Court has held that grandparents have legitimate right not only to visit their grandchild but also to maintain regular association with him, since their bonding ensures child's...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/orissa-high-court/orissa-high-court-grandparents-right-visit-maintain-association-grand-children-563720"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-22-11",
-      "headline": "Bombay High Court slams BMC for \"insensitive\" approach in Mumbai fish market relocation row",
-      "summary": "The Bombay High Court on Tuesday pulled up the Brihanmumbai Municipal Corporation (BMC) over the \"insensitive\" manner in which it handled the temporary shifting and amenities for fish traders [Chandrakant Suvarna & Ors. ",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/bombay-high-court-slams-bmc-for-insensitive-approach-in-mumbai-fish-market-relocation-row"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-22-12",
-      "headline": "Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90",
-      "summary": "The 30-share BSE Sensex dropped 446.26 points, or 0.54%, to settle at 82,831.56. During the day, it tanked 1,125.11 points, or 1.35%, to 82,152.71",
-      "why": "Corporate and market news feeds commercial, insolvency and regulatory work.",
-      "category": "Business",
-      "sources": [
-        {
-          "name": "Indian Express",
-          "url": "https://indianexpress.com/article/business/sensex-nifty-today-crude-oil-prices-11016748/"
-        },
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Industry/stock-markets-fall-for-second-day-amid-rising-crude-oil-prices-sensex-drops-446-points/article71844703.ece"
         }
       ]
     }
