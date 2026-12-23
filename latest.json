@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-23",
-  "updated": "2026-12-23T15:00:29.206Z",
-  "generator": "rules",
+  "date": "2026-12-24",
+  "updated": "2026-12-23T19:14:29.118Z",
+  "generator": "ai",
   "brief": [
     {
-      "id": "n-2026-12-23-1",
+      "id": "n-2026-12-24-1",
       "headline": "Chinakuri Mine Explosion: PIL In Supreme Court Seeks Judicial Inquiry Headed By Former SC Judge, CBI Probe",
-      "summary": "A PIL has been filed in the Supreme Court seeking an independent judicial inquiry headed by a former Supreme Court judge into the December 13 explosion at Chinakuri No. 3 Colliery in West Bengal,...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "Advocate Vishal Tiwari filed a PIL in the Supreme Court over the December 13 explosion at Chinakuri No. 3 Colliery in West Bengal. The petition seeks a judicial inquiry headed by a former Supreme Court judge and a CBI probe. It cites state obligations under Articles 14 and 21.",
+      "why": "It highlights judicial intervention under constitutional duties to enforce mine safety and protect workers in hazardous occupations.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +17,10 @@
       ]
     },
     {
-      "id": "n-2026-12-23-2",
+      "id": "n-2026-12-24-2",
       "headline": "Rule Of law And Limits Of Continuing Mandamus In Supreme Court's Jojari River Order",
-      "summary": "Rajasthan is the State which has an unspoken reverence for water and the landscape shaped by the Thar Desert; growing up here is understanding that water is not just a civic utility but a heritage...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "summary": "The Supreme Court issued an order monitoring pollution in Rajasthan's Jojari-Bandi-Luni river system caused by untreated industrial effluents. The bench of Justices Vikram Nath and Sandeep Mehta highlighted severe ecological risks affecting millions across Jodhpur, Pali, and Balotra.",
+      "why": "It demonstrates the use of continuing mandamus and the Public Trust Doctrine when state authorities fail to safeguard vital ecological lifelines.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,16 +30,51 @@
       ]
     },
     {
-      "id": "n-2026-12-23-3",
-      "headline": "Delhi High Court grants custody parole to Kuldeep Sengar in Unnao rape case for medical check-up",
-      "summary": "The Delhi High Court on Wednesday granted convicted former Uttar Pradesh MLA Kuldeep Singh Sengar custody parole on medical grounds in the Unnao rape case. A bench of Justices Prathiba M Singh and Vikas Mahajan directed ",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "id": "n-2026-12-24-3",
+      "headline": "LiveLaw High Courts Daily Highlights: December 23, 2026",
+      "summary": "The Allahabad High Court held that a private landlord-tenant dispute cannot become a PIL as a public trust suit under Section 92 CPC. In another matter, the Gauhati High Court ruled that an advocate cannot swear an affidavit on behalf of a client.",
+      "why": "It clarifies the strict boundaries of Section 92 CPC public trust suits and reinforces proper affidavit procedures for litigation counsel.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/delhi-high-court-grants-custody-parole-to-kuldeep-sengar-in-unnao-rape-case-for-medical-check-up"
-        },
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-23-2026-563885"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-24-4",
+      "headline": "Some Senior Police Officers, Bureaucrats Treat Personal Appearance Before Court As An Ego Issue: Allahabad High Court",
+      "summary": "The Allahabad High Court observed that certain senior police officers and bureaucrats treat court-ordered personal appearances as personal ego issues. Justice Arun Kumar Singh Deshwal made the remarks while hearing a dowry death bail plea involving delays in compliance.",
+      "why": "It warns public officials against disregarding judicial orders and emphasizes accountability to court summons in criminal proceedings.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-officers-personal-appearance-ego-issue-563872"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-24-5",
+      "headline": "UP Govt Spends Thousands Of Crores On Political Largesse But Finds ₹9 Crore For Judicial Infra 'Huge': High Court On 'E-Manu' Portal Delay",
+      "summary": "The Allahabad High Court criticised the UP government for calling ₹9 crore for the judicial e-Manu portal huge, while spending thousands of crores on political largesse. Justice Arun Kumar Singh Deshwal noted this while allowing bail in a dowry death case.",
+      "why": "It exposes judicial frustration over government delays in funding critical judicial infrastructure while maintaining large political expenditures.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-e-manu-portal-delay-political-largesse-563870"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-24-6",
+      "headline": "Unnao Rape Case: Delhi High Court Grants 7-Days Custody Parole To Kuldeep Singh Sengar On Medical Grounds",
+      "summary": "The Delhi High Court granted seven days of custody parole to expelled BJP MLA Kuldeep Singh Sengar on medical grounds. A division bench directed that Sengar, who is serving life imprisonment in the Unnao rape case, be taken to AIIMS for medical assessment.",
+      "why": "It shows the parameters under which convicts serving life imprisonment may be granted limited custody parole for medical evaluation.",
+      "category": "High Courts",
+      "sources": [
         {
           "name": "LiveLaw",
           "url": "https://www.livelaw.in/high-court/delhi-high-court/unnao-rape-case-delhi-high-court-grants-7-days-custody-parole-to-kuldeep-singh-sengar-on-medical-grounds-563830"
@@ -47,10 +82,10 @@
       ]
     },
     {
-      "id": "n-2026-12-23-4",
+      "id": "n-2026-12-24-7",
       "headline": "J&K&L High Court Refuses To Quash Rape Case Over Alleged False Promise Of Marriage, Says Both Parties Being Married Is A Matter For Trial",
-      "summary": "The Jammu & Kashmir and Ladakh High Court has refused to quash a rape and cheating case arising out of an alleged false promise of marriage, observing that the fact that both the accused and the...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Jammu & Kashmir and Ladakh High Court refused to quash a rape and cheating case over a false promise of marriage. Justice M.A. Chowdhary held that the fact that both parties were already married is a factual circumstance that must be examined by the trial court.",
+      "why": "It establishes that disputed factual defenses in false-promise rape cases cannot be decided in quashing petitions and require trial evidence.",
       "category": "High Courts",
       "sources": [
         {
@@ -60,10 +95,10 @@
       ]
     },
     {
-      "id": "n-2026-12-23-5",
+      "id": "n-2026-12-24-8",
       "headline": "Bombay High Court Allows Demolition Of 87-Year-Old Mumbai Building Once Home To Dawood Ibrahim, But Stays Order For 3 Weeks",
-      "summary": "The Bombay High Court on Wednesday (December 23) allowed the demolition of an 87-year-old building in Mumbai's Pakmodia Street, where fugitive gangster Dawood Ibrahim once lived with his family.A...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Bombay High Court dismissed a plea against the demolition of an 87-year-old Mumbai building where gangster Dawood Ibrahim once lived. The bench directed police assistance for the BMC's demolition work, but stayed its order for three weeks.",
+      "why": "It illustrates the court's willingness to clear dilapidated structures while temporarily staying demolition to allow parties to seek relief.",
       "category": "High Courts",
       "sources": [
         {
@@ -73,10 +108,10 @@
       ]
     },
     {
-      "id": "n-2026-12-23-6",
+      "id": "n-2026-12-24-9",
       "headline": "J&K&L High Court Dismisses Gynaecologist's Plea Against Winter Deployment To Native Gurez, Says She Should Serve Her Own Community",
-      "summary": "The Jammu & Kashmir and Ladakh High Court has strongly criticised a government gynaecologist for challenging her temporary deployment to Gurez during the winter months, observing that it was...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Jammu & Kashmir and Ladakh High Court dismissed a government gynaecologist's plea against her temporary winter deployment to native Gurez. The Division Bench criticised her for litigating to avoid duties, noting she belongs to the local Scheduled Tribe community.",
+      "why": "It underlines that public doctors, especially serving their native tribal communities, should not use litigation to evade duty postings.",
       "category": "High Courts",
       "sources": [
         {
@@ -86,10 +121,10 @@
       ]
     },
     {
-      "id": "n-2026-12-23-7",
+      "id": "n-2026-12-24-10",
       "headline": "Drug Prosecution Filed After Expiry Of Medicine Does Not Invalidate Proceedings If Manufacturer's Re-Testing Request Is Disputed: J&K&L…",
-      "summary": "Whether a pharmaceutical manufacturer had exercised its statutory right to seek re-analysis of a drug sample within the prescribed 28-day period cannot be decided by the High Court in proceedings for...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Jammu & Kashmir and Ladakh High Court held that drug prosecutions cannot be quashed merely because medicine expired if the re-testing request is disputed. Justice Shahzad Azeem ruled that such factual disputes must be resolved before the Trial Magistrate.",
+      "why": "It clarifies that statutory drug re-testing controversies are disputed facts requiring trial evidence rather than threshold Section 482 quashing.",
       "category": "High Courts",
       "sources": [
         {
@@ -99,10 +134,10 @@
       ]
     },
     {
-      "id": "n-2026-12-23-8",
+      "id": "n-2026-12-24-11",
       "headline": "Sabarimala: Kerala High Court Flags Waste Pile-Up, Water Shortage & Fake Darshan Passes Amid Heavy Pilgrim Influx",
-      "summary": "The Kerala High Court has directed the Pathanamthitta District Collector and the Additional District Magistrate (ADM) to take immediate steps to remove the huge accumulation of waste at Nilakkal and...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Kerala High Court directed authorities to immediately clear waste at Nilakkal and Sannidhanam during the Sabarimala pilgrimage season. A division bench warned that garbage accumulation threatens the environment and increases human-wildlife conflict risks.",
+      "why": "It shows judicial intervention to manage environmental sanitation and reduce wildlife risks during massive religious pilgrim influxes.",
       "category": "High Courts",
       "sources": [
         {
@@ -112,54 +147,15 @@
       ]
     },
     {
-      "id": "n-2026-12-23-9",
-      "headline": "Will entrust someone like Tukaram Mundhe to fix this: Bombay High Court to BMC on open drains",
-      "summary": "The Bombay High Court today expressed frustration over Mumbai’s drainage infrastructure and street-level waste management by the Brihanmumbai Municipal Corporation (BMC) [ Kannamwar Nagar & Ors v. BMC & Ors ]. A division",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/will-entrust-someone-like-tukaram-mundhe-to-fix-this-bombay-high-court-to-bmc-on-open-drains"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-23-10",
-      "headline": "Danish Shaikh moves Bombay High Court for bail in TCS Nashik sexual assault and conversion case",
-      "summary": "Danish Ejaj Shaikh, accused in the Tata Consultancy Services sexual assault and conversion case, has approached the Bombay High Court challenging denial of regular bail to him by a Nashik sessions court [Danish Ejaj Shai",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/danish-shaikh-moves-bombay-high-court-for-bail-in-tcs-nashik-sexual-assault-and-conversion-case"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-23-11",
+      "id": "n-2026-12-24-12",
       "headline": "Father Who Neglected Daughter For 16 Years Can't Deny Her Maintenance Citing Attainment Of Majority: Karnataka High Court",
-      "summary": "The Karnataka High Court rejected a father's plea to deny maintenance to his daughter on the ground that she had attained majority, noting that he had failed to provide for her throughout her...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "summary": "The Karnataka High Court held that a father who neglected his daughter for 16 years cannot refuse maintenance on the ground that she attained majority. Justice P. Sree Sudha upheld an order directing him to pay Rs 25,000 monthly until she marries or secures a job.",
+      "why": "It limits a father's ability to cite a daughter's majority to escape maintenance when he completely neglected to support her during childhood.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
           "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-rejects-fathers-plea-deny-maintenance-adult-daughter-563823"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-23-12",
-      "headline": "Kerala High Court Dismisses Appeal Against Order Allowing Visually Impaired Law Student To Use Computer, Screen Reader In CS Exam",
-      "summary": "All arrangements were already made to permit the use of computer and screen ready, it noted.",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-cs-exam-visually-impaired-computer-screen-reader-563831"
         }
       ]
     }
