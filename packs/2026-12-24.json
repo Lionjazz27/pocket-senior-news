@@ -1,164 +1,191 @@
 {
   "date": "2026-12-24",
-  "updated": "2026-12-23T22:05:05.064Z",
+  "updated": "2026-12-24T07:37:50.384Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-24-1",
-      "headline": "Chinakuri Mine Explosion: PIL In Supreme Court Seeks Judicial Inquiry Headed By Former SC Judge, CBI Probe",
-      "summary": "A PIL has been filed in the Supreme Court by advocate Vishal Tiwari seeking an independent judicial inquiry and CBI probe into the December 13 explosion at Chinakuri No. 3 Colliery in West Bengal.",
-      "why": "It highlights constitutional obligations under Articles 14 and 21 to protect workers in hazardous occupations and enforce mining safety.",
+      "headline": "Supreme Court Allows Woman With 7 Year Experience As Trademark Examiner To Be District Judge, Invokes Article 142 Powers",
+      "summary": "The Supreme Court used Article 142 to direct a Scheduled Caste woman's appointment as a District Judge in the 2022 Delhi Higher Judicial Service. She lacked the required 7 years of practice due to her time as a Trademark Examiner, but the Court acted given her academic brilliance.",
+      "why": "It shows the Supreme Court using Article 142 powers to override strict bar practice rules for judicial appointments in extraordinary cases.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/chinakuri-mine-explosion-pil-in-supreme-court-seeks-judicial-inquiry-headed-by-former-sc-judge-cbi-probe-563838"
+          "url": "https://www.livelaw.in/top-stories/supreme-court-allows-woman-with-7-year-experience-as-trademark-examiner-to-be-district-judge-invokes-article-142-powers-563902"
         }
       ]
     },
     {
       "id": "n-2026-12-24-2",
-      "headline": "Rule Of law And Limits Of Continuing Mandamus In Supreme Court's Jojari River Order",
-      "summary": "The Supreme Court delivered a reportable order on December 10, 2026, addressing the severe industrial contamination of the Jojari-Bandi-Luni river system in Rajasthan, noting ecological destruction around Jodhpur, Pali, and Balotra.",
-      "why": "It tests the limits of continuing mandamus and the Public Trust Doctrine when the State abandons its role in protecting ecosystems.",
+      "headline": "Can The Supreme Court Transfer Writ Petitions Challenging CLAT UG 2027 To Itself? Explained",
+      "summary": "Aspirants have filed multiple writ petitions in different High Courts challenging the CLAT UG 2027 exam over defective questions, answer key errors, and AI usage. Article 139A of the Constitution addresses the transfer of such multiple petitions.",
+      "why": "It highlights how Article 139A handles multiple conflicting high court litigations arising from nationwide entrance exam controversies.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/articles/rule-law-limits-continuing-mandamus-supreme-court-jojari-river-order-563728"
+          "url": "https://www.livelaw.in/top-stories/can-the-supreme-court-transfer-writ-petitions-challenging-clat-ug-2027-to-itself-explained-563919"
         }
       ]
     },
     {
       "id": "n-2026-12-24-3",
-      "headline": "LiveLaw High Courts Daily Highlights: December 23, 2026",
-      "summary": "The Allahabad High Court clarified that a private landlord-tenant dispute cannot be converted into a PIL, and the Gauhati High Court reiterated that advocates cannot swear affidavits on behalf of their clients.",
-      "why": "It outlines key procedural boundaries regarding Public Interest Litigations and affidavit requirements for legal practitioners.",
-      "category": "High Courts",
+      "headline": "PIL Jurisprudence Was Supreme Court's Attempt To Redeem Its Reputation & Moral Authority Lost During Emergency: Justice Nagarathna",
+      "summary": "Justice BV Nagarathna stated that the Supreme Court's evolution of Public Interest Litigation (PIL) jurisprudence sought to redeem its lost moral authority after the Emergency and ADM Jabalpur.",
+      "why": "It provides historical context on how judicial review and PIL jurisprudence evolved from the Supreme Court's post-Emergency reputation recovery.",
+      "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-23-2026-563885"
+          "url": "https://www.livelaw.in/top-stories/pil-jurisprudence-was-supreme-courts-attempt-to-redeem-its-reputation-moral-authority-lost-during-emergency-justice-nagarathna-563901"
         }
       ]
     },
     {
       "id": "n-2026-12-24-4",
-      "headline": "Some Senior Police Officers, Bureaucrats Treat Personal Appearance Before Court As An Ego Issue: Allahabad High Court",
-      "summary": "The Allahabad High Court observed that certain senior police officers and bureaucrats treat personal court appearances as ego issues and take judicial orders for granted, following delays in compliance regarding the e-Manu portal.",
-      "why": "It addresses judicial authority and administrative accountability when government officials fail to comply with court summons.",
+      "headline": "Chinese Visa Scam: ED Moves Delhi High Court Against Discharge Of Congress MP Karti Chidambaram In Money Laundering Case",
+      "summary": "The Enforcement Directorate moved the Delhi High Court to challenge the trial court order discharging MP Karti Chidambaram and others in a money laundering case related to a Chinese visa scam.",
+      "why": "It tracks high-stakes PMLA prosecution challenges and appellate scrutiny of trial court discharge orders involving public figures.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-officers-personal-appearance-ego-issue-563872"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/chinese-visa-scam-ed-moves-delhi-high-court-against-discharge-of-congress-mp-karti-chidambaram-in-money-laundering-case-563918"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/ed-moves-delhi-high-court-against-trial-court-order-discharging-karti-chidambaram-in-chinese-visa-scam"
         }
       ]
     },
     {
       "id": "n-2026-12-24-5",
-      "headline": "UP Govt Spends Thousands Of Crores On Political Largesse But Finds ₹9 Crore For Judicial Infra 'Huge': High Court On 'E-Manu' Portal Delay",
-      "summary": "The Allahabad High Court criticized the Uttar Pradesh government for delaying the e-Manu portal and claiming ₹9 crore for judicial infrastructure is a huge amount while spending thousands of crores on political largesse.",
-      "why": "It highlights judicial scrutiny over state fund allocation for judicial infrastructure versus political expenditures.",
+      "headline": "Allahabad High Court Allows 'The Wire' Editor Siddharth Varadarajan To Travel Abroad Without Seeking Trial Court Permission",
+      "summary": "The Allahabad High Court modified Siddharth Varadarajan's bail conditions, allowing 'The Wire' founding editor to travel abroad without prior trial court permission or passport surrender, subject to advance intimation.",
+      "why": "It illustrates the judicial relaxation of onerous bail conditions concerning foreign travel for journalists facing long-dormant cases.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-e-manu-portal-delay-political-largesse-563870"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/siddharth-varadarajan-foreign-travel-bail-conditions-allahabad-high-court-563916"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/allahabad-high-court-allows-siddharth-varadarajan-to-travel-abroad-without-seeking-trial-courts-permission"
         }
       ]
     },
     {
       "id": "n-2026-12-24-6",
-      "headline": "Unnao Rape Case: Delhi High Court Grants 7-Days Custody Parole To Kuldeep Singh Sengar On Medical Grounds",
-      "summary": "The Delhi High Court granted a seven-day custody parole on medical grounds to expelled BJP MLA Kuldeep Singh Sengar, directing his medical assessment at AIIMS after his life sentence appeal.",
-      "why": "It demonstrates the application of medical grounds in custody parole requests for convicted high-profile individuals.",
+      "headline": "Kerala High Court Directs State To Implement Decision To Rename Mental Health Centres Within One Month",
+      "summary": "The Kerala High Court dismissed a plea by the IMA and IPS challenging the State government's decision to rename Mental Health Centres as 'Regional Institute of Happiness and Wellness' as infructuous.",
+      "why": "It demonstrates how courts dispose of challenges to executive renaming decisions when subsequent state actions render the petitions infructuous.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/unnao-rape-case-delhi-high-court-grants-7-days-custody-parole-to-kuldeep-singh-sengar-on-medical-grounds-563830"
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-mental-health-centre-rename-563923"
         }
       ]
     },
     {
       "id": "n-2026-12-24-7",
-      "headline": "J&K&L High Court Refuses To Quash Rape Case Over Alleged False Promise Of Marriage, Says Both Parties Being Married Is A Matter For Trial",
-      "summary": "The Jammu & Kashmir and Ladakh High Court refused to quash a rape and cheating case based on an alleged false promise of marriage, ruling that the fact that both parties were married must be examined during trial.",
-      "why": "It establishes that disputed factual pleas like prior marriages must be tested through evidence at trial rather than quashing FIRs.",
+      "headline": "Calcutta High Court Acquits Woman Convicted Of Abetting Husband's Suicide, Says 'Go And Die' Remark During Quarrel Not Instigation",
+      "summary": "The Calcutta High Court acquitted a woman convicted of abetting her husband's suicide, holding that casually telling someone to \"go and die\" during a quarrel does not constitute abetment under Section 306 IPC.",
+      "why": "It clarifies the legal threshold for abetment of suicide under Section 306 IPC, distinguishing casual utterances in quarrels from instigation.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/both-parties-being-married-is-a-matter-for-trial-in-rape-case-over-promise-of-marriage-jkl-high-court-refuses-to-quash-fir-563779"
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-acquits-woman-convicted-of-abetting-husbands-suicide-says-go-and-die-remark-during-quarrel-not-instigation-563893"
         }
       ]
     },
     {
       "id": "n-2026-12-24-8",
-      "headline": "Bombay High Court Allows Demolition Of 87-Year-Old Mumbai Building Once Home To Dawood Ibrahim, But Stays Order For 3 Weeks",
-      "summary": "The Bombay High Court allowed the demolition of an 87-year-old Mumbai building on Pakmodia Street formerly lived in by Dawood Ibrahim, while staying the order for three weeks.",
-      "why": "It shows the court balancing municipal demolition orders with temporary stays to manage law and order.",
+      "headline": "CLAT 2027: Karnataka High Court defers hearing in plea challenging answer key",
+      "summary": "The Karnataka High Court deferred the hearing in a plea challenging the CLAT UG 2027 final answer key until the second week of January 2027, noting that admissions counselling was delayed.",
+      "why": "It tracks judicial management of time-sensitive academic entrance exam litigations affecting nationwide professional course admissions.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-allows-demolition-of-87-year-old-mumbai-building-once-home-to-dawood-ibrahim-but-stays-order-for-3-weeks-563818"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/clat-2027-karnataka-high-court-defers-hearing-in-plea-challenging-answer-key"
         }
       ]
     },
     {
       "id": "n-2026-12-24-9",
-      "headline": "J&K&L High Court Dismisses Gynaecologist's Plea Against Winter Deployment To Native Gurez, Says She Should Serve Her Own Community",
-      "summary": "The J&K&L High Court criticized a government gynaecologist for challenging her temporary winter deployment to her native Gurez, stating professionals should serve their own communities.",
-      "why": "It addresses professional accountability and dismisses attempts by public servants to avoid legitimate deployment duties.",
+      "headline": "J&K&L High Court Dismisses Plea For Rs 1 Crore Over Arm Lost To 1992 Electric Shock, Citing 34-Year Delay",
+      "summary": "The Jammu & Kashmir and Ladakh High Court dismissed a plea seeking ₹1 crore compensation for an arm lost in a 1992 electric shock, citing an unexplained delay of over three decades.",
+      "why": "It emphasizes the application of laches and reasonable delay principles when petitioners invoke extraordinary writ jurisdiction after decades.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/completely-distressing-jk-high-court-criticises-gynaecologist-for-challenging-temporary-deployment-to-snowbound-gurez-says-she-was-shirking-duty-563789"
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-dismisses-plea-for-rs-1-crore-over-arm-lost-to-1992-electric-shock-citing-34-year-delay-563920"
         }
       ]
     },
     {
       "id": "n-2026-12-24-10",
-      "headline": "Drug Prosecution Filed After Expiry Of Medicine Does Not Invalidate Proceedings If Manufacturer's Re-Testing Request Is Disputed: J&K&L…",
-      "summary": "The J&K&L High Court held that whether a pharmaceutical manufacturer sought re-analysis within 28 days cannot be decided in quashing proceedings when the request's receipt is disputed.",
-      "why": "It prevents High Courts from conducting mini-trials at the threshold stage to resolve foundational factual controversies.",
+      "headline": "'Absence Of Reasons Or Prior Hearing Does Not Invalidate Removal': Patna High Court Dismisses Expelled JD(U) Leader's Plea",
+      "summary": "The Patna High Court dismissed a former JD(U) leader's plea, holding that the absence of reasons or a prior hearing does not invalidate the removal of a nominee holding a post at the pleasure of the authority.",
+      "why": "It clarifies the administrative law limits and procedural safeguards applicable to the removal of persons holding posts at pleasure.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/drug-prosecution-filed-after-expiry-of-medicine-does-not-automatically-invalidate-proceedings-if-manufacturers-re-testing-request-is-disputed-jk-high-court-563786"
+          "url": "https://www.livelaw.in/high-court/patna-high-court/patna-high-court-dismisses-jd-expelled-leader-plea-removal-bihar-rajya-nagrik-parishad-563782"
         }
       ]
     },
     {
       "id": "n-2026-12-24-11",
-      "headline": "Sabarimala: Kerala High Court Flags Waste Pile-Up, Water Shortage & Fake Darshan Passes Amid Heavy Pilgrim Influx",
-      "summary": "The Kerala High Court directed authorities to remove waste accumulation at Nilakkal and Sannidhanam and constitute a water committee during the heavy Sabarimala pilgrim influx.",
-      "why": "It underscores judicial intervention in environmental protection and public health management during mass religious pilgrimages.",
+      "headline": "Disability Certificates Must Conform To RPwD Act & Prescribed Guidelines: Karnataka High Court Warns Medical Boards Against Non-Compliance",
+      "summary": "The Karnataka High Court warned Medical Boards that disciplinary action will be initiated if disability certificates are not issued strictly in line with the RPwD Act, 2017 Rules, and court guidelines.",
+      "why": "It highlights judicial enforcement of statutory compliance and guidelines by medical boards issuing disability certificates under the RPwD Act.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-urgent-waste-clearance-at-nilakkal-and-sannidhanam-sabarimala-563840"
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-warns-action-against-medical-boards-including-members-disability-certificates-563917"
         }
       ]
     },
     {
       "id": "n-2026-12-24-12",
-      "headline": "Father Who Neglected Daughter For 16 Years Can't Deny Her Maintenance Citing Attainment Of Majority: Karnataka High Court",
-      "summary": "The Karnataka High Court ruled that a father who neglected his daughter throughout her childhood cannot deny her maintenance under Section 125 CrPC simply because she attained majority.",
-      "why": "It protects dependent children's maintenance rights against defaulting parents seeking technical exemptions upon majority.",
-      "category": "High Courts",
+      "headline": "U.S., China agree to extend their trade truce for 6 months until July",
+      "summary": "The United States and China agreed to extend their six-month trade truce until July 2027 to preserve low tariffs amid ongoing economic tensions and technology export controls.",
+      "why": "It provides international trade update context regarding global tariff truces and bilateral export control policies.",
+      "category": "World",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-rejects-fathers-plea-deny-maintenance-adult-daughter-563823"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
   ],
+  "judgment": {
+    "title": "Supreme Court Appointment of District Judge (Bindu Case)",
+    "court": "Supreme Court of India",
+    "date": "reported 2026-12-24",
+    "facts": "A woman from the Scheduled Caste category applied for the Delhi Higher Judicial Service direct recruitment quota. She cleared the prelims, mains, and interview, but was rejected because her time spent working as an Examiner of Trademarks could not be counted toward the mandatory 7 years of continuous practice at the bar under Rule 9(2) of the Delhi Higher Judicial Services Rules, 1970. Her writ petition was dismissed by the Delhi High Court,…",
+    "issue": "Whether experience as an Examiner of Trademarks can count as practice at the bar for a District Judge appointment, and whether the Supreme Court should invoke Article 142 to grant relief despite the 7-year continuous practice requirement.",
+    "holding": "The Supreme Court held that experience as an Examiner of Trademark cannot count as practice at the bar, but invoked its special powers under Article 142 to direct her appointment as a District Judge considering her academic brilliance and extraordinary facts.",
+    "why": "It highlights the scope of Article 142 powers to bypass strict eligibility criteria in judicial service appointments for exceptionally qualified candidates.",
+    "sources": [
+      {
+        "name": "LiveLaw",
+        "url": "https://www.livelaw.in/top-stories/supreme-court-allows-woman-with-7-year-experience-as-trademark-examiner-to-be-district-judge-invokes-article-142-powers-563902"
+      }
+    ]
+  },
   "items": []
 }
