@@ -1,177 +1,185 @@
 {
   "date": "2026-12-25",
-  "updated": "2026-12-24T22:09:37.609Z",
+  "updated": "2026-12-25T07:51:59.608Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-25-1",
-      "headline": "Supreme Court Gives UP Police One Week to Trace Child Missing Since 2024 In Hospital Trafficking Case",
-      "summary": "The Supreme Court gave UP Police one week to trace a child missing in a Varanasi hospital trafficking case since December 2024. Justice J.B. Pardiwala and Justice K. Vinod Chandran heard the hospital manager's bail plea on December 16.",
-      "why": "It shows the apex court's strict intervention in child trafficking and personal liberty matters.",
-      "category": "Supreme Court",
+      "headline": "Delhi Court Refuses FIR Against Assam CM Himanta Biswa Sarma Over 'Hindu Nation' Remark; Says Speech Must Be Seen In Context",
+      "summary": "A Delhi Court dismissed a plea by social activist Harsh Mander seeking an FIR against Assam CM Himanta Biswa Sarma over alleged hate speech during a 2025 Delhi election rally. Additional Chief Judicial Magistrate Vinod Joshi held that the remarks, viewed in context, disclosed no cognizable offense under the BNS.",
+      "why": "It highlights judicial scrutiny on the context of political speeches when evaluating hate speech complaints and FIR requests.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-up-police-one-week-trace-child-missing2024-alleged-hospital-trafficking-case-563940"
+          "url": "https://www.livelaw.in/news-updates/court-refuses-to-order-fir-against-assam-cm-himanta-biswa-sarma-over-alleged-hate-speech-during-2025-delhi-poll-campaign-564036"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/india-is-a-hindu-nation-remark-by-himanta-biswa-sarma-not-hate-speech-delhi-court-refuses-to-order-fir"
         }
       ]
     },
     {
       "id": "n-2026-12-25-2",
-      "headline": "Can The Supreme Court Transfer Writ Petitions Challenging CLAT UG 2027 To Itself? Explained",
-      "summary": "Article 139A of the Constitution addresses the transfer of multiple writ petitions challenging exams like CLAT UG 2027 from various High Courts. CLAT UG 2027 faced controversies over defective questions and AI use.",
-      "why": "It highlights constitutional mechanisms used to resolve conflicting litigations across multiple high courts.",
-      "category": "Supreme Court",
+      "headline": "Can Married Woman Facing Cruelty Be Denied Termination Of Pregnancy For Want Of Divorce Decree?: Bombay High Court Remarks",
+      "summary": "The Bombay High Court's Full Bench expressed reservations over a division bench order denying a married woman's medical termination of pregnancy request due to lack of a divorce decree, while she faces cruelty and harassment.",
+      "why": "It addresses women's reproductive rights and access to medical termination amidst ongoing matrimonial disputes.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/can-the-supreme-court-transfer-writ-petitions-challenging-clat-ug-2027-to-itself-explained-563919"
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-termination-of-pregnancy-cruelty-divorce-564045"
         }
       ]
     },
     {
       "id": "n-2026-12-25-3",
-      "headline": "No Religious Guru 'Vijay' Or Chief Minister Accompanied CJI Surya Kant During Tirupati Visit : Supreme Court Rebuts Reports",
-      "summary": "The Supreme Court issued a press release on December 24 refuting media reports that CJI Surya Kant was accompanied by a religious guru or state Chief Minister during his private Tirupati temple visit.",
-      "why": "It clarifies official records and addresses misleading media reports involving the judiciary.",
-      "category": "Supreme Court",
+      "headline": "Prior Friendship Doesn't Imply Consent To Subsequent Advances: Allahabad High Court Upholds Man's Conviction For Outraging Woman's Modesty",
+      "summary": "The Allahabad High Court held that a previous acquaintance, friendship, or message exchange between an accused and a victim does not imply consent to subsequent acts or displace the intention required under Section 354 IPC.",
+      "why": "It clarifies that prior friendships do not excuse sexual harassment or outraging a woman's modesty.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/no-religious-guru-vijay-or-chief-minister-accompanied-cji-surya-kant-during-tirupati-visit-supreme-court-rebuts-reports-563935"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-previous-acquaintance-accused-victim-consent-criminal-force-564022"
         }
       ]
     },
     {
       "id": "n-2026-12-25-4",
-      "headline": "Plea In Madras High Court Seeks Retired Supreme Court Judge-Led Panel To Curb 'Accused-Friendly' Policing In State",
-      "summary": "An advocate filed a PIL in the Madras High Court seeking a retired Supreme Court judge-led panel to regulate police and prevent 'accused-friendly' stations. Justice V Lakshminarayanan directed the registry to post it before the Chief Justice's bench.",
-      "why": "It tests the judiciary's power to issue systemic guidelines for police administration via PILs.",
+      "headline": "'Utmost Commendation': Allahabad High Court Lauds NOIDA DM Medha Roopam For Dutifully Executing UP RERA Recovery Certificates",
+      "summary": "The Allahabad High Court recorded its utmost commendation for NOIDA District Magistrate Medha Roopam for dutifully executing recovery certificates issued by the UP RERA.",
+      "why": "It highlights administrative accountability and judicial appreciation for the execution of real estate recovery orders.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-plea-committee-comprehensive-guidelines-regulate-police-563996"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-lauds-noida-dm-medha-roopam-up-rera-recovery-certificates-564042"
         }
       ]
     },
     {
       "id": "n-2026-12-25-5",
-      "headline": "Supreme Court Restores Hyderabad Methodist Church Bishop Till HC Division Bench Decides Appeal",
-      "summary": "The Supreme Court restored a Telangana High Court single judge's judgment that set aside the suspension of Bishop A Simeon by the Methodist Church. Justice PS Narasimha and Justice N Kotiswar Singh ordered status quo.",
-      "why": "It clarifies interim relief standards in church administration and internal management disputes.",
+      "headline": "'No Work No Pay' Can't Be Invoked To Deny Back Wages To Govt Employee Dismissed On Conviction Which Was Later Set Aside: Allahabad High…",
+      "summary": "The Allahabad High Court held that a government servant dismissed solely upon a criminal conviction who is later acquitted cannot be denied back wages by applying the 'no work, no pay' principle.",
+      "why": "It protects the financial rights of acquitted government servants regarding back wages for the period kept out of service.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-restores-hyderabad-methodist-church-bishop-till-hc-division-bench-decides-appeal-563934"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-employee-dismissed-conviction-acquitted-appeal-denied-salary-564020"
         }
       ]
     },
     {
       "id": "n-2026-12-25-6",
-      "headline": "LiveLaw High Courts Daily Highlights: December 24, 2026",
-      "summary": "The Delhi High Court faced an ED plea against the discharge of Karti Chidambaram in the Chinese Visa scam. The High Court also noted Talaq-e-Hasan is not punishable under the Triple Talaq law.",
-      "why": "It tracks key High Court rulings on anti-money laundering and personal law enactments.",
+      "headline": "Tattoo Removal Scar Cannot Be Ground To Declare CAPF Candidate Medically Unfit: Calcutta High Court",
+      "summary": "The Calcutta High Court set aside medical board findings and held that a tattoo removal scar cannot alone render a candidate medically unfit for Central Armed Police Forces recruitment.",
+      "why": "It prevents arbitrary medical disqualifications in uniformed services based solely on minor tattoo removal scars.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-24-2026-564016"
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-tattoo-removal-scar-cannot-be-ground-to-declare-capf-recruitment-candidate-medically-unfit-564025"
         }
       ]
     },
     {
       "id": "n-2026-12-25-7",
-      "headline": "Kerala High Court Stays Direction Granting Reporter TV One Month's Breathing Time If Centre Refuses To Renew Its Licence",
-      "summary": "The Kerala High Court stayed a single judge's order granting Reporter TV one month's breathing time against MIB actions. A division bench heard the appeal filed by Sabu M. Jacob regarding the channel's licence.",
-      "why": "It deals with media licensing disputes and administrative action protections under broadcasting laws.",
+      "headline": "Writ petition against Delhi Gymkhana Club maintainable after Centre took over its management: Delhi High Court",
+      "summary": "The Delhi High Court held that writ petitions against the Delhi Gymkhana Club are maintainable because the Central Government took over its management pursuant to NCLT orders.",
+      "why": "It clarifies the maintainability of writ petitions against bodies whose management has been assumed by the Central Government.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-reporter-tv-mib-show-cause-notice-564013"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/writ-petition-against-delhi-gymkhana-club-maintainable-after-centre-took-over-its-management-delhi-high-court"
         }
       ]
     },
     {
       "id": "n-2026-12-25-8",
-      "headline": "Criminal Accountability For AI-Enabled Crimes A 'Larger & Emerging Question Of Law': P&H High Court Urges Centre & States To Act",
-      "summary": "The Punjab and Haryana High Court called criminal accountability for AI-enabled crimes a major emerging question of law. Justice Alok Jain urged Union and State governments to act while dismissing bail pleas in a cyber fraud case.",
-      "why": "It highlights the evolving legal challenges posed by artificial intelligence in criminal jurisprudence.",
+      "headline": "Calcutta High Court uses AI to reconstruct crime scene in murder case",
+      "summary": "The Calcutta High Court used Artificial Intelligence to reconstruct a crime scene in a murder case after the investigating officer failed to provide crucial details in his sketch.",
+      "why": "It demonstrates the innovative judicial use of AI and computer-generated evidence to reconstruct crime scenes.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-urges-union-states-to-act-criminal-accountability-for-ai-enabled-crimes-a-larger-and-emerging-question-of-law-564003"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-in-murder-case"
         }
       ]
     },
     {
       "id": "n-2026-12-25-9",
-      "headline": "P&H High Court Seeks Reasons For Delay In Setting Up POCSO, CBI, NDPS & PMLA Courts",
-      "summary": "The Punjab and Haryana High Court directed the Centre and Chandigarh Administration to explain delays in setting up POCSO, CBI, NDPS, PMLA, and Family courts. The court reviewed pending infrastructure recommendations.",
-      "why": "It emphasizes judicial oversight on the executive's delay in setting up specialized criminal courts.",
+      "headline": "MP High Court Allows Husband To Produce Secret Recording Of Wife's Conversation With Mother In Divorce Proceedings",
+      "summary": "The Madhya Pradesh High Court held that telephonic conversations cannot be excluded as evidence in Family Court merely because they were recorded without the other participant's consent, citing Section 14 of the Family Courts Act.",
+      "why": "It expands the admissibility of covertly recorded telephonic evidence in family law proceedings.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-seeks-reasons-for-years-of-delay-on-pocso-cbi-ndps-courts-564000"
+          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-indian-evidence-act-puts-no-absolute-bar-on-admissibility-of-telephonic-conversation-recorded-without-knowledge-or-consent-of-parties-564021"
         }
       ]
     },
     {
       "id": "n-2026-12-25-10",
-      "headline": "Those Managing Public Temple Can't Exclude Devotees From Worship On Grounds Of Caste Or Community: Madras High Court",
-      "summary": "The Madras High Court held that public temple managers cannot exclude eligible devotees based on caste or community. Justice Govindarajan Thilakavadi distinguished between the right to manage and the right to worship.",
-      "why": "It reinforces non-discrimination and equality of access in places of public worship.",
+      "headline": "Noida Workers' Protest",
+      "summary": "The Allahabad High Court granted bail to journalist Satyam Verma and student activist Akriti Choudhary over the April 2026 Noida workers' protest, noting electronic support alone did not show involvement in unrest.",
+      "why": "It safeguards free expression and digital support for protests against arbitrary criminal culpability.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-temple-management-private-persons-no-right-exclude-devotees-worshipping-563998"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-noida-workers-protest-satyam-verma-akriti-chaudhary-unrest-564032"
         }
       ]
     },
     {
       "id": "n-2026-12-25-11",
-      "headline": "Bombay High Court Full Bench Suo Motu Stays Single Judge's Directions Discouraging Lawyers From Seeking Pass Overs",
-      "summary": "A full bench of the Bombay High Court stayed a single judge's directive that barred advocates from seeking pass-overs. The full bench ruled that the single judge lacked administrative powers to issue such a practice note.",
-      "why": "It clarifies the administrative powers of single judges versus full benches regarding court practice.",
+      "headline": "West Bengal mine blast: Calcutta High Court orders preservation of records, seeks details on ₹99 lakh compensation",
+      "summary": "The Calcutta High Court directed authorities to preserve records and electronic data relating to a mine blast in Asansol's Chinakuri that killed at least 50 workers, while seeking compensation details.",
+      "why": "It ensures the preservation of vital evidence in industrial disasters involving massive worker casualties.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-full-bench-decide-stays-single-judge-adverse-order-563997"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/west-bengal-mine-blast-calcutta-high-court-orders-preservation-of-records-seeks-details-on-99-lakh-compensation"
         }
       ]
     },
     {
       "id": "n-2026-12-25-12",
-      "headline": "Allahabad High Court Allows UPPSC's Appeals Against Verdicts Quashing PCS-2024 Final Result, PCS-2025 & APO-2025 Prelims",
-      "summary": "The Allahabad High Court allowed UPPSC appeals, setting aside single-judge verdicts that quashed results for PCS-2024, PCS-2025, and APO-2025. Justices Saumitra Dayal Singh and Swarupama Chaturvedi delivered the verdict.",
-      "why": "It resolves major recruitment controversies concerning reservation rules and candidate migration in Uttar Pradesh.",
+      "headline": "J&K&L High Court Quashes Road Accident Case Against Man Falsely Charged As Truck Driver, Orders Probe Against Police Officials",
+      "summary": "The J&K&L High Court quashed criminal proceedings against a man falsely charge-sheeted as a truck driver in a 2016 road accident despite witness testimony, and ordered a probe against police officials.",
+      "why": "It penalizes investigative malpractice and protects citizens from abusive and fabricated criminal prosecutions.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/allahabad-hc-allows-uppsc-appeals-pcs-2024-pcs-2025-apo-2025-563932"
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-quashes-fir-against-man-named-as-truck-driver-despite-eyewitnesses-identifying-someone-else-orders-ssp-probe-into-police-conduct-563892"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Sabu M. Jacob v. Indo Asian News Channel Pvt. Ltd. & Ors.",
-    "court": "Kerala High Court",
+    "title": "Harsh Mander v. State (Delhi Court)",
+    "court": "Additional Chief Judicial Magistrate, Rouse Avenue…",
     "date": "reported 2026-12-25",
-    "facts": "The MIB issued a show cause notice to Reporter TV after the MHA denied security clearance to Indo Asian News Channel Pvt. Ltd. A Single Bench permitted MIB to proceed with the notice but ordered that any adverse order must be kept in abeyance for a month to allow the channel to challenge it. Sabu M. Jacob appealed against this one-month breathing time direction.",
-    "issue": "Whether the Single Bench was justified in granting a one-month breathing time to the news channel before any adverse order on the show cause notice could take effect.",
-    "holding": "The Division Bench stayed the Single Bench's direction granting one month's breathing time to Reporter TV.",
-    "why": "It clarifies the limits of judicial relief against administrative show-cause notices in media licensing.",
+    "facts": "Social activist Harsh Mander filed a plea seeking an FIR against Assam Chief Minister Himanta Biswa Sarma over alleged hate speech targeting the Muslim community during a 2025 Delhi Assembly election rally in Babarpur. Mander alleged Sarma made inflammatory remarks accusing former Delhi CM Arvind Kejriwal of prioritizing financial assistance to Muslim religious leaders over Hindu priests, claiming India was a Hindu nation, advising madrasa…",
+    "issue": "Whether Assam CM Himanta Biswa Sarma's election campaign remarks disclosed a cognizable offence under the Bharatiya Nyaya Sanhita to warrant the registration of an FIR.",
+    "holding": "The Court held that no cognizable offence was disclosed in the complaint, observing that the alleged offending statements, when considered in the context of the entire speech, did not attract penal provisions of the BNS, and dismissed the plea.",
+    "why": "It provides a key judicial benchmark on evaluating political speech and context when deciding petitions for criminal registration.",
     "sources": [
       {
         "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-reporter-tv-mib-show-cause-notice-564013"
+        "url": "https://www.livelaw.in/news-updates/court-refuses-to-order-fir-against-assam-cm-himanta-biswa-sarma-over-alleged-hate-speech-during-2025-delhi-poll-campaign-564036"
+      },
+      {
+        "name": "Bar & Bench",
+        "url": "https://www.barandbench.com/news/india-is-a-hindu-nation-remark-by-himanta-biswa-sarma-not-hate-speech-delhi-court-refuses-to-order-fir"
       }
     ]
   },
