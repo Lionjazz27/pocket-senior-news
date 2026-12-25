@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-25",
-  "updated": "2026-12-25T14:59:03.265Z",
+  "date": "2026-12-26",
+  "updated": "2026-12-25T18:55:01.427Z",
   "generator": "ai",
   "brief": [
     {
-      "id": "n-2026-12-25-1",
+      "id": "n-2026-12-26-1",
       "headline": "Supreme Court's 2026 Rulings On Compensation For Illegal Detention, Custodial Death",
-      "summary": "In 2026, the Supreme Court issued multiple orders directing compensation for loss of liberty, illegal detention, arbitrary preventive detention, prolonged incarceration leading to acquittal, and custodial death.",
-      "why": "It outlines key judicial precedents on state accountability for human rights violations and arbitrary custodial actions.",
+      "summary": "In 2026, the Supreme Court passed several orders directing compensation for loss of liberty and abuse of power. The cases involved arbitrary preventive detention, custody despite bail, prolonged incarceration, and custodial death.",
+      "why": "It highlights judicial enforcement of compensation for liberty violations and abuse of power.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,27 +17,10 @@
       ]
     },
     {
-      "id": "n-2026-12-25-2",
-      "headline": "Calcutta High Court Grants Relief To Abhishek Banerjee's PA Sumit Roy In Two Cases Over Violation Of 24-Hour Production Rule",
-      "summary": "The Calcutta High Court declared the arrest of Sumit Roy illegal, holding that serving a production warrant on an accused already in judicial custody constitutes detention, triggering Article 22(2)'s 24-hour magistrate production rule.",
-      "why": "It clarifies the exact point when constitutional safeguards apply upon executing production warrants on jailed individuals.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-orders-release-of-abhishek-banerjees-pa-sumit-roy-over-violation-of-24-hour-production-rule-564015"
-        },
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-grants-bail-to-tmc-mp-abhishek-banerjees-aide-sumit-roy-in-two-cases-denies-relief-in-two-others"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-25-3",
+      "id": "n-2026-12-26-2",
       "headline": "Delhi riots: Karkardooma court acquits six accused in rioting, murder cases",
-      "summary": "A Delhi court at Karkardooma acquitted six men in two murder and rioting cases stemming from the 2020 Delhi riots, citing unreliable eyewitnesses and contradictory call detail records.",
-      "why": "It underscores the necessity of consistent witness testimony and credible evidence in securing criminal convictions.",
+      "summary": "On December 25, 2026, Additional Sessions Judge Parveen Singh of the Karkardooma court in Delhi acquitted six accused in two murder and rioting cases related to the 2020 Delhi riots. The Court cited unreliable witnesses, call record contradictions, and irreconcilable testimony differences.",
+      "why": "It highlights how critical examination of witness credibility and call records can dismantle a prosecution case.",
       "category": "High Courts",
       "sources": [
         {
@@ -51,75 +34,23 @@
       ]
     },
     {
-      "id": "n-2026-12-25-4",
-      "headline": "Lawyer moves Bombay High Court challenging suspension of his WhatsApp account",
-      "summary": "The Nagpur Bench of the Bombay High Court issued notices to the Central government and WhatsApp regarding a petition filed by a former bar association president whose account was disabled without prior notice.",
-      "why": "It raises questions on digital platform accountability and due process in arbitrary account suspensions.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/lawyer-moves-bombay-high-court-challenging-suspension-of-his-whatsapp-account"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-25-5",
-      "headline": "J&K&L High Court Directs JDA To Reconsider Land Allotment To Man Displaced For Tawi Flood Rehabilitation",
-      "summary": "The J&K&L High Court directed the Jammu Development Authority to reconsider land allotment for a man whose land was taken for 1988 flood rehabilitation, noting he deserved rehabilitation even if he held State land.",
-      "why": "It reinforces rehabilitation rights for citizens displaced by state projects regardless of land title nuances.",
+      "id": "n-2026-12-26-3",
+      "headline": "LiveLaw High Courts Daily Highlights: December 25, 2026",
+      "summary": "The Bombay High Court Daily Highlights for December 25, 2026, note that a full bench allowed a married woman to terminate a 23-week pregnancy. They also granted interim protection to a Bigg Boss contestant.",
+      "why": "It tracks key daily legal developments and bench rulings across different subject matters.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/even-if-he-held-only-state-land-man-displaced-for-tawi-river-rehabilitation-must-be-considered-for-alternate-land-jkl-high-court-to-jda-563891"
+          "url": "https://www.livelaw.in/high-court/high-courts-daily-highlights-december-25-2026-564082"
         }
       ]
     },
     {
-      "id": "n-2026-12-25-6",
-      "headline": "J&K&L High Court Quashes Road Accident Case Against Man Falsely Charged As Truck Driver, Orders Probe Against Police Officials",
-      "summary": "The J&K&L High Court quashed a 2016 road accident case against a man wrongly charged as a truck driver despite police witnesses naming someone else, and ordered a probe against police officials.",
-      "why": "It highlights judicial scrutiny against investigating agencies fabricating charge-sheets and penalizes abuse of process.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-quashes-fir-against-man-named-as-truck-driver-despite-eyewitnesses-identifying-someone-else-orders-ssp-probe-into-police-conduct-563892"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-25-7",
-      "headline": "J&K&L High Court Upholds Detention Of Man Accused Of Being Part Of '16-Gujjar Gang'; Notes Allegations Of Extortion, Cyber Scams",
-      "summary": "The J&K&L High Court upheld the preventive detention of a man linked to the '16-Gujjar gang', noting that activities like extortion and cyber scams threaten public order.",
-      "why": "It defines the parameters of preventive detention for organized crime elements threatening public peace.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-upholds-psa-detention-of-man-accused-of-being-part-of-16-gujjar-gang-notes-allegations-of-extortion-cyber-scams-and-youth-recruitment-563890"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-25-8",
-      "headline": "Madras High Court orders police protection for Chidambaram temple rituals amid row over covering deity",
-      "summary": "The Madras High Court directed police protection for Podhu Deekshithars to conduct the Chidambaram Nataraja temple festival rituals free from protests interfering with custom.",
-      "why": "It balances the right to protest against the protected practice of religious customs.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/madras-high-court-orders-police-protection-for-chidambaram-temple-rituals-amid-row-over-covering-deity"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-25-9",
+      "id": "n-2026-12-26-4",
       "headline": "Bombay High Court Full Bench Allows Married Woman To Terminate 23-Week Pregnancy Denied Earlier For Want Of Divorce Decree",
-      "summary": "A full bench of the Bombay High Court permitted a married woman to terminate a 23-week pregnancy, overturning a division bench's ruling requiring a formal divorce decree for changed marital status under MTP rules.",
-      "why": "It reinterprets medical termination of pregnancy rules regarding marital status changes.",
+      "summary": "On December 25, 2026, a full bench of the Bombay High Court permitted a married woman to terminate her 23-week pregnancy. The Court held that a previous division bench order denying relief based on lack of a divorce decree was incorrect.",
+      "why": "It clarifies medical termination of pregnancy rules regarding marital status and divorce petitions.",
       "category": "High Courts",
       "sources": [
         {
@@ -129,36 +60,62 @@
       ]
     },
     {
-      "id": "n-2026-12-25-10",
-      "headline": "J&K High Court to examine LG’s Power to frame rules without Presidential authorisation under Article 239",
-      "summary": "The J&K&L High Court agreed to examine whether the Lieutenant Governor of J&K can frame rules under a parliamentary act without presidential authorization under Article 239.",
-      "why": "It addresses significant constitutional questions regarding the rule-making powers of Union Territory administrators.",
+      "id": "n-2026-12-26-5",
+      "headline": "J&K&L High Court Directs JDA To Reconsider Land Allotment To Man Displaced For Tawi Flood Rehabilitation",
+      "summary": "The Jammu & Kashmir and Ladakh High Court directed the Jammu Development Authority to reconsider land allotment for a man displaced by 1988 floods and Tawi bridge construction. Justice M.A. Chowdhary held he required rehabilitation despite possessing state land.",
+      "why": "It reinforces the state's obligation to rehabilitate citizens displaced for public infrastructure projects.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/jk-high-court-to-examine-lgs-power-to-frame-rules-without-presidential-authorisation-under-article-239"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/even-if-he-held-only-state-land-man-displaced-for-tawi-river-rehabilitation-must-be-considered-for-alternate-land-jkl-high-court-to-jda-563891"
         }
       ]
     },
     {
-      "id": "n-2026-12-25-11",
-      "headline": "Bombay High Court restrains 100 entities from selling fake Purplle cosmetics on Amazon, Flipkart, Meesho",
-      "summary": "The Bombay High Court restrained over 100 entities from selling counterfeit Purplle cosmetics on Amazon, Flipkart, and Meesho, protecting trademarks and copyrights.",
-      "why": "It enforces intellectual property rights against counterfeit sellers on major e-commerce platforms.",
+      "id": "n-2026-12-26-6",
+      "headline": "J&K&L High Court Quashes Road Accident Case Against Man Falsely Charged As Truck Driver, Orders Probe Against Police Officials",
+      "summary": "The J&K&L High Court quashed a road accident criminal case against a man falsely charge-sheeted as a truck driver, noting police witnesses named someone else. Justice M.A. Chowdhary ordered a probe against police officials for gross abuse of process.",
+      "why": "It penalizes investigative malpractice where police arbitrarily substitute accused individuals in charge-sheets.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/bombay-high-court-restrains-100-entities-from-selling-fake-purplle-cosmetics-on-amazon-flipkart-meesho"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-quashes-fir-against-man-named-as-truck-driver-despite-eyewitnesses-identifying-someone-else-orders-ssp-probe-into-police-conduct-563892"
         }
       ]
     },
     {
-      "id": "n-2026-12-25-12",
+      "id": "n-2026-12-26-7",
+      "headline": "J&K&L High Court Upholds Detention Of Man Accused Of Being Part Of '16-Gujjar Gang'; Notes Allegations Of Extortion, Cyber Scams",
+      "summary": "The J&K&L High Court upheld the preventive detention of a man accused in the '16-Gujjar gang' for extortion and cyber scams. Justice Sanjay Dhar noted the gang's activities had the potential to disturb public order.",
+      "why": "It outlines the valid threshold of potential public order disruption for sustaining preventive detention.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-upholds-psa-detention-of-man-accused-of-being-part-of-16-gujjar-gang-notes-allegations-of-extortion-cyber-scams-and-youth-recruitment-563890"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-26-8",
+      "headline": "Calcutta High Court Grants Relief To Abhishek Banerjee's PA Sumit Roy In Two Cases Over Violation Of 24-Hour Production Rule",
+      "summary": "The Calcutta High Court held that an accused arrested via production warrant while in judicial custody must be produced before a Magistrate within 24 hours. Justice Chaitali Chatterjee Das ruled that serving a production warrant curtails liberty under Article 22(2).",
+      "why": "It enforces strict constitutional timelines for producing jailed detainees under fresh production warrants.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-orders-release-of-abhishek-banerjees-pa-sumit-roy-over-violation-of-24-hour-production-rule-564015"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-26-9",
       "headline": "Bombay High Court Grants Interim Protection To Bigg Boss 20 Runner-Up ScoutOP Booked Over Making Alleged Casteist Remark",
-      "summary": "The Bombay High Court granted interim protection from arrest to YouTuber Tanmay Singh (ScoutOp) over alleged casteist remarks made during Bigg Boss Season 20.",
-      "why": "It provides procedural safeguards in high-profile criminal complaints under the SC/ST Act.",
+      "summary": "On December 25, 2026, the Bombay High Court granted interim protection from arrest to YouTuber Tanmay Singh (ScoutOp) over alleged casteist remarks on Bigg Boss Season 20. He was booked under the SC/ST Act.",
+      "why": "It shows interim protection mechanisms applied in high-profile social media and criminal complaints.",
       "category": "High Courts",
       "sources": [
         {
@@ -166,24 +123,63 @@
           "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-interim-protection-bigboss-scoutop-fir-564064"
         }
       ]
+    },
+    {
+      "id": "n-2026-12-26-10",
+      "headline": "Non-Disclosure Of Juvenile Case By Candidate Not Suppression Of Facts In Army Recruitment: MP High Court",
+      "summary": "The Madhya Pradesh High Court held that a candidate's non-disclosure of a juvenile case is not suppression of facts in Army recruitment. The division bench emphasized that juvenile laws are guided by fresh starts and confidentiality.",
+      "why": "It protects juvenile offenders from disqualification in public employment due to past shielded records.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-juvenile-not-compelled-to-disclose-details-of-offence-to-recruiting-authority-under-juvenile-justice-act-564024"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-26-11",
+      "headline": "Delhi High Court Restrains DDA From Allowing Wedding Events To Disrupt Sports Activities At Siri Fort, Qutub Golf Course",
+      "summary": "The Delhi High Court restrained the Delhi Development Authority from letting wedding events disrupt sports activities at Siri Fort Sports Complex and Qutub Golf Course. Justice Jasmeet Singh issued interim directions to maintain the sanctity of sports facilities.",
+      "why": "It protects public sports infrastructure from commercial misuse that obstructs citizen access.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-restrains-dda-from-allowing-wedding-events-to-disrupt-sports-activities-at-siri-fort-qutub-golf-course-564063"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-26-12",
+      "headline": "Noida Workers' Protest",
+      "summary": "The Allahabad High Court granted bail to journalist Satyam Verma and student activist Akriti Choudhary in connection with the April 2026 Noida workers' protest. Justice Avnish Saxena observed that electronic support for a protest does not prima facie show unrest creation.",
+      "why": "It establishes that mere digital support for protests without physical presence does not imply criminal unrest.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-noida-workers-protest-satyam-verma-akriti-chaudhary-unrest-564032"
+        }
+      ]
     }
   ],
   "judgment": {
-    "title": "Sumit Roy v. Bidhannagar Cyber Crime Police Station case",
-    "court": "Calcutta High Court",
-    "date": "reported 2026-12-25",
-    "facts": "Sumit Roy, PA to Abhishek Banerjee, was already in judicial custody in connection with cases at Diamond Harbour and Kalitola police stations. The investigating agency served a production warrant upon him in a Bidhannagar Cyber Crime Police Station case. He challenged the rejection of his bail prayer under Section 483 of the BNSS.",
-    "issue": "Whether serving a production warrant on an accused already in judicial custody triggers the 24-hour magistrate production timeline under Article 22(2) of the Constitution.",
-    "holding": "Serving a production warrant amounts to detention as the agency assumes control. The 24-hour limit under Article 22(2) begins from that time of detention, not formal arrest. The arrest of Roy was declared illegal and his release ordered.",
-    "why": "It establishes that police control over a jailed accused via production warrant constitutes fresh detention requiring strict compliance with constitutional production timelines.",
+    "title": "State v. Salman & Ors. (FIR Nos. 54/2020 and others)",
+    "court": "Karkardooma Court, Delhi",
+    "date": "reported 2026-12-26",
+    "facts": "Six accused persons (Salman, Parvez, Ashraf Ali, Sonu Saifi, Javed Ali, and Arif) were prosecuted in two murder cases arising from the February 2020 Delhi riots. The prosecution alleged they were part of a mob that caused the death of two persons during clashes on February 25, 2020.",
+    "issue": "Whether the prosecution proved beyond reasonable doubt that the accused persons committed murder, rioting, and criminal conspiracy during the 2020 Delhi riots, given challenges to eyewitness credibility?",
+    "holding": "The Court acquitted all six accused of murder, rioting, and criminal conspiracy charges, citing serious doubts in eyewitness accounts, flatly contradicted testimonies, and discredited call records of witnesses.",
+    "why": "It demonstrates how thorough cross-examination on call detail records and witness contradictions can successfully dismantle dubious riot prosecutions.",
     "sources": [
       {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-orders-release-of-abhishek-banerjees-pa-sumit-roy-over-violation-of-24-hour-production-rule-564015"
+        "name": "Bar & Bench",
+        "url": "https://www.barandbench.com/news/delhi-riots-karkardooma-court-acquits-six-accused-in-rioting-murder-cases"
       },
       {
-        "name": "Bar & Bench",
-        "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-grants-bail-to-tmc-mp-abhishek-banerjees-aide-sumit-roy-in-two-cases-denies-relief-in-two-others"
+        "name": "LiveLaw",
+        "url": "https://www.livelaw.in/news-updates/delhi-court-delhi-riots-murder-acquittal-serious-doubts-witness-testimonies-564057"
       }
     ]
   },
