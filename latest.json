@@ -1,160 +1,86 @@
 {
   "date": "2026-12-25",
-  "updated": "2026-12-25T07:51:59.608Z",
+  "updated": "2026-12-25T14:59:03.265Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-25-1",
-      "headline": "Delhi Court Refuses FIR Against Assam CM Himanta Biswa Sarma Over 'Hindu Nation' Remark; Says Speech Must Be Seen In Context",
-      "summary": "A Delhi Court dismissed a plea by social activist Harsh Mander seeking an FIR against Assam CM Himanta Biswa Sarma over alleged hate speech during a 2025 Delhi election rally. Additional Chief Judicial Magistrate Vinod Joshi held that the remarks, viewed in context, disclosed no cognizable offense under the BNS.",
-      "why": "It highlights judicial scrutiny on the context of political speeches when evaluating hate speech complaints and FIR requests.",
-      "category": "High Courts",
+      "headline": "Supreme Court's 2026 Rulings On Compensation For Illegal Detention, Custodial Death",
+      "summary": "In 2026, the Supreme Court issued multiple orders directing compensation for loss of liberty, illegal detention, arbitrary preventive detention, prolonged incarceration leading to acquittal, and custodial death.",
+      "why": "It outlines key judicial precedents on state accountability for human rights violations and arbitrary custodial actions.",
+      "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/news-updates/court-refuses-to-order-fir-against-assam-cm-himanta-biswa-sarma-over-alleged-hate-speech-during-2025-delhi-poll-campaign-564036"
-        },
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/india-is-a-hindu-nation-remark-by-himanta-biswa-sarma-not-hate-speech-delhi-court-refuses-to-order-fir"
+          "url": "https://www.livelaw.in/top-stories/supreme-courts-2026-rulings-on-compensation-for-illegal-detention-custodial-death-564073"
         }
       ]
     },
     {
       "id": "n-2026-12-25-2",
-      "headline": "Can Married Woman Facing Cruelty Be Denied Termination Of Pregnancy For Want Of Divorce Decree?: Bombay High Court Remarks",
-      "summary": "The Bombay High Court's Full Bench expressed reservations over a division bench order denying a married woman's medical termination of pregnancy request due to lack of a divorce decree, while she faces cruelty and harassment.",
-      "why": "It addresses women's reproductive rights and access to medical termination amidst ongoing matrimonial disputes.",
+      "headline": "Calcutta High Court Grants Relief To Abhishek Banerjee's PA Sumit Roy In Two Cases Over Violation Of 24-Hour Production Rule",
+      "summary": "The Calcutta High Court declared the arrest of Sumit Roy illegal, holding that serving a production warrant on an accused already in judicial custody constitutes detention, triggering Article 22(2)'s 24-hour magistrate production rule.",
+      "why": "It clarifies the exact point when constitutional safeguards apply upon executing production warrants on jailed individuals.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-termination-of-pregnancy-cruelty-divorce-564045"
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-orders-release-of-abhishek-banerjees-pa-sumit-roy-over-violation-of-24-hour-production-rule-564015"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-grants-bail-to-tmc-mp-abhishek-banerjees-aide-sumit-roy-in-two-cases-denies-relief-in-two-others"
         }
       ]
     },
     {
       "id": "n-2026-12-25-3",
-      "headline": "Prior Friendship Doesn't Imply Consent To Subsequent Advances: Allahabad High Court Upholds Man's Conviction For Outraging Woman's Modesty",
-      "summary": "The Allahabad High Court held that a previous acquaintance, friendship, or message exchange between an accused and a victim does not imply consent to subsequent acts or displace the intention required under Section 354 IPC.",
-      "why": "It clarifies that prior friendships do not excuse sexual harassment or outraging a woman's modesty.",
+      "headline": "Delhi riots: Karkardooma court acquits six accused in rioting, murder cases",
+      "summary": "A Delhi court at Karkardooma acquitted six men in two murder and rioting cases stemming from the 2020 Delhi riots, citing unreliable eyewitnesses and contradictory call detail records.",
+      "why": "It underscores the necessity of consistent witness testimony and credible evidence in securing criminal convictions.",
       "category": "High Courts",
       "sources": [
         {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/delhi-riots-karkardooma-court-acquits-six-accused-in-rioting-murder-cases"
+        },
+        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-previous-acquaintance-accused-victim-consent-criminal-force-564022"
+          "url": "https://www.livelaw.in/news-updates/delhi-court-delhi-riots-murder-acquittal-serious-doubts-witness-testimonies-564057"
         }
       ]
     },
     {
       "id": "n-2026-12-25-4",
-      "headline": "'Utmost Commendation': Allahabad High Court Lauds NOIDA DM Medha Roopam For Dutifully Executing UP RERA Recovery Certificates",
-      "summary": "The Allahabad High Court recorded its utmost commendation for NOIDA District Magistrate Medha Roopam for dutifully executing recovery certificates issued by the UP RERA.",
-      "why": "It highlights administrative accountability and judicial appreciation for the execution of real estate recovery orders.",
+      "headline": "Lawyer moves Bombay High Court challenging suspension of his WhatsApp account",
+      "summary": "The Nagpur Bench of the Bombay High Court issued notices to the Central government and WhatsApp regarding a petition filed by a former bar association president whose account was disabled without prior notice.",
+      "why": "It raises questions on digital platform accountability and due process in arbitrary account suspensions.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-lauds-noida-dm-medha-roopam-up-rera-recovery-certificates-564042"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/lawyer-moves-bombay-high-court-challenging-suspension-of-his-whatsapp-account"
         }
       ]
     },
     {
       "id": "n-2026-12-25-5",
-      "headline": "'No Work No Pay' Can't Be Invoked To Deny Back Wages To Govt Employee Dismissed On Conviction Which Was Later Set Aside: Allahabad High…",
-      "summary": "The Allahabad High Court held that a government servant dismissed solely upon a criminal conviction who is later acquitted cannot be denied back wages by applying the 'no work, no pay' principle.",
-      "why": "It protects the financial rights of acquitted government servants regarding back wages for the period kept out of service.",
+      "headline": "J&K&L High Court Directs JDA To Reconsider Land Allotment To Man Displaced For Tawi Flood Rehabilitation",
+      "summary": "The J&K&L High Court directed the Jammu Development Authority to reconsider land allotment for a man whose land was taken for 1988 flood rehabilitation, noting he deserved rehabilitation even if he held State land.",
+      "why": "It reinforces rehabilitation rights for citizens displaced by state projects regardless of land title nuances.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-employee-dismissed-conviction-acquitted-appeal-denied-salary-564020"
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/even-if-he-held-only-state-land-man-displaced-for-tawi-river-rehabilitation-must-be-considered-for-alternate-land-jkl-high-court-to-jda-563891"
         }
       ]
     },
     {
       "id": "n-2026-12-25-6",
-      "headline": "Tattoo Removal Scar Cannot Be Ground To Declare CAPF Candidate Medically Unfit: Calcutta High Court",
-      "summary": "The Calcutta High Court set aside medical board findings and held that a tattoo removal scar cannot alone render a candidate medically unfit for Central Armed Police Forces recruitment.",
-      "why": "It prevents arbitrary medical disqualifications in uniformed services based solely on minor tattoo removal scars.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-tattoo-removal-scar-cannot-be-ground-to-declare-capf-recruitment-candidate-medically-unfit-564025"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-25-7",
-      "headline": "Writ petition against Delhi Gymkhana Club maintainable after Centre took over its management: Delhi High Court",
-      "summary": "The Delhi High Court held that writ petitions against the Delhi Gymkhana Club are maintainable because the Central Government took over its management pursuant to NCLT orders.",
-      "why": "It clarifies the maintainability of writ petitions against bodies whose management has been assumed by the Central Government.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/writ-petition-against-delhi-gymkhana-club-maintainable-after-centre-took-over-its-management-delhi-high-court"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-25-8",
-      "headline": "Calcutta High Court uses AI to reconstruct crime scene in murder case",
-      "summary": "The Calcutta High Court used Artificial Intelligence to reconstruct a crime scene in a murder case after the investigating officer failed to provide crucial details in his sketch.",
-      "why": "It demonstrates the innovative judicial use of AI and computer-generated evidence to reconstruct crime scenes.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-in-murder-case"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-25-9",
-      "headline": "MP High Court Allows Husband To Produce Secret Recording Of Wife's Conversation With Mother In Divorce Proceedings",
-      "summary": "The Madhya Pradesh High Court held that telephonic conversations cannot be excluded as evidence in Family Court merely because they were recorded without the other participant's consent, citing Section 14 of the Family Courts Act.",
-      "why": "It expands the admissibility of covertly recorded telephonic evidence in family law proceedings.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-indian-evidence-act-puts-no-absolute-bar-on-admissibility-of-telephonic-conversation-recorded-without-knowledge-or-consent-of-parties-564021"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-25-10",
-      "headline": "Noida Workers' Protest",
-      "summary": "The Allahabad High Court granted bail to journalist Satyam Verma and student activist Akriti Choudhary over the April 2026 Noida workers' protest, noting electronic support alone did not show involvement in unrest.",
-      "why": "It safeguards free expression and digital support for protests against arbitrary criminal culpability.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-noida-workers-protest-satyam-verma-akriti-chaudhary-unrest-564032"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-25-11",
-      "headline": "West Bengal mine blast: Calcutta High Court orders preservation of records, seeks details on ₹99 lakh compensation",
-      "summary": "The Calcutta High Court directed authorities to preserve records and electronic data relating to a mine blast in Asansol's Chinakuri that killed at least 50 workers, while seeking compensation details.",
-      "why": "It ensures the preservation of vital evidence in industrial disasters involving massive worker casualties.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/west-bengal-mine-blast-calcutta-high-court-orders-preservation-of-records-seeks-details-on-99-lakh-compensation"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-25-12",
       "headline": "J&K&L High Court Quashes Road Accident Case Against Man Falsely Charged As Truck Driver, Orders Probe Against Police Officials",
-      "summary": "The J&K&L High Court quashed criminal proceedings against a man falsely charge-sheeted as a truck driver in a 2016 road accident despite witness testimony, and ordered a probe against police officials.",
-      "why": "It penalizes investigative malpractice and protects citizens from abusive and fabricated criminal prosecutions.",
+      "summary": "The J&K&L High Court quashed a 2016 road accident case against a man wrongly charged as a truck driver despite police witnesses naming someone else, and ordered a probe against police officials.",
+      "why": "It highlights judicial scrutiny against investigating agencies fabricating charge-sheets and penalizes abuse of process.",
       "category": "High Courts",
       "sources": [
         {
@@ -162,24 +88,102 @@
           "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-quashes-fir-against-man-named-as-truck-driver-despite-eyewitnesses-identifying-someone-else-orders-ssp-probe-into-police-conduct-563892"
         }
       ]
+    },
+    {
+      "id": "n-2026-12-25-7",
+      "headline": "J&K&L High Court Upholds Detention Of Man Accused Of Being Part Of '16-Gujjar Gang'; Notes Allegations Of Extortion, Cyber Scams",
+      "summary": "The J&K&L High Court upheld the preventive detention of a man linked to the '16-Gujjar gang', noting that activities like extortion and cyber scams threaten public order.",
+      "why": "It defines the parameters of preventive detention for organized crime elements threatening public peace.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-upholds-psa-detention-of-man-accused-of-being-part-of-16-gujjar-gang-notes-allegations-of-extortion-cyber-scams-and-youth-recruitment-563890"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-25-8",
+      "headline": "Madras High Court orders police protection for Chidambaram temple rituals amid row over covering deity",
+      "summary": "The Madras High Court directed police protection for Podhu Deekshithars to conduct the Chidambaram Nataraja temple festival rituals free from protests interfering with custom.",
+      "why": "It balances the right to protest against the protected practice of religious customs.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/madras-high-court-orders-police-protection-for-chidambaram-temple-rituals-amid-row-over-covering-deity"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-25-9",
+      "headline": "Bombay High Court Full Bench Allows Married Woman To Terminate 23-Week Pregnancy Denied Earlier For Want Of Divorce Decree",
+      "summary": "A full bench of the Bombay High Court permitted a married woman to terminate a 23-week pregnancy, overturning a division bench's ruling requiring a formal divorce decree for changed marital status under MTP rules.",
+      "why": "It reinterprets medical termination of pregnancy rules regarding marital status changes.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-full-bench-allows-woman-to-terminate-23-week-pregnancy-denied-earlier-for-want-of-divorce-decree-564068"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-25-10",
+      "headline": "J&K High Court to examine LG’s Power to frame rules without Presidential authorisation under Article 239",
+      "summary": "The J&K&L High Court agreed to examine whether the Lieutenant Governor of J&K can frame rules under a parliamentary act without presidential authorization under Article 239.",
+      "why": "It addresses significant constitutional questions regarding the rule-making powers of Union Territory administrators.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/jk-high-court-to-examine-lgs-power-to-frame-rules-without-presidential-authorisation-under-article-239"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-25-11",
+      "headline": "Bombay High Court restrains 100 entities from selling fake Purplle cosmetics on Amazon, Flipkart, Meesho",
+      "summary": "The Bombay High Court restrained over 100 entities from selling counterfeit Purplle cosmetics on Amazon, Flipkart, and Meesho, protecting trademarks and copyrights.",
+      "why": "It enforces intellectual property rights against counterfeit sellers on major e-commerce platforms.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/bombay-high-court-restrains-100-entities-from-selling-fake-purplle-cosmetics-on-amazon-flipkart-meesho"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-25-12",
+      "headline": "Bombay High Court Grants Interim Protection To Bigg Boss 20 Runner-Up ScoutOP Booked Over Making Alleged Casteist Remark",
+      "summary": "The Bombay High Court granted interim protection from arrest to YouTuber Tanmay Singh (ScoutOp) over alleged casteist remarks made during Bigg Boss Season 20.",
+      "why": "It provides procedural safeguards in high-profile criminal complaints under the SC/ST Act.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-interim-protection-bigboss-scoutop-fir-564064"
+        }
+      ]
     }
   ],
   "judgment": {
-    "title": "Harsh Mander v. State (Delhi Court)",
-    "court": "Additional Chief Judicial Magistrate, Rouse Avenue…",
+    "title": "Sumit Roy v. Bidhannagar Cyber Crime Police Station case",
+    "court": "Calcutta High Court",
     "date": "reported 2026-12-25",
-    "facts": "Social activist Harsh Mander filed a plea seeking an FIR against Assam Chief Minister Himanta Biswa Sarma over alleged hate speech targeting the Muslim community during a 2025 Delhi Assembly election rally in Babarpur. Mander alleged Sarma made inflammatory remarks accusing former Delhi CM Arvind Kejriwal of prioritizing financial assistance to Muslim religious leaders over Hindu priests, claiming India was a Hindu nation, advising madrasa…",
-    "issue": "Whether Assam CM Himanta Biswa Sarma's election campaign remarks disclosed a cognizable offence under the Bharatiya Nyaya Sanhita to warrant the registration of an FIR.",
-    "holding": "The Court held that no cognizable offence was disclosed in the complaint, observing that the alleged offending statements, when considered in the context of the entire speech, did not attract penal provisions of the BNS, and dismissed the plea.",
-    "why": "It provides a key judicial benchmark on evaluating political speech and context when deciding petitions for criminal registration.",
+    "facts": "Sumit Roy, PA to Abhishek Banerjee, was already in judicial custody in connection with cases at Diamond Harbour and Kalitola police stations. The investigating agency served a production warrant upon him in a Bidhannagar Cyber Crime Police Station case. He challenged the rejection of his bail prayer under Section 483 of the BNSS.",
+    "issue": "Whether serving a production warrant on an accused already in judicial custody triggers the 24-hour magistrate production timeline under Article 22(2) of the Constitution.",
+    "holding": "Serving a production warrant amounts to detention as the agency assumes control. The 24-hour limit under Article 22(2) begins from that time of detention, not formal arrest. The arrest of Roy was declared illegal and his release ordered.",
+    "why": "It establishes that police control over a jailed accused via production warrant constitutes fresh detention requiring strict compliance with constitutional production timelines.",
     "sources": [
       {
         "name": "LiveLaw",
-        "url": "https://www.livelaw.in/news-updates/court-refuses-to-order-fir-against-assam-cm-himanta-biswa-sarma-over-alleged-hate-speech-during-2025-delhi-poll-campaign-564036"
+        "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-orders-release-of-abhishek-banerjees-pa-sumit-roy-over-violation-of-24-hour-production-rule-564015"
       },
       {
         "name": "Bar & Bench",
-        "url": "https://www.barandbench.com/news/india-is-a-hindu-nation-remark-by-himanta-biswa-sarma-not-hate-speech-delhi-court-refuses-to-order-fir"
+        "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-grants-bail-to-tmc-mp-abhishek-banerjees-aide-sumit-roy-in-two-cases-denies-relief-in-two-others"
       }
     ]
   },
