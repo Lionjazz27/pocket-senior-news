@@ -1,13 +1,13 @@
 {
   "date": "2026-12-26",
-  "updated": "2026-12-26T14:20:47.038Z",
+  "updated": "2026-12-26T17:49:34.980Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-26-1",
       "headline": "100 Important Supreme Court Judgments Of 2026 - Part II [26-50]",
-      "summary": "LiveLaw published its curated list of the 100 most significant Supreme Court judgments of 2026, Part II (judgments 26-50), based on public importance and legal clarification.",
-      "why": "Helps lawyers and students track crucial Supreme Court precedents and legal developments.",
+      "summary": "LiveLaw published its curated list of the 100 most significant Supreme Court judgments of 2026, Part II, covering judgments ranked 26 to 50 based on public importance and legal clarity.",
+      "why": "It helps lawyers and students track key Supreme Court precedents and developments across diverse areas of law.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -19,8 +19,8 @@
     {
       "id": "n-2026-12-26-2",
       "headline": "Supreme Court Constitution Bench Roundup 2026",
-      "summary": "In 2026, Supreme Court Constitution benches addressed major legal questions, including a nine-judge bench reviewing the scope of 'industry' under labour law and seven-judge benches deciding tax and other references.",
-      "why": "Highlights major constitutional benchmarks set by large benches of the Supreme Court.",
+      "summary": "The Supreme Court addressed major constitutional questions in 2026 using Constitution benches, including examining the scope of 'industry' under labour law and sales tax powers.",
+      "why": "Constitution bench rulings settle vital, long-standing constitutional interpretations that bind lower courts.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -31,48 +31,22 @@
     },
     {
       "id": "n-2026-12-26-3",
-      "headline": "Continuity Of Service For Terminal Benefits Can't Go Beyond Date Of Dismissal When Dismissal Is Modified Into Compulsory Retirement :…",
-      "summary": "The Madras High Court held that when an employee's dismissal is modified into compulsory retirement, the continuity of service for terminal benefits counts only until the dismissal date, not superannuation.",
-      "why": "Clarifies how service continuity is calculated for terminal benefits after modified punishments.",
+      "headline": "Delhi High Court refuses to order removal of Netflix documentary on Sukesh Chandrashekhar",
+      "summary": "The Delhi High Court denied interim relief to Sukesh Chandrashekhar, refusing to order Netflix to remove the documentary 'Love, Scam aur Dhokha' because the material is already public.",
+      "why": "It clarifies that trial prejudice or defamation claims do not automatically justify suppressing public-domain publications.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-continuity-of-service-for-terminal-benefits-cant-go-beyond-date-of-dismissal-when-dismissal-is-modified-into-compulsory-retirement-564094"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/delhi-high-court-refuses-to-order-removal-of-netflix-documentary-on-sukesh-chandrashekhar"
         }
       ]
     },
     {
       "id": "n-2026-12-26-4",
-      "headline": "Termination Of Development Officer For Failure To Achieve Prescribed Targets Not A Penalty; Pension Benefits Can't Be Denied: Madras High…",
-      "summary": "The Madras High Court held that terminating a Development Officer for failing to achieve targets is not a penalty, and thus pensionary benefits cannot be denied under pension rules.",
-      "why": "Protects employee pension rights when termination is based on performance targets rather than misconduct penalties.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/termination-of-development-officer-for-failure-to-achieve-prescribed-targets-not-a-penalty-pension-benefits-cant-be-denied-madras-high-court-564091"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-26-5",
-      "headline": "Calcutta High Court Uses AI To Reconstruct Crime Scene, Upholds Life Sentences Of Nine Men In 2001 Murder Case",
-      "summary": "The Calcutta High Court used artificial intelligence to reconstruct a 2001 murder scene from eyewitness accounts, helping uphold the life sentences of nine men.",
-      "why": "Shows an innovative use of artificial intelligence by a High Court to analyze crime scenes from oral evidence.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-upholds-life-sentences-of-nine-men-in-2001-murder-case-564142"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-26-6",
       "headline": "Labelling Motherhood \"Sacred\" Gift To Be \"Cherished\" Reflects Deep-Rooted \"Patriarchal Mindset\": Bombay High Court",
-      "summary": "The full bench of the Bombay High Court held on December 25 that describing motherhood as a sacred gift to be cherished reflects a patriarchal mindset when denying a 29-year-old woman an abortion.",
-      "why": "Reaffirms reproductive autonomy by rejecting patriarchal views on compelling women to continue pregnancies.",
+      "summary": "The full bench of the Bombay High Court observed that labelling motherhood as a sacred gift to be cherished reflects a deep-rooted patriarchal mindset.",
+      "why": "It addresses judicial language and statutory rights concerning a woman's autonomy over her pregnancy.",
       "category": "High Courts",
       "sources": [
         {
@@ -82,10 +56,49 @@
       ]
     },
     {
+      "id": "n-2026-12-26-5",
+      "headline": "Continuity Of Service For Terminal Benefits Can't Go Beyond Date Of Dismissal When Dismissal Is Modified Into Compulsory Retirement :…",
+      "summary": "The Madras High Court held that when an employee's dismissal is modified into compulsory retirement, terminal benefit service continuity stops at dismissal.",
+      "why": "It defines the exact limits of service continuity for terminal benefits following modified disciplinary penalties.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-continuity-of-service-for-terminal-benefits-cant-go-beyond-date-of-dismissal-when-dismissal-is-modified-into-compulsory-retirement-564094"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-26-6",
+      "headline": "Termination Of Development Officer For Failure To Achieve Prescribed Targets Not A Penalty; Pension Benefits Can't Be Denied: Madras High…",
+      "summary": "The Madras High Court held that terminating a Development Officer for failing targets is not a penalty, preserving their pension rights under insurance rules.",
+      "why": "It ensures that non-penal employment terminations do not unfairly forfeit an employee's statutory pension benefits.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/madras-high-court/termination-of-development-officer-for-failure-to-achieve-prescribed-targets-not-a-penalty-pension-benefits-cant-be-denied-madras-high-court-564091"
+        }
+      ]
+    },
+    {
       "id": "n-2026-12-26-7",
+      "headline": "Calcutta High Court Uses AI To Reconstruct Crime Scene, Upholds Life Sentences Of Nine Men In 2001 Murder Case",
+      "summary": "The Calcutta High Court used artificial intelligence to reconstruct a 2001 murder crime scene from eyewitness statements to uphold nine life sentences.",
+      "why": "It demonstrates a novel judicial use of modern technology to assess spatial evidence in criminal trials.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-upholds-life-sentences-of-nine-men-in-2001-murder-case-564142"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-26-8",
       "headline": "Urging Hindus To Choose Hindu-Owned Schools & Marriage Halls Is Not Hate Speech: Karnataka High Court",
-      "summary": "The Karnataka High Court quashed an FIR against a man who urged Hindus to choose Hindu-owned schools and marriage halls, noting it lacked the requisite intent under Section 196 BNS.",
-      "why": "Clarifies the legal threshold and intent required for speech offences under the Bharatiya Nyaya Sanhita.",
+      "summary": "The Karnataka High Court quashed an FIR against a Mangaluru man for urging Hindus to use Hindu-owned venues, finding it lacked the requisite intent under Section 196 BNS.",
+      "why": "It sets a precedent on the threshold required to establish criminal intent for hate speech under the BNS.",
       "category": "High Courts",
       "sources": [
         {
@@ -95,10 +108,10 @@
       ]
     },
     {
-      "id": "n-2026-12-26-8",
+      "id": "n-2026-12-26-9",
       "headline": "Whether UP Gangsters Act Continues To Remain In Force After SC's 'Stillborn' Ruling: High Court Refers Question To Larger Bench",
-      "summary": "The Allahabad High Court referred to a larger bench the question of whether the UP Gangsters Act remains in force after the Supreme Court described the legislation as 'stillborn'.",
-      "why": "Addresses the binding validity of a major state penal enactment following Supreme Court observations.",
+      "summary": "The Allahabad High Court referred to a Larger Bench the question of whether the UP Gangsters Act remains in force after the Supreme Court's 'stillborn' ruling.",
+      "why": "It addresses a critical conflict over the continued legal validity of a major state penal legislation.",
       "category": "High Courts",
       "sources": [
         {
@@ -108,10 +121,10 @@
       ]
     },
     {
-      "id": "n-2026-12-26-9",
+      "id": "n-2026-12-26-10",
       "headline": "Non-Disclosure Of Juvenile Case By Candidate Not Suppression Of Facts In Army Recruitment: MP High Court",
-      "summary": "The Madhya Pradesh High Court held that a candidate's non-disclosure of a juvenile case is not suppression of facts in Army recruitment, citing the confidentiality principles of the Juvenile Justice Act.",
-      "why": "Protects juveniles from adverse employment consequences by upholding the fresh-start principle of the JJ Act.",
+      "summary": "The Madhya Pradesh High Court held that failing to disclose a juvenile case does not amount to suppression of facts in Army recruitment.",
+      "why": "It protects juvenile confidentiality rights under the Juvenile Justice Act from being compromised in public job disclosures.",
       "category": "High Courts",
       "sources": [
         {
@@ -121,10 +134,10 @@
       ]
     },
     {
-      "id": "n-2026-12-26-10",
+      "id": "n-2026-12-26-11",
       "headline": "Gauhati High Court Quashes Withdrawal Of ₹2.93 Crore Compensation Award For GAIL Pipeline Project, Cites Lack Of Review Powers",
-      "summary": "The Gauhati High Court set aside the withdrawal of a Rs 2.93 crore land compensation award by a competent authority, holding that statutes do not grant review powers on merits.",
-      "why": "Reinforces administrative law principles that authorities cannot review their own orders without statutory power.",
+      "summary": "The Gauhati High Court held that a competent authority cannot review its own compensation order without statutory powers, directing GAIL to pay a landowner Rs. 2.93 crores.",
+      "why": "It reinforces administrative law principles regarding the strict limits of review powers for statutory authorities.",
       "category": "High Courts",
       "sources": [
         {
@@ -134,10 +147,10 @@
       ]
     },
     {
-      "id": "n-2026-12-26-11",
+      "id": "n-2026-12-26-12",
       "headline": "Gujarat High Court Upholds Murder Acquittal Citing Doubts Over Police Witnesses' Testimony In Identifying Accused",
-      "summary": "The Gujarat High Court upheld the acquittal of two men in a murder case because police witness testimony failed to prove identity beyond reasonable doubt amidst a fleeing crowd.",
-      "why": "Highlights the strict standard of proof required for identifying accused persons from police witness testimony.",
+      "summary": "The Gujarat High Court upheld the acquittal of two men in a murder case because police witness testimony failed to prove identity beyond reasonable doubt.",
+      "why": "It highlights the evidentiary standards required for police witness identifications in criminal prosecutions.",
       "category": "High Courts",
       "sources": [
         {
@@ -145,33 +158,20 @@
           "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-upholds-murder-acquittal-citing-doubts-over-police-witnesses-testimony-in-identifying-accused-564088"
         }
       ]
-    },
-    {
-      "id": "n-2026-12-26-12",
-      "headline": "Prior Friendship Doesn't Imply Consent To Subsequent Advances: Allahabad High Court Upholds Man's Conviction For Outraging Woman's Modesty",
-      "summary": "The Allahabad High Court held that a prior friendship or message exchange between an accused and a victim does not imply consent to subsequent acts or negate intent under Section 354 IPC.",
-      "why": "Clarifies that prior acquaintanceship does not excuse outraging modesty or establish consent for later offences.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-previous-acquaintance-accused-victim-consent-criminal-force-564022"
-        }
-      ]
     }
   ],
   "judgment": {
-    "title": "Murder Case Appeal regarding 2001 Incident",
-    "court": "Calcutta High Court",
-    "date": "reported 2026-12-26",
-    "facts": "Appellants questioned the investigating officer's failure to mark prosecution witnesses' houses in the original sketch map of a 2001 murder case. The witnesses described their house locations in relation to village landmarks and other houses in their oral evidence.",
-    "issue": "Whether the court could reconstruct the crime scene using artificial intelligence from eyewitness accounts to understand the relative locations of houses and the assault place.",
-    "holding": "The Calcutta High Court used artificial intelligence to reconstruct the crime scene from eyewitness accounts, preparing a sketch map that showed prosecution witnesses lived close to the occurrence, supporting their testimony.",
-    "why": "Demonstrates how High Courts can utilize modern AI tools to test oral evidence and spatial layouts in criminal trials.",
+    "title": "Love, Scam aur Dhokha: The Sukesh Chandrashekhar Story",
+    "court": "Delhi High Court",
+    "date": "2026-12-26",
+    "facts": "Conman Sukesh Chandrashekhar filed a petition seeking the removal of the Netflix documentary and its teaser, challenging a Ministry of Information and Broadcasting order declining to intervene.",
+    "issue": "Whether the documentary should be taken down or restricted based on allegations of invasion of privacy, defamation, and potential prejudice to an ongoing criminal trial.",
+    "holding": "The Court denied interim relief to Chandrashekhar, ruling that no case was made out to stop publication because the underlying material is already in the public domain and mere perception of changed public opinion does not warrant restraint.",
+    "why": "It clarifies the legal threshold for balancing freedom of publication against claims of privacy and trial prejudice.",
     "sources": [
       {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-upholds-life-sentences-of-nine-men-in-2001-murder-case-564142"
+        "name": "Bar & Bench",
+        "url": "https://www.barandbench.com/news/delhi-high-court-refuses-to-order-removal-of-netflix-documentary-on-sukesh-chandrashekhar"
       }
     ]
   },
