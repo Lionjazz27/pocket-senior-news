@@ -1,13 +1,13 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-27T07:31:39.692Z",
+  "updated": "2026-12-27T14:44:29.538Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-27-1",
       "headline": "Former Supreme Court Judge Justice Pankaj Mithal Appointed Uttar Pradesh Lokayukta",
-      "summary": "The Uttar Pradesh Government appointed former Supreme Court Judge Justice Pankaj Mithal as the new UP Lokayukta under the 1975 Act. His tenure is for five years or until he turns 70, whichever is earlier.",
-      "why": "Highlights a major administrative appointment of a former Supreme Court judge to a key statutory anti-corruption post.",
+      "summary": "Former Supreme Court Judge Justice Pankaj Mithal has been appointed as the Uttar Pradesh Lokayukta under the 1975 Act. The UP government issued the notification on December 26, 2026, for a tenure of five years or until he turns 70.",
+      "why": "It shows high-level executive appointments to key state anti-corruption watchdog bodies.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -18,35 +18,61 @@
     },
     {
       "id": "n-2026-12-27-2",
-      "headline": "100 Important Supreme Court Judgments Of 2026 - Part II [26-50]",
-      "summary": "LiveLaw published Part II of its annual curated list of 100 important Supreme Court judgments of 2026. The selection is based on general public importance and their role in settling contested questions of law.",
-      "why": "Provides a useful curated reference of significant 2026 apex court rulings for research and practice.",
-      "category": "Supreme Court",
+      "headline": "OBC Candidate Who Has Not Availed Quota Benefit Cannot Be Denied Migration To Unreserved Seat On Merit: Allahabad High Court",
+      "summary": "The Allahabad High Court observed prima facie that an OBC candidate who has not used quota benefits cannot be denied migration to an unreserved seat based on category. Justice Manjive Shukla heard the writ petition filed by Saurabh Maurya.",
+      "why": "It clarifies reservation jurisprudence and merit migration rights for reserved category candidates.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/100-important-supreme-court-judgments-of-2026-part-ii-26-50-564069"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/obc-candidate-quota-benefit-migration-unreserved-seat-allahabad-hc-564163"
         }
       ]
     },
     {
       "id": "n-2026-12-27-3",
-      "headline": "Supreme Court Constitution Bench Roundup 2026",
-      "summary": "In 2026, Supreme Court Constitution Benches comprising five or more judges addressed significant constitutional questions. Matters included a nine-judge bench examining the scope of 'industry' under labour law and a seven-judge bench on sales tax.",
-      "why": "Maps out key constitutional jurisprudence and bench configurations dealt with by the Supreme Court over the year.",
-      "category": "Supreme Court",
+      "headline": "Allahabad High Court Calls For Mechanism For Automatic Deletion Of Names Of Deceased, Elevated & Senior Advocates From Cause Lists",
+      "summary": "The Allahabad High Court directed its Registry to create an automatic deletion mechanism for deceased, elevated, or Senior Advocates from cause lists. Justice Anish Kumar Gupta noted this prevents confusion and ordered notices to parties to engage new counsel.",
+      "why": "It highlights administrative reforms in court registries to maintain accurate case records.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-constitution-bench-roundup-2026-564138"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-deceased-elevated-senior-advocates-cause-list-564162"
         }
       ]
     },
     {
       "id": "n-2026-12-27-4",
+      "headline": "1999 Land Fraud Case",
+      "summary": "The Allahabad High Court rejected the anticipatory bail plea of former IPS officer Amitabh Thakur in a 1999 land cheating and forgery case. Police stated they attempted to arrest Thakur 14 times at his residence.",
+      "why": "It highlights criminal procedure and anticipatory bail adjudication involving high-profile accused persons.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-amitabh-thakur-anticipatory-bail-1999-land-fraud-case-564161"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-27-5",
+      "headline": "Acquisition Proceedings Lapse If Award Not Passed Within Two Years Of Section 6 Declaration: J&K&L High Court Quashes 2015 Award",
+      "summary": "The J&K and Ladakh High Court held that land acquisition proceedings lapse if the final award is not passed within two years under Section 11-B of the J&K Land Acquisition Act, 1990. Justice M.A. Chowdhary quashed a belated award while ordering fresh acquisition proceedings.",
+      "why": "It clarifies statutory timelines and consequences of delay in land acquisition laws.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/acquisition-proceedings-lapse-if-award-not-passed-within-two-years-of-section-6-declaration-jkl-high-court-quashes-2015-award-for-highway-land-564087"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-27-6",
       "headline": "Rubel Sheikh 'Encounter' Death: Plea In Calcutta High Court Seeks FIR Against Cops, Independent Probe",
-      "summary": "A plea was filed in the Calcutta High Court seeking an FIR and an independent probe against police officers over the custodial death of truck driver Rubel Sheikh in Nadia district. Justice Kausik Chanda granted permission to file the petition.",
-      "why": "Involves crucial questions regarding police accountability, custodial deaths, and independent investigations.",
+      "summary": "A plea in the Calcutta High Court seeks an FIR and independent probe against police officers over the death of truck driver Rubel Sheikh in custody. Justice Kausik Chanda permitted the filing of the petition on December 26.",
+      "why": "It highlights judicial intervention sought in cases of alleged custodial deaths and police accountability.",
       "category": "High Courts",
       "sources": [
         {
@@ -56,23 +82,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-5",
-      "headline": "Delhi High Court stays DDA decision to take over public library for setting up Ladakh LG’s camp office",
-      "summary": "The Delhi High Court stayed a DDA decision to take over a recreational-cum-library for underprivileged students and senior citizens to set up a Ladakh LG camp office. Justice Jasmeet Singh held that the right to life includes reading facilities.",
-      "why": "Demonstrates the judicial enforcement of socio-cultural rights under the expansive interpretation of Article 21.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/delhi-high-court-stays-dda-decision-to-take-over-public-library-for-setting-up-ladakh-lgs-camp-office"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-27-6",
+      "id": "n-2026-12-27-7",
       "headline": "Labelling Motherhood \"Sacred\" Gift To Be \"Cherished\" Reflects Deep-Rooted \"Patriarchal Mindset\": Bombay High Court",
-      "summary": "The full bench of the Bombay High Court observed that labelling motherhood as a sacred gift to be cherished reflects a patriarchal mindset. The court held that women cannot be forced to continue unwanted pregnancies.",
-      "why": "Reinforces reproductive rights and critiques patriarchal language in judicial evaluations of abortion.",
+      "summary": "A full bench of the Bombay High Court observed that labelling motherhood as a sacred gift to be cherished reflects a patriarchal mindset. The bench held a previous division bench's denial of abortion to a 29-year-old woman at 19 weeks was the wrong law.",
+      "why": "It addresses reproductive rights and challenges judicial language reflecting patriarchal norms.",
       "category": "High Courts",
       "sources": [
         {
@@ -82,75 +95,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-7",
-      "headline": "Continuity Of Service For Terminal Benefits Can't Go Beyond Date Of Dismissal When Dismissal Is Modified Into Compulsory Retirement :…",
-      "summary": "The Madras High Court held that when an employee's dismissal is modified into compulsory retirement, continuity of service for terminal benefits counts only until the dismissal date, not the superannuation date.",
-      "why": "Clarifies service jurisprudence regarding the calculation of terminal benefits upon modification of punishment.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-continuity-of-service-for-terminal-benefits-cant-go-beyond-date-of-dismissal-when-dismissal-is-modified-into-compulsory-retirement-564094"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-27-8",
-      "headline": "Termination Of Development Officer For Failure To Achieve Prescribed Targets Not A Penalty; Pension Benefits Can't Be Denied: Madras High…",
-      "summary": "The Madras High Court held that terminating a Development Officer for failing to achieve targets is not a penalty. Thus, pensionary benefits cannot be denied under the General Insurance Pension Scheme.",
-      "why": "Protects employee pension rights by distinguishing non-penal service terminations from disciplinary penalties.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/termination-of-development-officer-for-failure-to-achieve-prescribed-targets-not-a-penalty-pension-benefits-cant-be-denied-madras-high-court-564091"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-27-9",
-      "headline": "Calcutta High Court Uses AI To Reconstruct Crime Scene, Upholds Life Sentences Of Nine Men In 2001 Murder Case",
-      "summary": "The Calcutta High Court used artificial intelligence to reconstruct a 2001 murder crime scene from eyewitness accounts. The bench upheld the life sentences of nine men, noting the AI sketch map supported witness testimony.",
-      "why": "Showcases an innovative judicial application of artificial intelligence in evaluating eyewitness evidence.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-upholds-life-sentences-of-nine-men-in-2001-murder-case-564142"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-27-10",
-      "headline": "Urging Hindus To Choose Hindu-Owned Schools & Marriage Halls Is Not Hate Speech: Karnataka High Court",
-      "summary": "The Karnataka High Court quashed an FIR against a man for a speech urging Hindus to patronize Hindu-owned schools and halls. The court ruled it lacked the requisite intent under Section 196 BNS without targeting a community.",
-      "why": "Illustrates the legal threshold for determining hate speech versus protected expression under the BNS.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-speech-urging-hindus-promote-enmity-564111"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-27-11",
-      "headline": "Whether UP Gangsters Act Continues To Remain In Force After SC's 'Stillborn' Ruling: High Court Refers Question To Larger Bench",
-      "summary": "The Allahabad High Court referred to a Larger Bench the question of whether the UP Gangsters Act remains in force after the Supreme Court described the legislation as 'stillborn'.",
-      "why": "Raises a fundamental question on the continued constitutional validity and operational efficacy of a major state penal statute.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/up-gangsters-act-stillborn-ruling-allahabad-hc-larger-bench-564113"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-27-12",
       "headline": "U.P. Judicial Service Civil Judge (Junior Division) Examination, 2026",
-      "summary": "The Uttar Pradesh Public Service Commission invited applications for 365 posts of Civil Judge (Junior Division) for the 2026 Judicial Service Examination.",
-      "why": "Provides timely employment notification for law graduates aspiring to enter the subordinate judiciary in UP.",
+      "summary": "The Uttar Pradesh Public Service Commission has invited applications for 365 posts of Civil Judge (Junior Division) in the U.P. Judicial Service Examination, 2026.",
+      "why": "It is a key recruitment notification for law graduates aspiring to join the judicial service.",
       "category": "New law",
       "sources": [
         {
@@ -161,17 +109,17 @@
     }
   ],
   "judgment": {
-    "title": "Calcutta High Court Murder Case Appeal (2001 Murder)",
-    "court": "Calcutta High Court",
+    "title": "Land Acquisition Lapse Case (Chann Matlooni Village Landowners v. Authorities)",
+    "court": "Jammu & Kashmir and Ladakh High Court",
     "date": "reported 2026-12-27",
-    "facts": "Appellants questioned the investigating officer's failure to mark prosecution witnesses' houses in the original sketch map during a 2001 murder trial where a victim was allegedly assaulted. A Division Bench used artificial intelligence to reconstruct the scene of crime from eyewitness accounts to understand relative locations.",
-    "issue": "Whether the convictions and life sentences of nine men could be upheld despite challenges to the original sketch map of the crime scene.",
-    "holding": "The Calcutta High Court upheld the life sentences of nine men, observing that the AI-reconstructed sketch map supported the eyewitnesses' accounts that their houses were close to the occurrence spot.",
-    "why": "Demonstrates how appellate courts can leverage modern AI technology to resolve disputes over physical evidence and corroborate eyewitness testimonies.",
+    "facts": "Eight landowners from Chann Matlooni village in Samba district challenged land acquisition proceedings for the four-laning of a National Highway. The authorities took possession of agricultural land measuring 4 kanals and 12 marlas without paying compensation, and passed the final award more than three-and-a-half years after the Section 6 declaration.",
+    "issue": "Whether land acquisition proceedings lapse if the Collector fails to pass the final award within the mandatory two-year period prescribed under Section 11-B of the J&K Land Acquisition Act, 1990.",
+    "holding": "The High Court held that land acquisition proceedings lapse if the final award is not passed within the mandatory two-year period from the Section 6 publication, and quashed the belated award. It directed fresh acquisition proceedings and ordered market value determination as of January 12, 2015, since the NHAI already utilized the land.",
+    "why": "It clarifies statutory time limits for land acquisition awards and protects landowners' rights against administrative delays.",
     "sources": [
       {
         "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-upholds-life-sentences-of-nine-men-in-2001-murder-case-564142"
+        "url": "https://www.livelaw.in/high-court/jammu-kashmir/acquisition-proceedings-lapse-if-award-not-passed-within-two-years-of-section-6-declaration-jkl-high-court-quashes-2015-award-for-highway-land-564087"
       }
     ]
   },
