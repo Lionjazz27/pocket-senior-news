@@ -1,13 +1,26 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-26T21:02:08.849Z",
+  "updated": "2026-12-27T07:31:39.692Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-27-1",
+      "headline": "Former Supreme Court Judge Justice Pankaj Mithal Appointed Uttar Pradesh Lokayukta",
+      "summary": "The Uttar Pradesh Government appointed former Supreme Court Judge Justice Pankaj Mithal as the new UP Lokayukta under the 1975 Act. His tenure is for five years or until he turns 70, whichever is earlier.",
+      "why": "Highlights a major administrative appointment of a former Supreme Court judge to a key statutory anti-corruption post.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/justice-pankaj-mithal-appointed-uttar-pradesh-lokayukta-564160"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-27-2",
       "headline": "100 Important Supreme Court Judgments Of 2026 - Part II [26-50]",
-      "summary": "LiveLaw published its curated list of the 100 most significant Supreme Court judgments of 2026, Part II, covering judgments ranked 26 to 50 based on public importance and legal clarity.",
-      "why": "It helps lawyers and litigants track key Supreme Court precedents and evolving legal principles.",
+      "summary": "LiveLaw published Part II of its annual curated list of 100 important Supreme Court judgments of 2026. The selection is based on general public importance and their role in settling contested questions of law.",
+      "why": "Provides a useful curated reference of significant 2026 apex court rulings for research and practice.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +30,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-2",
+      "id": "n-2026-12-27-3",
       "headline": "Supreme Court Constitution Bench Roundup 2026",
-      "summary": "In 2026, Supreme Court Constitution benches comprising five or more judges examined significant constitutional questions, including a nine-judge bench reviewing the scope of 'industry' under labour law and seven-judge benches deciding tax and other references.",
-      "why": "Constitution bench rulings set binding precedents on major structural and legislative questions of law.",
+      "summary": "In 2026, Supreme Court Constitution Benches comprising five or more judges addressed significant constitutional questions. Matters included a nine-judge bench examining the scope of 'industry' under labour law and a seven-judge bench on sales tax.",
+      "why": "Maps out key constitutional jurisprudence and bench configurations dealt with by the Supreme Court over the year.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +43,36 @@
       ]
     },
     {
-      "id": "n-2026-12-27-3",
+      "id": "n-2026-12-27-4",
+      "headline": "Rubel Sheikh 'Encounter' Death: Plea In Calcutta High Court Seeks FIR Against Cops, Independent Probe",
+      "summary": "A plea was filed in the Calcutta High Court seeking an FIR and an independent probe against police officers over the custodial death of truck driver Rubel Sheikh in Nadia district. Justice Kausik Chanda granted permission to file the petition.",
+      "why": "Involves crucial questions regarding police accountability, custodial deaths, and independent investigations.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/rubel-sheikh-encounter-death-plea-in-calcutta-high-court-seeks-fir-against-police-officers-independent-probe-564159"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-27-5",
+      "headline": "Delhi High Court stays DDA decision to take over public library for setting up Ladakh LG’s camp office",
+      "summary": "The Delhi High Court stayed a DDA decision to take over a recreational-cum-library for underprivileged students and senior citizens to set up a Ladakh LG camp office. Justice Jasmeet Singh held that the right to life includes reading facilities.",
+      "why": "Demonstrates the judicial enforcement of socio-cultural rights under the expansive interpretation of Article 21.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/delhi-high-court-stays-dda-decision-to-take-over-public-library-for-setting-up-ladakh-lgs-camp-office"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-27-6",
       "headline": "Labelling Motherhood \"Sacred\" Gift To Be \"Cherished\" Reflects Deep-Rooted \"Patriarchal Mindset\": Bombay High Court",
-      "summary": "The full bench of the Bombay High Court held on December 25, 2026, that a division bench's order denying a 29-year-old woman an abortion for her 19-week pregnancy was wrong. The court observed that labelling motherhood as a sacred gift reflects a patriarchal mindset and women cannot be forced to continue unwanted…",
-      "why": "It reinforces reproductive autonomy and rectifies erroneous lower bench jurisprudence on abortion rights.",
+      "summary": "The full bench of the Bombay High Court observed that labelling motherhood as a sacred gift to be cherished reflects a patriarchal mindset. The court held that women cannot be forced to continue unwanted pregnancies.",
+      "why": "Reinforces reproductive rights and critiques patriarchal language in judicial evaluations of abortion.",
       "category": "High Courts",
       "sources": [
         {
@@ -43,10 +82,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-4",
+      "id": "n-2026-12-27-7",
       "headline": "Continuity Of Service For Terminal Benefits Can't Go Beyond Date Of Dismissal When Dismissal Is Modified Into Compulsory Retirement :…",
-      "summary": "The Madras High Court held that when an employee's dismissal is modified into compulsory retirement, continuity of service for terminal benefits counts only until the date of dismissal, not superannuation.",
-      "why": "It clarifies the exact computation limits of terminal service benefits following modified disciplinary penalties.",
+      "summary": "The Madras High Court held that when an employee's dismissal is modified into compulsory retirement, continuity of service for terminal benefits counts only until the dismissal date, not the superannuation date.",
+      "why": "Clarifies service jurisprudence regarding the calculation of terminal benefits upon modification of punishment.",
       "category": "High Courts",
       "sources": [
         {
@@ -56,10 +95,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-5",
+      "id": "n-2026-12-27-8",
       "headline": "Termination Of Development Officer For Failure To Achieve Prescribed Targets Not A Penalty; Pension Benefits Can't Be Denied: Madras High…",
-      "summary": "The Madras High Court held that terminating a Development Officer for failing to achieve cost ratio targets is not a penalty, meaning pensionary benefits cannot be denied under the relevant pension scheme.",
-      "why": "It protects employment pension rights from being wrongly forfeited under the guise of disciplinary penalties.",
+      "summary": "The Madras High Court held that terminating a Development Officer for failing to achieve targets is not a penalty. Thus, pensionary benefits cannot be denied under the General Insurance Pension Scheme.",
+      "why": "Protects employee pension rights by distinguishing non-penal service terminations from disciplinary penalties.",
       "category": "High Courts",
       "sources": [
         {
@@ -69,10 +108,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-6",
+      "id": "n-2026-12-27-9",
       "headline": "Calcutta High Court Uses AI To Reconstruct Crime Scene, Upholds Life Sentences Of Nine Men In 2001 Murder Case",
-      "summary": "The Calcutta High Court used artificial intelligence to reconstruct a 2001 murder crime scene from eyewitness accounts and upheld the life sentences of nine men.",
-      "why": "It illustrates how modern forensic tools like AI can assist appellate courts in evaluating spatial eyewitness evidence.",
+      "summary": "The Calcutta High Court used artificial intelligence to reconstruct a 2001 murder crime scene from eyewitness accounts. The bench upheld the life sentences of nine men, noting the AI sketch map supported witness testimony.",
+      "why": "Showcases an innovative judicial application of artificial intelligence in evaluating eyewitness evidence.",
       "category": "High Courts",
       "sources": [
         {
@@ -82,10 +121,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-7",
+      "id": "n-2026-12-27-10",
       "headline": "Urging Hindus To Choose Hindu-Owned Schools & Marriage Halls Is Not Hate Speech: Karnataka High Court",
-      "summary": "The Karnataka High Court quashed an FIR against a Mangaluru man for a speech urging Hindus to choose Hindu-owned schools and marriage halls, holding it lacked the requisite intention under Section 196 BNS.",
-      "why": "It sets boundaries on hate speech provisions by analyzing the precise statutory intent required under the BNS.",
+      "summary": "The Karnataka High Court quashed an FIR against a man for a speech urging Hindus to patronize Hindu-owned schools and halls. The court ruled it lacked the requisite intent under Section 196 BNS without targeting a community.",
+      "why": "Illustrates the legal threshold for determining hate speech versus protected expression under the BNS.",
       "category": "High Courts",
       "sources": [
         {
@@ -95,10 +134,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-8",
+      "id": "n-2026-12-27-11",
       "headline": "Whether UP Gangsters Act Continues To Remain In Force After SC's 'Stillborn' Ruling: High Court Refers Question To Larger Bench",
-      "summary": "The Allahabad High Court referred to a Larger Bench the question of whether the UP Gangsters Act, 1986, and its rules remain in force after the Supreme Court termed the legislation 'stillborn'.",
-      "why": "It highlights an important jurisdictional conflict over the continuing validity of state penal legislation.",
+      "summary": "The Allahabad High Court referred to a Larger Bench the question of whether the UP Gangsters Act remains in force after the Supreme Court described the legislation as 'stillborn'.",
+      "why": "Raises a fundamental question on the continued constitutional validity and operational efficacy of a major state penal statute.",
       "category": "High Courts",
       "sources": [
         {
@@ -108,66 +147,27 @@
       ]
     },
     {
-      "id": "n-2026-12-27-9",
-      "headline": "Non-Disclosure Of Juvenile Case By Candidate Not Suppression Of Facts In Army Recruitment: MP High Court",
-      "summary": "The Madhya Pradesh High Court held that a candidate's non-disclosure of a juvenile case does not amount to suppression of facts in Army recruitment, citing the Juvenile Justice Act's confidentiality and fresh start principles.",
-      "why": "It shields former juveniles from adverse career consequences by upholding statutory protections of confidentiality.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-juvenile-not-compelled-to-disclose-details-of-offence-to-recruiting-authority-under-juvenile-justice-act-564024"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-27-10",
-      "headline": "Gauhati High Court Quashes Withdrawal Of ₹2.93 Crore Compensation Award For GAIL Pipeline Project, Cites Lack Of Review Powers",
-      "summary": "The Gauhati High Court held that a competent authority cannot review or recall a compensation order on merits without statutory power, directing GAIL to pay a landowner Rs. 2.93 crore with statutory interest.",
-      "why": "It checks administrative overreach by restricting authorities from unilaterally altering compensation awards.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-quashes-withdrawal-of-293-crore-compensation-award-for-gail-pipeline-project-cites-lack-of-review-powers-564089"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-27-11",
-      "headline": "Gujarat High Court Upholds Murder Acquittal Citing Doubts Over Police Witnesses' Testimony In Identifying Accused",
-      "summary": "The Gujarat High Court upheld the acquittal of two men in a murder case because the prosecution relied entirely on police witness testimony that failed to explain how the accused were identified amidst a fleeing crowd.",
-      "why": "It reinforces strict standards of proof and eyewitness reliability in criminal trials resting on police testimony.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-upholds-murder-acquittal-citing-doubts-over-police-witnesses-testimony-in-identifying-accused-564088"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-27-12",
-      "headline": "Prior Friendship Doesn't Imply Consent To Subsequent Advances: Allahabad High Court Upholds Man's Conviction For Outraging Woman's Modesty",
-      "summary": "The Allahabad High Court held that a prior friendship or exchange of messages between an accused and a victim does not imply consent to subsequent acts or negate the intention required under Section 354 IPC.",
-      "why": "It clarifies that prior social acquaintance cannot be used to excuse outraging a woman's modesty.",
-      "category": "High Courts",
+      "headline": "U.P. Judicial Service Civil Judge (Junior Division) Examination, 2026",
+      "summary": "The Uttar Pradesh Public Service Commission invited applications for 365 posts of Civil Judge (Junior Division) for the 2026 Judicial Service Examination.",
+      "why": "Provides timely employment notification for law graduates aspiring to enter the subordinate judiciary in UP.",
+      "category": "New law",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-previous-acquaintance-accused-victim-consent-criminal-force-564022"
+          "url": "https://www.livelaw.in/job-updates/up-judicial-service-civil-judge-junior-division-examination-2026-564156"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Calcutta High Court Murder Case (2001 Murder Case)",
+    "title": "Calcutta High Court Murder Case Appeal (2001 Murder)",
     "court": "Calcutta High Court",
     "date": "reported 2026-12-27",
-    "facts": "Appellants questioned the investigating officer's failure to mark prosecution witnesses' houses in the original sketch map in a 2001 murder case. Witnesses described their locations orally relative to landmarks. The Division Bench used artificial intelligence to reconstruct the crime scene and sketch map based on eyewitness accounts, fitting witness descriptions into a fixed frame.",
-    "issue": "Whether the failure of the investigating officer to mark prosecution witnesses' houses on the sketch map affects the credibility of eyewitnesses, and whether AI can be utilized to reconstruct the crime scene.",
-    "holding": "The Calcutta High Court used AI to reconstruct the crime scene from eyewitness accounts, found that witnesses' houses were close to the occurrence spot supporting their presence, and upheld the life sentences of nine men.",
-    "why": "Demonstrates the judicial adoption of AI tools to verify spatial testimonies and resolve mapping omissions in criminal appeals.",
+    "facts": "Appellants questioned the investigating officer's failure to mark prosecution witnesses' houses in the original sketch map during a 2001 murder trial where a victim was allegedly assaulted. A Division Bench used artificial intelligence to reconstruct the scene of crime from eyewitness accounts to understand relative locations.",
+    "issue": "Whether the convictions and life sentences of nine men could be upheld despite challenges to the original sketch map of the crime scene.",
+    "holding": "The Calcutta High Court upheld the life sentences of nine men, observing that the AI-reconstructed sketch map supported the eyewitnesses' accounts that their houses were close to the occurrence spot.",
+    "why": "Demonstrates how appellate courts can leverage modern AI technology to resolve disputes over physical evidence and corroborate eyewitness testimonies.",
     "sources": [
       {
         "name": "LiveLaw",
