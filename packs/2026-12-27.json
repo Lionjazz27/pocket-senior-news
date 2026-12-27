@@ -1,13 +1,13 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-27T14:44:29.538Z",
-  "generator": "ai",
+  "updated": "2026-12-27T18:11:01.866Z",
+  "generator": "rules",
   "brief": [
     {
       "id": "n-2026-12-27-1",
       "headline": "Former Supreme Court Judge Justice Pankaj Mithal Appointed Uttar Pradesh Lokayukta",
-      "summary": "Former Supreme Court Judge Justice Pankaj Mithal has been appointed as the Uttar Pradesh Lokayukta under the 1975 Act. The UP government issued the notification on December 26, 2026, for a tenure of five years or until he turns 70.",
-      "why": "It shows high-level executive appointments to key state anti-corruption watchdog bodies.",
+      "summary": "Former Supreme Court Judge Justice Pankaj Mithal has been appointed Uttar Pradesh Lokayukta under the 1975 Act for a tenure of five years or until he turns 70.",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -18,9 +18,65 @@
     },
     {
       "id": "n-2026-12-27-2",
+      "headline": "Rubel Sheikh 'Encounter' Killing: Calcutta High Court Rejects Second Post-Mortem Plea, Calls Complaint An 'Afterthought'",
+      "summary": "The Calcutta High Court on Sunday refused to pass any orders on a plea seeking a probe by a special investigation team (SIT) into the encounter killing of truck driver Rubel Sheikh, one of the accused in the Kaliganj sch",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/rubel-sheikh-encounter-killing-calcutta-high-court-rejects-second-post-mortem-plea-calls-complaint-an-afterthought-564179"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/truck-drivers-encounter-killing-calcutta-high-court-declines-to-pass-orders-to-preserve-cctv-footage-conduct-second-post-mortem"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-27-3",
+      "headline": "Punjab & Haryana High Court Reserves Order On Govt Plea Challenging MP Amritpal's Parole To Attend Parliament Session",
+      "summary": "The Punjab and Haryana High Court on Sunday reserved its order on the Punjab Government's petition against the Amritsar Sessions Court orders that allow jailed Khadoor Sahib MP Amritpal Singh to...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-reserves-plea-challenging-mp-amritpals-parole-to-attend-parliament-session-564171"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-27-4",
+      "headline": "J&K&L High Court Encourages Virtual Hearings Tomorrow Amid Inclement Weather; Asks Courts To Avoid Adverse Orders For Non-Appearance",
+      "summary": "The High Court of Jammu & Kashmir and Ladakh has directed that virtual hearings be encouraged across courts on December 28, 2026, in view of inclement weather conditions arising out of western...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-encourages-virtual-hearings-on-december-28-amid-inclement-weather-asks-courts-to-avoid-adverse-orders-for-non-appearance-564172"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-27-5",
+      "headline": "Jammu & Kashmir and Ladakh High Court Weekly Roundup: December 21 – December 27, 2026",
+      "summary": "Nominal Index:Mohd. Aslam v. Union Territory of J&K & Ors. 2026 LiveLaw (JKL) 612Farooq Ahmad Pinchoo v. State of Jammu & Kashmir 2026 LiveLaw (JKL) 613Petitioners v. Union Territory of Jammu &...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jammu-kashmir-and-ladakh-high-court-weekly-roundupdecember-21-december-27-2026-564169"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-27-6",
       "headline": "OBC Candidate Who Has Not Availed Quota Benefit Cannot Be Denied Migration To Unreserved Seat On Merit: Allahabad High Court",
-      "summary": "The Allahabad High Court observed prima facie that an OBC candidate who has not used quota benefits cannot be denied migration to an unreserved seat based on category. Justice Manjive Shukla heard the writ petition filed by Saurabh Maurya.",
-      "why": "It clarifies reservation jurisprudence and merit migration rights for reserved category candidates.",
+      "summary": "Court makes prima facie observation in favour of an OBC candidate who scored more than the last selected unreserved candidate without availing reservation benefits.",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -30,10 +86,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-3",
+      "id": "n-2026-12-27-7",
       "headline": "Allahabad High Court Calls For Mechanism For Automatic Deletion Of Names Of Deceased, Elevated & Senior Advocates From Cause Lists",
-      "summary": "The Allahabad High Court directed its Registry to create an automatic deletion mechanism for deceased, elevated, or Senior Advocates from cause lists. Justice Anish Kumar Gupta noted this prevents confusion and ordered notices to parties to engage new counsel.",
-      "why": "It highlights administrative reforms in court registries to maintain accurate case records.",
+      "summary": "Court directs automatic issuance of notices to litigants to engage new counsel when their advocate dies, is elevated or designated Senior Advocate.",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -43,10 +99,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-4",
+      "id": "n-2026-12-27-8",
       "headline": "1999 Land Fraud Case",
-      "summary": "The Allahabad High Court rejected the anticipatory bail plea of former IPS officer Amitabh Thakur in a 1999 land cheating and forgery case. Police stated they attempted to arrest Thakur 14 times at his residence.",
-      "why": "It highlights criminal procedure and anticipatory bail adjudication involving high-profile accused persons.",
+      "summary": "Police told the Court that attempts to arrest Thakur had been made by visiting his residence 14 times.",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -56,10 +112,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-5",
+      "id": "n-2026-12-27-9",
       "headline": "Acquisition Proceedings Lapse If Award Not Passed Within Two Years Of Section 6 Declaration: J&K&L High Court Quashes 2015 Award",
-      "summary": "The J&K and Ladakh High Court held that land acquisition proceedings lapse if the final award is not passed within two years under Section 11-B of the J&K Land Acquisition Act, 1990. Justice M.A. Chowdhary quashed a belated award while ordering fresh acquisition proceedings.",
-      "why": "It clarifies statutory timelines and consequences of delay in land acquisition laws.",
+      "summary": "The Jammu & Kashmir and Ladakh High Court has held that land acquisition proceedings lapse if the Collector fails to pass the final award within the mandatory two-year period prescribed under Section...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
@@ -69,36 +125,10 @@
       ]
     },
     {
-      "id": "n-2026-12-27-6",
-      "headline": "Rubel Sheikh 'Encounter' Death: Plea In Calcutta High Court Seeks FIR Against Cops, Independent Probe",
-      "summary": "A plea in the Calcutta High Court seeks an FIR and independent probe against police officers over the death of truck driver Rubel Sheikh in custody. Justice Kausik Chanda permitted the filing of the petition on December 26.",
-      "why": "It highlights judicial intervention sought in cases of alleged custodial deaths and police accountability.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/calcutta-high-court/rubel-sheikh-encounter-death-plea-in-calcutta-high-court-seeks-fir-against-police-officers-independent-probe-564159"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-27-7",
-      "headline": "Labelling Motherhood \"Sacred\" Gift To Be \"Cherished\" Reflects Deep-Rooted \"Patriarchal Mindset\": Bombay High Court",
-      "summary": "A full bench of the Bombay High Court observed that labelling motherhood as a sacred gift to be cherished reflects a patriarchal mindset. The bench held a previous division bench's denial of abortion to a 29-year-old woman at 19 weeks was the wrong law.",
-      "why": "It addresses reproductive rights and challenges judicial language reflecting patriarchal norms.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-labelling-motherhood-sacred-gift-cherished-reflects-deep-rooted-patriarchal-mindset-564137"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-27-8",
+      "id": "n-2026-12-27-10",
       "headline": "U.P. Judicial Service Civil Judge (Junior Division) Examination, 2026",
-      "summary": "The Uttar Pradesh Public Service Commission has invited applications for 365 posts of Civil Judge (Junior Division) in the U.P. Judicial Service Examination, 2026.",
-      "why": "It is a key recruitment notification for law graduates aspiring to join the judicial service.",
+      "summary": "Uttar Pradesh Public Service Commission invites application for the post of Civil Judge (Junior Division). Name of the Post: Civil Judge (Junior Division) No. of Post: 365 (Three Hundred and...",
+      "why": "New laws, bills and notifications change what applies from the day they take effect.",
       "category": "New law",
       "sources": [
         {
@@ -108,20 +138,5 @@
       ]
     }
   ],
-  "judgment": {
-    "title": "Land Acquisition Lapse Case (Chann Matlooni Village Landowners v. Authorities)",
-    "court": "Jammu & Kashmir and Ladakh High Court",
-    "date": "reported 2026-12-27",
-    "facts": "Eight landowners from Chann Matlooni village in Samba district challenged land acquisition proceedings for the four-laning of a National Highway. The authorities took possession of agricultural land measuring 4 kanals and 12 marlas without paying compensation, and passed the final award more than three-and-a-half years after the Section 6 declaration.",
-    "issue": "Whether land acquisition proceedings lapse if the Collector fails to pass the final award within the mandatory two-year period prescribed under Section 11-B of the J&K Land Acquisition Act, 1990.",
-    "holding": "The High Court held that land acquisition proceedings lapse if the final award is not passed within the mandatory two-year period from the Section 6 publication, and quashed the belated award. It directed fresh acquisition proceedings and ordered market value determination as of January 12, 2015, since the NHAI already utilized the land.",
-    "why": "It clarifies statutory time limits for land acquisition awards and protects landowners' rights against administrative delays.",
-    "sources": [
-      {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/jammu-kashmir/acquisition-proceedings-lapse-if-award-not-passed-within-two-years-of-section-6-declaration-jkl-high-court-quashes-2015-award-for-highway-land-564087"
-      }
-    ]
-  },
   "items": []
 }
