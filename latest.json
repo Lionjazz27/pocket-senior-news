@@ -1,172 +1,187 @@
 {
   "date": "2026-12-28",
-  "updated": "2026-12-28T08:30:41.415Z",
-  "generator": "rules",
+  "updated": "2026-12-28T18:00:37.547Z",
+  "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-28-1",
-      "headline": "Former Supreme Court Justice Pankaj Mithal appointed Lokayukta of Uttar Pradesh",
-      "summary": "Former Supreme Court Justice Pankaj Mithal has been appointed as the Lokayukta of Uttar Pradesh. He succeeds Justice Sanjay Misra to the post and will have a tenure five years from the date he assumes charge or until he ",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
+      "headline": "National Conference moves J&K High Court against LG’s nomination of five MLAs",
+      "summary": "The National Conference moved the J&K and Ladakh High Court challenging the LG's nomination of five MLAs. Filed via Dr. Farooq Abdullah, the plea claims nominations occurred without the elected Council of Ministers' advice.",
+      "why": "Highlights the ongoing power tussle and constitutional boundaries between the LG and elected ministers in J&K.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/former-supreme-court-justice-pankaj-mithal-appointed-lokayukta-of-uttar-pradesh"
+          "url": "https://www.barandbench.com/news/national-conference-moves-jk-high-court-against-lgs-nomination-of-five-mlas"
+        },
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/job-updates/readers-vacancy-at-high-court-of-jammu-kashmir-and-ladakh-564217"
         }
       ]
     },
     {
       "id": "n-2026-12-28-2",
-      "headline": "Supreme Court Suo Motu Cases In 2026 : Annual Round-Up",
-      "summary": "2026 was certainly a year when the Supreme Court exercised its suo motu power to register cases rather liberally. At LiveLaw, we reported more than 20 suo motu cases registered this year, mostly by...",
-      "why": "Supreme Court rulings bind every court in India (Art. 141).",
-      "category": "Supreme Court",
+      "headline": "Centre Notifies Appointment Of 6 Judges To Chhattisgarh High Court",
+      "summary": "The Central Government notified the appointment of six persons as judges and additional judges to the Chhattisgarh High Court. The Supreme Court Collegium had made these recommendations on October 26.",
+      "why": "Keeps law students informed about judicial appointments and structural changes in high court benches.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-suo-motu-cases-in-2026-annual-round-up-564198"
+          "url": "https://www.livelaw.in/top-stories/centre-notifies-appointment-of-6-judges-to-chhattisgarh-high-court-564265"
+        },
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/centre-notifies-appointment-of-4-lawyers-two-judicial-officers-as-chhattisgarh-high-court-judges"
         }
       ]
     },
     {
       "id": "n-2026-12-28-3",
-      "headline": "Readers Vacancy At High Court Of Jammu & Kashmir And Ladakh",
-      "summary": "The Jammu & Kashmir and Ladakh High Court has stayed an order directing the J&K administration to pay a compensation of ₹10 lakh to a man who was used as a human shield by the Army in 2017 [Union Territory of J&K V/s Nat",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "UP LT Grade Teacher Recruitment Prima Facie Not In Accordance With Law: High Court Puts Written Exam Result On Hold Over Disability Quota",
+      "summary": "The Allahabad High Court put the written exam result of UP LT Grade Teacher recruitment on hold. The bench observed prima facie that authorities failed to identify posts and determine vacancies for persons with benchmark disabilities under the Rights of Persons with Disabilities Act, 2016.",
+      "why": "Underscores mandatory compliance with statutory disability quotas and reservation mandates in public employment.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/job-updates/readers-vacancy-at-high-court-of-jammu-kashmir-and-ladakh-564217"
-        },
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/jk-high-court-stays-order-directing-10-lakh-compensation-to-man-used-as-human-shield-by-army-in-2017"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/up-lt-grade-teacher-recruitment-result-hold-disability-quota-allahabad-hc-564267"
         }
       ]
     },
     {
       "id": "n-2026-12-28-4",
-      "headline": "Supreme Court Stays Madras High Court Order For Removal Of 245 Houses In Chennai's Kolathur",
-      "summary": "The Supreme Court on December 24 stayed the Madras High Court's order directing the removal of around 245 houses, which are alleged encroachment properties, in Chennai's Kolathur by January 4, 2027.A...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "BREAKING: Calcutta High Court Appoints DIG CID To Conduct Probe Into Rubel Sheikh 'Encounter' Death Case, Seeks Report In 10 Days",
+      "summary": "The Calcutta High Court directed a police investigation by the DIG CID into the custodial death of Rubel Sheikh. A division bench admitted a PIL seeking an independent probe and FIR against involved police officers.",
+      "why": "Demonstrates judicial intervention via PILs to ensure accountability in alleged police encounters and custody deaths.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-stays-madras-high-court-order-for-removal-of-245-houses-in-chennais-kolathur-564199"
+          "url": "https://www.livelaw.in/top-stories/calcutta-high-court-rubel-sheikh-pil-fir-cops-independent-probe-564203"
         }
       ]
     },
     {
       "id": "n-2026-12-28-5",
-      "headline": "Section 223 BNSS Safeguard Applies To NDPS Special Court Taking Cognizance On NCB Complaint: J&K&L High Court",
-      "summary": "Mere use of the expression “Magistrate” in Section 223(1) of the Bharatiya Nagarik Suraksha Sanhita (BNSS) does not exclude the safeguard when a Special Court under a special enactment exercises the...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "LiveLaw Allahabad High Court Weekly Round-Up: December 21 To December 27, 2026",
+      "summary": "The Allahabad High Court published its weekly round-up of judgments and nominal index from December 21 to December 27, 2026.",
+      "why": "Provides quick access to recent judicial precedents and case listings from the Allahabad High Court.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/section-223-bnss-safeguard-applies-to-ndps-special-court-taking-cognizance-on-ncb-complaint-jkl-high-court-564218"
+          "url": "https://www.livelaw.in/round-ups/weekly/livelaw-allahabad-high-court-weekly-round-up-december-21-to-december-27-2026-564266"
         }
       ]
     },
     {
       "id": "n-2026-12-28-6",
-      "headline": "Allahabad High Court Grants Bail To Man In Rape, Conversion Case After Victim Alleges Bajrang Dal Members Dictated False FIR",
-      "summary": "Victim alleges Bajrang Dal members forced her to give a statement and lodged the FIR as per their dictation.",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "Anganwari Appointment Cannot Be Set Aside By Appellate Authority On Ground Of Illegal Family Separation Without Jurisdiction: HP High Court",
+      "summary": "The Himachal Pradesh High Court ruled that an Appellate Authority lacks jurisdiction to examine the legality of a candidate's family separation under Anganwari appointment guidelines.",
+      "why": "Clarifies the jurisdictional limits of administrative appellate authorities in recruitment disputes.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-bail-rape-conversion-case-bajrang-dal-dictated-fir-564220"
+          "url": "https://www.livelaw.in/high-court/himachal-pradesh-high-court/hp-high-court-anganwari-appointment-set-aside-appellate-authority-illegal-family-separation-564178"
         }
       ]
     },
     {
       "id": "n-2026-12-28-7",
-      "headline": "NDPS Act",
-      "summary": "The Kerala High Court recently granted statutory bail to a person accused in an NDPS case after noting that he was not produced before the trial court while considering the application for extension...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "Notice To Proposed Accused Under Section 223 BNSS Must Precede Recording Of Preliminary Evidence: J&K&L High Court",
+      "summary": "The J&K and Ladakh High Court held that Magistrates must issue notice to a proposed accused under Section 223(1) BNSS upon receiving a complaint, before recording preliminary evidence.",
+      "why": "Clarifies mandatory pre-cognizance procedural requirements under the newly enacted criminal procedure law.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-default-bail-non-presence-accused-time-extension-investigation-564191"
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/notice-to-proposed-accused-under-section-223-bnss-must-precede-recording-of-preliminary-evidence-jkl-high-court-564176"
         }
       ]
     },
     {
       "id": "n-2026-12-28-8",
-      "headline": "Payment Of Wages Act",
-      "summary": "The High Court of Jammu & Kashmir and Ladakh at Jammu has held that a principal employer cannot deny its liability to satisfy an award under the Payment of Wages Act, 1936 where the contractor fails...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "Karnataka High Court Directs State To 'Meaningfully' Consider Plea To Fill Vacant Hindi Teacher Posts In Govt Schools",
+      "summary": "The Karnataka High Court directed the State government to meaningfully consider a plea to fill vacant Hindi teacher posts in government schools within two weeks.",
+      "why": "Shows how courts compel executive authorities to act on statutory recruitment duties within strict timelines.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/payment-of-wages-act-principal-employer-cannot-deny-liability-to-satisfy-wages-award-where-contractor-fails-to-pay-jkl-high-court-564170"
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-state-government-steps-fill-up-sanction-hindi-teachers-post-564232"
         }
       ]
     },
     {
       "id": "n-2026-12-28-9",
-      "headline": "West Bengal encounter killings: Calcutta High Court seeks report from DIG (CID)",
-      "summary": "The Calcutta High Court on Monday sought the response of the West Bengal Police to a public interest litigation (PIL) seeking a Special Investigation Team (SIT) probe into recent police encounter deaths in the State incl",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "MP High Court Pulls Up Lawyer For Abandoning Wife Over Alleged Epilepsy, Says Advocates Entrusted With Protecting Rights Of Marginalised",
+      "summary": "The Madhya Pradesh High Court criticized an advocate for abandoning his epileptic wife and leaving her to fend for herself, emphasizing the moral duties of legal professionals.",
+      "why": "Reminds legal professionals of the high ethical and social responsibilities expected of members of the bar.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/west-bengal-encounter-killings-calcutta-high-court-seeks-report-from-dig-cid"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-criticises-advocate-for-abandoning-wife-suffering-from-epilepsy-564225"
         }
       ]
     },
     {
       "id": "n-2026-12-28-10",
-      "headline": "Bar Association's Endorsement Can Be Treated As Certificate Of Practice For Deceased Advocate's Welfare Compensation Claim: Allahabad High…",
-      "summary": "HC says Bar Association's verification of a deceased advocate's practice can be treated as a Certificate of Practice, subject to endorsement by the UP Bar Council.",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "'Let This Judgment Bring A Smile': Kerala High Court Allows Kathakali Runner-Up To Compete In State Kalolsavam After Rain Obscured Judges'…",
+      "summary": "The Kerala High Court allowed Kathakali runner-up Ameya Santhosh to compete in the State Kalolsavam after heavy rain disrupted judges' evaluation during her district-level performance.",
+      "why": "Illustrates equitable judicial relief granted to prevent unfair prejudice against students caused by acts of nature.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-bar-association-endorsement-certificate-practice-deceased-lawyer-compensation-564212"
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-kathakali-artist-state-level-kalolsavam-564194"
         }
       ]
     },
     {
       "id": "n-2026-12-28-11",
-      "headline": "HP High Court Upholds Compensation To Labourer's Husband, Says Heart Attack Triggered By High-Altitude Work Is Employment Accident",
-      "summary": "The Himachal Pradesh High Court has held that a heart attack triggered or aggravated by strenuous physical labour at a high-altitude workplace can constitute an employment-related accident under the...",
-      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
+      "headline": "Top 20 High Court Judgments Of The Week",
+      "summary": "A weekly round-up highlighted various Karnataka, Gauhati, and Madras High Court rulings on hate speech, mosque committee notices, burial grounds, and university accommodations.",
+      "why": "Summarizes critical constitutional and civil rights jurisprudence emerging from multiple high courts.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/himachal-pradesh-high-court/hp-high-court-upholds-compensation-labourer-husband-triggered-high-altitude-work-564175"
+          "url": "https://www.livelaw.in/high-court/all-high-courts/most-important-high-court-judgments-of-the-week-564193"
         }
       ]
     },
     {
       "id": "n-2026-12-28-12",
-      "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "why": "International developments come up in GK rounds, interviews and treaty questions.",
-      "category": "World",
+      "headline": "Courts Summon Senior Officials Not To Humiliate Them But To Ensure Effective Case Dispensation, Says Allahabad High Court",
+      "summary": "The Allahabad High Court observed that summoning senior government officials is meant to ensure effective case dispensation rather than humiliation, as it exempted the Deoria SP.",
+      "why": "Explains the judicial rationale behind coercing executive presence to tackle bureaucratic delays in litigation.",
+      "category": "High Courts",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-courts-summon-senior-officials-effective-case-dispensation-564230"
         }
       ]
     }
   ],
+  "judgment": {
+    "title": "Sudhanshu Pandey and 10 others v. State of Uttar Pradesh and Others",
+    "court": "Allahabad High Court",
+    "date": "reported 2026-12-28",
+    "facts": "Petitioners challenged an advertisement dated October 23, 2026, issued by the UP Education Service Selection Commission for Assistant Teacher (L.T. Grade) posts. They argued authorities failed to identify posts suitable for benchmark disabilities and determine vacancies under Sections 33 and 34 of the Rights of Persons with Disabilities Act, 2016.",
+    "issue": "Whether the recruitment advertisement violated statutory requirements for identifying and reserving posts for persons with benchmark disabilities under the 2016 Act.",
+    "holding": "The High Court prima facie observed the recruitment process was not in accordance with law, permitted the written exam to proceed, but barred the declaration of results until January 11.",
+    "why": "Illustrates how courts protect statutory reservation rights by halting recruitment results for non-compliance with disability laws.",
+    "sources": [
+      {
+        "name": "LiveLaw",
+        "url": "https://www.livelaw.in/high-court/allahabad-high-court/up-lt-grade-teacher-recruitment-result-hold-disability-quota-allahabad-hc-564267"
+      }
+    ]
+  },
   "items": []
 }
