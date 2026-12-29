@@ -1,52 +1,104 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T08:36:18.512Z",
+  "updated": "2026-12-29T15:53:24.882Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-29-1",
-      "headline": "Plea in Supreme Court seeks CBI probe, judicial inquiry into West Bengal police encounter killings",
-      "summary": "An application filed in the Supreme Court seeks a CBI probe and a judicial commission headed by a former Supreme Court judge to investigate alleged extra-judicial encounter killings in West Bengal since May 2026.",
-      "why": "It highlights PIL litigation demanding independent judicial oversight into police encounter killings.",
+      "headline": "Office of Shivam Goel, AoR, Supreme Court of India is looking to hire an Associate in Delhi",
+      "summary": "The office of Shivam Goel, Advocate-on-Record at the Supreme Court of India, is hiring an Associate for its litigation practice located in Greater Kailash-1, South Delhi. Candidates must have 1-2 years of Post-Qualification Experience in civil litigation and arbitration.",
+      "why": "It offers litigation career opportunities for young lawyers with 1-2 years of PQE in Supreme Court and civil practice.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/plea-in-supreme-court-seeks-cbi-probe-judicial-inquiry-into-west-bengal-police-encounter-killings"
+          "url": "https://www.barandbench.com/legal-jobs/office-of-shivam-goel-aor-supreme-court-of-india-is-looking-to-hire-an-associate-in-delhi"
         }
       ]
     },
     {
       "id": "n-2026-12-29-2",
-      "headline": "Supreme Court Slams Haryana Authorities Over Real Estate Regulatory Lapses, Orders CBI Probe Against 5 Departments",
-      "summary": "The Supreme Court slammed Haryana authorities over real estate regulatory lapses and ordered a CBI probe against five departments and their officials, noting a lack of centralized coordination. The bench passed the order on December 2, 2026.",
-      "why": "It demonstrates the Supreme Court's use of extreme measures like CBI investigations against state machinery for regulatory failures.",
+      "headline": "Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings",
+      "summary": "Advocate Vishal Tiwari moved the Supreme Court seeking a CBI probe into alleged police encounter killings in West Bengal this year. The application was filed in a pending 2023 PIL regarding police encounters in Uttar Pradesh, following the custodial death of truck driver Rubel Sheikh.",
+      "why": "It highlights PIL litigation concerning accountability and CBI probes into alleged police encounter killings.",
       "category": "Supreme Court",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-slams-haryana-authorities-over-real-estate-regulatory-lapses-orders-cbi-probe-against-5-departments-564290"
+          "url": "https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-probe-into-west-bengal-encounter-killings-564326"
         }
       ]
     },
     {
       "id": "n-2026-12-29-3",
-      "headline": "Dispute Over Installation Of Shivaji Maharaj Statue Doesn't Amount To Promoting Enmity Between Groups: Bombay High Court Quashes FIR",
-      "summary": "The Bombay High Court quashed an FIR against a farmer, holding that protesting an administration's decision not to install a Chhatrapati Shivaji Maharaj statue and telling police they should feel ashamed does not amount to promoting enmity under Sections 153-A and 505.",
-      "why": "It clarifies the legal threshold for what constitutes promoting enmity versus a lawful protest.",
+      "headline": "Man From Affluent Family Can't Escape Maintenance Liability By Creating Façade Of Being Disowned By Parents: Delhi High Court",
+      "summary": "The Delhi High Court upheld an order directing an MDH Group member to pay ₹1.25 lakh monthly interim maintenance to his wife. The Court stated he could not escape liability by creating a façade of being disowned by his parents.",
+      "why": "It clarifies that affluent family members cannot evade maintenance liabilities by faking estrangement from parents.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/bombay-high-court/dispute-over-installation-of-shivaji-maharaj-statue-doesnt-amount-to-promoting-enmity-between-groups-bombay-high-court-quashes-fir-564281"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/man-from-affluent-family-cant-escape-maintenance-liability-by-creating-faade-of-being-disowned-by-parents-delhi-high-court-564301"
         }
       ]
     },
     {
       "id": "n-2026-12-29-4",
+      "headline": "Delhi High Court sets aside ₹1.08 crore decree against Akasa Air after trial court used AI",
+      "summary": "The Delhi High Court set aside a ₹1.08 crore commercial decree against Akasa Air operator SNV Aviation. The bench found that the commercial court improperly used artificial intelligence to draft its judgment without judicial application of mind.",
+      "why": "It sets a vital precedent on the permissible boundaries and risks of using artificial intelligence in judicial judgments.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/delhi-high-court-sets-aside-108-crore-decree-against-akasa-air-after-trial-court-used-ai"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-29-5",
+      "headline": "Physical Presence Of Abettor At Crime Scene Necessary To Attract Section 114 IPC: Karnataka High Court",
+      "summary": "The Karnataka High Court reiterated that an abettor must be physically present at the crime scene during its commission to attract Section 114 of the IPC. Justice Rajesh Rai K quashed criminal proceedings against a coffee planter accused of assault instigation.",
+      "why": "It clarifies the strict physical presence requirement for applying Section 114 of the IPC against alleged abettors.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-physical-presence-necessary-constitute-abetment-564317"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-29-6",
+      "headline": "Section 138 NI Act",
+      "summary": "The Gujarat High Court quashed a Section 138 NI Act complaint against a company and its director. Bank records proved the entire cheque amount was paid via electronic transfers before the cheques were presented, leaving no legally enforceable debt.",
+      "why": "It reinforces that prior electronic repayments negate legally enforceable debt under Section 138 of the NI Act.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-cheque-bouncing-suppression-online-receipt-564320"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-29-7",
+      "headline": "'Not A Single Brick Has Been Laid': Delhi High Court Issues Contempt Notice To WCD Director Over Delay In Building Child Care Homes",
+      "summary": "The Delhi High Court issued a contempt notice to the Director of Delhi's WCD Department over delays in building child care homes. The bench criticized the government for delaying tactics in fulfilling statutory obligations under the Juvenile Justice Act.",
+      "why": "It demonstrates judicial strictness in enforcing statutory timelines for constructing child care facilities.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/not-a-single-brick-has-been-laid-delhi-high-court-issues-contempt-notice-to-wcd-director-over-delay-in-building-child-care-homes-564300"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-29-8",
       "headline": "Allahabad High Court Acquits Man Sentenced To Death In 2011 Double Murder Case, Holds Prosecution Failed To Prove Guilt",
-      "summary": "The Allahabad High Court acquitted Kaleem of a 2011 double murder and set aside his 2019 death sentence, holding that the prosecution failed to prove the complete chain of circumstances. The Court also dismissed the State's appeal against five other acquitted persons.",
-      "why": "It reinforces the standard of circumstantial evidence required to sustain a death sentence in criminal trials.",
+      "summary": "The Allahabad High Court acquitted a man sentenced to death in 2019 for a 2011 double murder case. The Court gave the appellant the benefit of doubt after finding the prosecution failed to establish a complete chain of circumstantial evidence.",
+      "why": "It highlights appellate scrutiny of circumstantial evidence in capital punishment and double murder cases.",
       "category": "High Courts",
       "sources": [
         {
@@ -56,122 +108,70 @@
       ]
     },
     {
-      "id": "n-2026-12-29-5",
-      "headline": "Mere use of word 'jihadi' does not amount to abuse or insult to Muslim community: Karnataka High Court",
-      "summary": "The Karnataka High Court quashed criminal proceedings against a man over a social media post, holding that the mere use of the word 'jihadi' does not amount to abuse or insult against the Muslim community or promote religious enmity.",
-      "why": "It interprets the legal boundaries of hate speech and offensive terms in social media posts.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/mere-use-of-word-jihadi-does-not-amount-to-abuse-or-insult-to-muslim-community-karnataka-high-court"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-29-6",
-      "headline": "Karnataka High Court Faults Deputy Commissioner For Invoking SC/ST Land Transfer Law In Mutation Proceedings",
-      "summary": "The Karnataka High Court faulted the Deputy Commissioner for exercising powers under the PTCL Act during revenue proceedings under the Karnataka Land Revenue Act to declare sale deeds null and void.",
-      "why": "It clarifies the jurisdictional limits of executive authorities when dealing with SC/ST land transfer laws.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-raps-deputy-commissioner-exercising-ptcl-act-564276"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-29-7",
-      "headline": "Possibility Of Admission Emails Landing In Spam Folder Doesn't Absolve Students Of Responsibility To Pay Fees On Time: Delhi High Court",
-      "summary": "The Delhi High Court held that the possibility of admission emails landing in a spam folder does not absolve students from paying fees on time when brochures require checking the university website, upholding a BTech admission cancellation.",
-      "why": "It establishes student accountability regarding digital communications and strict fee payment deadlines.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/possibility-of-admission-emails-landing-in-spam-folder-doesnt-absolve-students-of-responsibility-to-pay-fees-on-time-delhi-high-court-564298"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-29-8",
-      "headline": "Delhi High Court Pulls Up Family Court For 'Vilifying' Wife While Dismissing Maintenance Execution Pleas",
-      "summary": "The Delhi High Court criticized a Family Court for vilifying a woman, calling her husband a 'poor husband', and misunderstanding Supreme Court directions while dismissing interim maintenance enforcement petitions.",
-      "why": "It addresses judicial propriety and the correct enforcement of interim maintenance orders in matrimonial disputes.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-pulls-up-family-court-for-vilifying-wife-while-dismissing-maintenance-execution-pleas-564294"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-29-9",
-      "headline": "PIL Moved Before Kerala High Court Challenging Proposal To Reduce Number Of POCSO Courts In State From 55 To 23",
-      "summary": "A PIL was moved before the Kerala High Court by the Lady Lawyers Association of Wayanad challenging the Centre's proposal to reduce Fast Track POCSO courts in the State from 55 to 23 starting January 1, 2027.",
-      "why": "It concerns systemic infrastructure and access to justice for child sexual abuse victims.",
+      "headline": "District Collector Can Act As 'Appropriate Govt' Only After State Issues Land Acquisition Notification: AP High Court Full Bench",
+      "summary": "The Andhra Pradesh High Court held that a District Collector can act as the 'appropriate Government' under the Land Acquisition Act only after the State notifies the area for a public purpose. The Full Bench ruled collectors cannot independently issue preliminary notifications beforehand.",
+      "why": "It defines the statutory limits of District Collectors' powers under the Land Acquisition Act.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-public-interest-litigation-pocso-courts-reduction-564316"
+          "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-state-govt-issue-preliminary-land-acquisition-notification-564309"
         }
       ]
     },
     {
       "id": "n-2026-12-29-10",
-      "headline": "Magistrate must hear accused before recording preliminary evidence under Section 223 BNSS: J&K High Court",
-      "summary": "The Jammu & Kashmir and Ladakh High Court held that a Magistrate must hear the accused before recording preliminary evidence under Section 223(1) of the BNSS, giving them a limited opportunity to raise legal objections.",
-      "why": "It interprets a key procedural safeguard for proposed accused individuals under the new criminal codes.",
+      "headline": "Can victim's friend challenge acquittal of murder accused? Calcutta High Court explains",
+      "summary": "The Calcutta High Court held maintainable a criminal appeal filed by a murder victim's close friend against an acquittal. The bench ruled that Section 2(wa) CrPC's definition of victim is not strictly restricted to nearest kin.",
+      "why": "It broadens the legal standing of 'victims' beyond immediate family to challenge trial court acquittals.",
       "category": "High Courts",
       "sources": [
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/magistrate-must-hear-accused-before-recording-preliminary-evidence-under-section-223-bnss-jk-high-court"
+          "url": "https://www.barandbench.com/news/litigation/can-a-friend-challenge-acquittal-of-murder-accused-calcutta-high-court-explains"
         }
       ]
     },
     {
       "id": "n-2026-12-29-11",
-      "headline": "Grounds Of Preventive Detention Must Be Explained To Illiterate Detenu Even If Supplied In Language They Understand: Orissa High Court",
-      "summary": "The Orissa High Court set aside a preventive detention order against an illiterate woman who was given written grounds in Odia without having the contents explained to her, violating Article 22(5) of the Constitution.",
-      "why": "It enforces constitutional safeguards ensuring illiterate detenus properly understand the grounds of their detention.",
+      "headline": "Absence Of Rules Cannot Prevent Courts From Granting 'Total Support' Guardianship To Persons With Disabilities: Delhi High Court",
+      "summary": "The Delhi High Court ruled that courts can grant 'total support' guardianship under Section 14 of the RPwD Act, 2016. Justice Manoj Kumar Ohri held that the absence of detailed rules does not strip courts of their statutory power.",
+      "why": "It ensures courts can exercise statutory guardianship powers for disabled persons despite gaps in rules.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/orissa-high-court/orissa-high-court-annuls-preventive-detention-illiterate-lady-564275"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/absence-of-rules-cannot-prevent-courts-from-granting-total-support-guardianship-to-persons-with-disabilities-delhi-high-court-564308"
         }
       ]
     },
     {
       "id": "n-2026-12-29-12",
-      "headline": "Kerala High Court Refuses To Quash POCSO Case Despite Decision Of Accused & Victim To Marry",
-      "summary": "The Kerala High Court refused to quash a POCSO case despite a settlement and the parties' decision to marry, observing that serious allegations cannot be quashed as it sends an undesirable message to society.",
-      "why": "It sets a precedent against quashing heinous sexual offense cases based on private settlements and marriages.",
+      "headline": "S. 223 BNSS",
+      "summary": "The Allahabad High Court clarified that under Section 223(1) BNSS, a Magistrate must first record complainant and witness statements. Only thereafter must the Magistrate issue notice and give the proposed accused a hearing before taking cognizance.",
+      "why": "It outlines the mandatory procedural steps for Magistrates taking cognizance under the new criminal procedure laws.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-pocso-quash-decision-to-marry-564307"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/section-223-bnss-magistrate-hear-proposed-accused-allahabad-hc-564348"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Supreme Court order on Haryana real estate regulation",
-    "court": "Supreme Court of India",
-    "date": "2026-12-02",
-    "facts": "The Supreme Court examined the functioning of various Haryana government departments regulating real estate development and found their efforts half-hearted, lacking seriousness, and marked by officials passing the buck without a centralized command.",
-    "issue": "Whether the Supreme Court should order a CBI probe into the functioning and slackness of Haryana government departments regarding real estate regulation and development.",
-    "holding": "The Court directed the CBI to register a regular case against the concerned officials and departments of the Haryana Government, including DTCP, HSVP, DFS, DHBVN, and SEIAA, to examine all aspects of slackness and paralysis.",
-    "why": "It illustrates the apex court's authority to direct extreme investigative measures against administrative failure and lack of regulatory accountability.",
+    "title": "SNV Aviation Pvt Ltd v ABS Tour and Travels",
+    "court": "Delhi High Court",
+    "date": "reported 2026-12-29",
+    "facts": "In April 2023, travel agency ABS Tour and Travels booked 640 seats on Akasa Air flights between Delhi and Goa for ₹19.30 lakh and paid ₹4.82 lakh in advance. The agency alleged the airline abruptly cancelled the bookings without notice and sold tickets at a higher profit, seeking ₹1.08 crore for loss of profit. A commercial court at Saket awarded ₹1.08 crore to the travel agency on February 24.",
+    "issue": "Whether the commercial court's judgment decreeing ₹1.08 crore against Akasa Air was sustainable when it relied on artificial intelligence to draft the order without proper application of mind.",
+    "holding": "The Delhi High Court set aside the ₹1.08 crore commercial court decree against Akasa Air after finding that the commercial court used AI to write its judgment without proper application of mind, notably citing contradictory legal propositions to the same Supreme Court judgment.",
+    "why": "It provides crucial guidance for trial courts on the limits of using AI tools in legal drafting and judicial reasoning.",
     "sources": [
       {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/top-stories/supreme-court-slams-haryana-authorities-over-real-estate-regulatory-lapses-orders-cbi-probe-against-5-departments-564290"
+        "name": "Bar & Bench",
+        "url": "https://www.barandbench.com/news/litigation/delhi-high-court-sets-aside-108-crore-decree-against-akasa-air-after-trial-court-used-ai"
       }
     ]
   },
