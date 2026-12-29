@@ -1,26 +1,13 @@
 {
-  "date": "2026-12-29",
-  "updated": "2026-12-29T15:53:24.882Z",
+  "date": "2026-12-30",
+  "updated": "2026-12-29T20:17:08.097Z",
   "generator": "ai",
   "brief": [
     {
-      "id": "n-2026-12-29-1",
-      "headline": "Office of Shivam Goel, AoR, Supreme Court of India is looking to hire an Associate in Delhi",
-      "summary": "The office of Shivam Goel, Advocate-on-Record at the Supreme Court of India, is hiring an Associate for its litigation practice located in Greater Kailash-1, South Delhi. Candidates must have 1-2 years of Post-Qualification Experience in civil litigation and arbitration.",
-      "why": "It offers litigation career opportunities for young lawyers with 1-2 years of PQE in Supreme Court and civil practice.",
-      "category": "Supreme Court",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/legal-jobs/office-of-shivam-goel-aor-supreme-court-of-india-is-looking-to-hire-an-associate-in-delhi"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-29-2",
+      "id": "n-2026-12-30-1",
       "headline": "Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings",
-      "summary": "Advocate Vishal Tiwari moved the Supreme Court seeking a CBI probe into alleged police encounter killings in West Bengal this year. The application was filed in a pending 2023 PIL regarding police encounters in Uttar Pradesh, following the custodial death of truck driver Rubel Sheikh.",
-      "why": "It highlights PIL litigation concerning accountability and CBI probes into alleged police encounter killings.",
+      "summary": "Advocate Vishal Tiwari moved the Supreme Court seeking a CBI probe into alleged police encounter killings in West Bengal this year. The application was filed in a pending 2023 PIL regarding Uttar Pradesh police encounters, following the death of truck driver Rubel Sheikh in police custody.",
+      "why": "It highlights efforts to judicialize and investigate extrajudicial killings and police accountability in state encounters.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +17,49 @@
       ]
     },
     {
-      "id": "n-2026-12-29-3",
+      "id": "n-2026-12-30-2",
+      "headline": "'As If They Were His Friends': Allahabad High Court Slams UP Official Over Reference To Supreme Court Judges Without Honorifics",
+      "summary": "The Allahabad High Court sought an explanation from UP State Transformation Commission CEO Manoj Kumar Singh for omitting honorifics when referring to Supreme Court judges in a memo. The court also questioned his use of the non-existent post title 'CEO, Uttar Pradesh Government'.",
+      "why": "It emphasizes judicial propriety, institutional respect for the judiciary, and accountability in official government memos.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-summons-up-official-sc-judges-honorifics-564363"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-30-3",
+      "headline": "LiveLaw High Courts Daily Highlights: December 29, 2026",
+      "summary": "The Delhi High Court dismissed a PIL challenging delivery, handling, and late-night fees charged by e-commerce platforms, holding that the petition lacked public interest.",
+      "why": "It clarifies the limits of public interest litigation regarding private commercial pricing models.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-29-2026-564368"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-30-4",
+      "headline": "High Court Should Ordinarily Refrain From Exercising Contempt Jurisdiction For Breach Of Injunction When CPC Remedy Exists: Delhi High Court",
+      "summary": "The Delhi High Court held that contempt jurisdiction for breaching an interim injunction should be invoked only in exceptional circumstances when a specific remedy exists under Order XXXIX Rule 2A CPC.",
+      "why": "It guides practitioners on choosing the correct procedural remedy under the CPC over contempt proceedings.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/high-court-should-ordinarily-refrain-from-exercising-contempt-jurisdiction-for-breach-of-injunction-when-cpc-remedy-exists-delhi-high-court-564310"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-30-5",
       "headline": "Man From Affluent Family Can't Escape Maintenance Liability By Creating Façade Of Being Disowned By Parents: Delhi High Court",
-      "summary": "The Delhi High Court upheld an order directing an MDH Group member to pay ₹1.25 lakh monthly interim maintenance to his wife. The Court stated he could not escape liability by creating a façade of being disowned by his parents.",
-      "why": "It clarifies that affluent family members cannot evade maintenance liabilities by faking estrangement from parents.",
+      "summary": "The Delhi High Court upheld an order directing an MDH Group member to pay ₹1.25 lakh monthly maintenance to his wife. It ruled he could not escape liability by creating a façade of being disowned by his parents.",
+      "why": "It prevents affluent spouses from evading maintenance obligations through fabricated family disownment.",
       "category": "High Courts",
       "sources": [
         {
@@ -43,23 +69,10 @@
       ]
     },
     {
-      "id": "n-2026-12-29-4",
-      "headline": "Delhi High Court sets aside ₹1.08 crore decree against Akasa Air after trial court used AI",
-      "summary": "The Delhi High Court set aside a ₹1.08 crore commercial decree against Akasa Air operator SNV Aviation. The bench found that the commercial court improperly used artificial intelligence to draft its judgment without judicial application of mind.",
-      "why": "It sets a vital precedent on the permissible boundaries and risks of using artificial intelligence in judicial judgments.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/delhi-high-court-sets-aside-108-crore-decree-against-akasa-air-after-trial-court-used-ai"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-29-5",
+      "id": "n-2026-12-30-6",
       "headline": "Physical Presence Of Abettor At Crime Scene Necessary To Attract Section 114 IPC: Karnataka High Court",
-      "summary": "The Karnataka High Court reiterated that an abettor must be physically present at the crime scene during its commission to attract Section 114 of the IPC. Justice Rajesh Rai K quashed criminal proceedings against a coffee planter accused of assault instigation.",
-      "why": "It clarifies the strict physical presence requirement for applying Section 114 of the IPC against alleged abettors.",
+      "summary": "The Karnataka High Court reiterated that an abettor must be physically present at the crime scene during its commission to attract Section 114 IPC. Justice Rajesh Rai K thus quashed criminal proceedings against a coffee planter.",
+      "why": "It defines the strict physical presence requirement needed to invoke Section 114 IPC for abetment.",
       "category": "High Courts",
       "sources": [
         {
@@ -69,10 +82,10 @@
       ]
     },
     {
-      "id": "n-2026-12-29-6",
+      "id": "n-2026-12-30-7",
       "headline": "Section 138 NI Act",
-      "summary": "The Gujarat High Court quashed a Section 138 NI Act complaint against a company and its director. Bank records proved the entire cheque amount was paid via electronic transfers before the cheques were presented, leaving no legally enforceable debt.",
-      "why": "It reinforces that prior electronic repayments negate legally enforceable debt under Section 138 of the NI Act.",
+      "summary": "The Gujarat High Court quashed a Section 138 NI Act complaint against a company and its director after bank records showed the full amount was paid via electronic transfer before cheques were presented.",
+      "why": "It reinforces that pre-presentation payment negates legally enforceable debt under Section 138 NI Act.",
       "category": "High Courts",
       "sources": [
         {
@@ -82,10 +95,10 @@
       ]
     },
     {
-      "id": "n-2026-12-29-7",
+      "id": "n-2026-12-30-8",
       "headline": "'Not A Single Brick Has Been Laid': Delhi High Court Issues Contempt Notice To WCD Director Over Delay In Building Child Care Homes",
-      "summary": "The Delhi High Court issued a contempt notice to the Director of Delhi's WCD Department over delays in building child care homes. The bench criticized the government for delaying tactics in fulfilling statutory obligations under the Juvenile Justice Act.",
-      "why": "It demonstrates judicial strictness in enforcing statutory timelines for constructing child care facilities.",
+      "summary": "The Delhi High Court issued a contempt notice to the Delhi WCD Director over delays in constructing child care homes for juveniles in conflict with law, citing delaying tactics.",
+      "why": "It holds state authorities accountable for failing to fulfill statutory child welfare obligations.",
       "category": "High Courts",
       "sources": [
         {
@@ -95,10 +108,10 @@
       ]
     },
     {
-      "id": "n-2026-12-29-8",
+      "id": "n-2026-12-30-9",
       "headline": "Allahabad High Court Acquits Man Sentenced To Death In 2011 Double Murder Case, Holds Prosecution Failed To Prove Guilt",
-      "summary": "The Allahabad High Court acquitted a man sentenced to death in 2019 for a 2011 double murder case. The Court gave the appellant the benefit of doubt after finding the prosecution failed to establish a complete chain of circumstantial evidence.",
-      "why": "It highlights appellate scrutiny of circumstantial evidence in capital punishment and double murder cases.",
+      "summary": "The Allahabad High Court acquitted Kaleem of a 2011 double murder and set aside his death sentence, holding that the prosecution failed to establish a complete chain of circumstantial evidence.",
+      "why": "It sets a vital precedent on the strict evidentiary standards required in circumstantial death penalty cases.",
       "category": "High Courts",
       "sources": [
         {
@@ -108,10 +121,10 @@
       ]
     },
     {
-      "id": "n-2026-12-29-9",
+      "id": "n-2026-12-30-10",
       "headline": "District Collector Can Act As 'Appropriate Govt' Only After State Issues Land Acquisition Notification: AP High Court Full Bench",
-      "summary": "The Andhra Pradesh High Court held that a District Collector can act as the 'appropriate Government' under the Land Acquisition Act only after the State notifies the area for a public purpose. The Full Bench ruled collectors cannot independently issue preliminary notifications beforehand.",
-      "why": "It defines the statutory limits of District Collectors' powers under the Land Acquisition Act.",
+      "summary": "The Andhra Pradesh High Court held that a District Collector can act as the 'appropriate Government' under the Land Acquisition Act only after the State notifies the area for a public purpose.",
+      "why": "It delineates the statutory limits of executive authority in land acquisition preliminary notifications.",
       "category": "High Courts",
       "sources": [
         {
@@ -121,23 +134,10 @@
       ]
     },
     {
-      "id": "n-2026-12-29-10",
-      "headline": "Can victim's friend challenge acquittal of murder accused? Calcutta High Court explains",
-      "summary": "The Calcutta High Court held maintainable a criminal appeal filed by a murder victim's close friend against an acquittal. The bench ruled that Section 2(wa) CrPC's definition of victim is not strictly restricted to nearest kin.",
-      "why": "It broadens the legal standing of 'victims' beyond immediate family to challenge trial court acquittals.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/can-a-friend-challenge-acquittal-of-murder-accused-calcutta-high-court-explains"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-29-11",
+      "id": "n-2026-12-30-11",
       "headline": "Absence Of Rules Cannot Prevent Courts From Granting 'Total Support' Guardianship To Persons With Disabilities: Delhi High Court",
-      "summary": "The Delhi High Court ruled that courts can grant 'total support' guardianship under Section 14 of the RPwD Act, 2016. Justice Manoj Kumar Ohri held that the absence of detailed rules does not strip courts of their statutory power.",
-      "why": "It ensures courts can exercise statutory guardianship powers for disabled persons despite gaps in rules.",
+      "summary": "The Delhi High Court held that courts can grant 'total support' guardianship to disabled persons under Section 14 of the RPwD Act, 2016, despite the absence of formal rules.",
+      "why": "It ensures that statutory rights for persons with disabilities are not stymied by administrative rule gaps.",
       "category": "High Courts",
       "sources": [
         {
@@ -147,10 +147,10 @@
       ]
     },
     {
-      "id": "n-2026-12-29-12",
+      "id": "n-2026-12-30-12",
       "headline": "S. 223 BNSS",
-      "summary": "The Allahabad High Court clarified that under Section 223(1) BNSS, a Magistrate must first record complainant and witness statements. Only thereafter must the Magistrate issue notice and give the proposed accused a hearing before taking cognizance.",
-      "why": "It outlines the mandatory procedural steps for Magistrates taking cognizance under the new criminal procedure laws.",
+      "summary": "The Allahabad High Court ruled that a Magistrate must first record the complainant and witness statements before issuing notice to a proposed accused and granting a hearing under Section 223 BNSS.",
+      "why": "It clarifies the procedural sequence required for Magistrates taking cognizance under the BNSS.",
       "category": "High Courts",
       "sources": [
         {
@@ -161,17 +161,17 @@
     }
   ],
   "judgment": {
-    "title": "SNV Aviation Pvt Ltd v ABS Tour and Travels",
-    "court": "Delhi High Court",
-    "date": "reported 2026-12-29",
-    "facts": "In April 2023, travel agency ABS Tour and Travels booked 640 seats on Akasa Air flights between Delhi and Goa for ₹19.30 lakh and paid ₹4.82 lakh in advance. The agency alleged the airline abruptly cancelled the bookings without notice and sold tickets at a higher profit, seeking ₹1.08 crore for loss of profit. A commercial court at Saket awarded ₹1.08 crore to the travel agency on February 24.",
-    "issue": "Whether the commercial court's judgment decreeing ₹1.08 crore against Akasa Air was sustainable when it relied on artificial intelligence to draft the order without proper application of mind.",
-    "holding": "The Delhi High Court set aside the ₹1.08 crore commercial court decree against Akasa Air after finding that the commercial court used AI to write its judgment without proper application of mind, notably citing contradictory legal propositions to the same Supreme Court judgment.",
-    "why": "It provides crucial guidance for trial courts on the limits of using AI tools in legal drafting and judicial reasoning.",
+    "title": "Kaleem alias Kalu v. State",
+    "court": "Allahabad High Court",
+    "date": "reported 2026-12-30",
+    "facts": "Two persons, Gyan Singh and Rajpal, went missing in December 2011, and their bodies were later found in a Muzaffarnagar sugarcane field. The prosecution alleged they were abducted for a ₹2 lakh ransom and murdered. In 2019, a trial court convicted appellant Kaleem under Sections 364-A and 302 IPC and Section 25 of the Arms Act, sentencing him to death, while acquitting five other co-accused.",
+    "issue": "Whether the prosecution successfully established a complete chain of circumstantial evidence pointing exclusively towards the guilt of the appellant Kaleem for abduction, ransom, and murder.",
+    "holding": "The High Court found multiple deficiencies and inconsistencies in the prosecution's circumstantial evidence—including missing ransom mentions in initial police reports—and ruled that the prosecution failed to prove guilt, granting the appellant the benefit of doubt and setting aside his death sentence.",
+    "why": "It reinforces the stringent standard of proof required in circumstantial evidence cases, especially where the death penalty is involved.",
     "sources": [
       {
-        "name": "Bar & Bench",
-        "url": "https://www.barandbench.com/news/litigation/delhi-high-court-sets-aside-108-crore-decree-against-akasa-air-after-trial-court-used-ai"
+        "name": "LiveLaw",
+        "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-acquits-death-row-convict-2011-double-murder-564323"
       }
     ]
   },
