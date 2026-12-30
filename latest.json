@@ -1,15 +1,32 @@
 {
   "date": "2026-12-30",
-  "updated": "2026-12-30T08:10:16.829Z",
+  "updated": "2026-12-30T15:22:25.916Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-30-1",
-      "headline": "Delhi High Court Grants Bail To Advocate Accused Of Creating Ruckus In Supreme Court, Making Allegations Against CJI Surya Kant",
-      "summary": "The Delhi High Court granted bail to advocate Dr. Pravin Singhal. He was accused of creating a ruckus in Supreme Court Courtroom No. 1, shouting, and distributing pamphlets with derogatory remarks against the CJI.",
-      "why": "It highlights court decorum, the limits of advocacy, and bail jurisprudence regarding misconduct within court premises.",
+      "headline": "100 Important Supreme Court Judgments Of 2026",
+      "summary": "LiveLaw has published Part 1 of its 100 most important Supreme Court judgments of 2026, covering the first 25 rulings of the year.",
+      "why": "It gives litigators a quick guide to key Supreme Court precedents and important legal questions addressed in 2026.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/videos/supreme-court-uapa-umar-khalid-law-legal-news-clat-judiciary-upsc-news-india-564419"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-30-2",
+      "headline": "Delhi High Court grants bail to lawyer who made allegations against CJI Surya Kant in open court",
+      "summary": "The Delhi High Court granted bail on December 28, 2026, to lawyer Pravin Singhal, who was accused of making derogatory remarks against CJI Surya Kant in open court.",
+      "why": "It outlines the limits of permissible conduct in court and sets standards for bail when offences are bailable and triable by a magistrate.",
       "category": "High Courts",
       "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/delhi-high-court-grants-bail-to-lawyer-who-made-allegations-against-cji-surya-kant-in-open-court"
+        },
         {
           "name": "LiveLaw",
           "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-grants-bail-to-advocate-accused-of-creating-ruckus-in-supreme-court-making-allegations-against-cji-surya-kant-564392"
@@ -17,158 +34,153 @@
       ]
     },
     {
-      "id": "n-2026-12-30-2",
-      "headline": "Allahabad High Court shocked after UP think tank memo omits \"honourable\" for Supreme Court judges",
-      "summary": "The Allahabad High Court sought an explanation from Manoj Kumar Singh, CEO of the State Transformation Commission and retired IAS officer, for omitting honorifics for Supreme Court judges in an official communication.",
-      "why": "It stresses institutional respect and the proper protocol required when state officials reference members of the judiciary.",
+      "id": "n-2026-12-30-3",
+      "headline": "Punjab civil service recruitment: Punjab & Haryana High Court halts CBI probe",
+      "summary": "The Punjab and Haryana High Court on Wednesday stayed a single-judge order directing a CBI preliminary inquiry into PPSC civil services recruitment malpractices.",
+      "why": "It prevents parallel proceedings when the same controversy is already pending adjudication before a regular division bench.",
       "category": "High Courts",
       "sources": [
         {
           "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/allahabad-high-court-shocked-after-up-think-tank-memo-omits-honourable-for-supreme-court-judges"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-30-3",
-      "headline": "'As If They Were His Friends': Allahabad High Court Slams UP Official Over Reference To Supreme Court Judges Without Honorifics",
-      "summary": "The Allahabad High Court slammed UP STC CEO Manoj Kumar Singh for naming three Supreme Court judges without honorifics or judicial descriptions in a September 2026 memo, and questioned his self-description as 'CEO, Uttar Pradesh Government'.",
-      "why": "It highlights judicial expectations of administrative propriety and correct official nomenclature regarding the judiciary.",
-      "category": "High Courts",
-      "sources": [
+          "url": "https://www.barandbench.com/news/punjab-civil-service-recruitment-punjab-haryana-high-court-halts-cbi-probe"
+        },
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-summons-up-official-sc-judges-honorifics-564363"
+          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/pcs-recruitment-row-punjab-haryana-high-court-puts-cbi-probe-order-in-abeyance-till-next-date-564412"
         }
       ]
     },
     {
       "id": "n-2026-12-30-4",
-      "headline": "Delay In Trial Cannot Justify Excluding Essential Medical Evidence: J&K&L High Court Directs Doctor's Examination In Attempted Foeticide…",
-      "summary": "The Jammu and Kashmir and Ladakh High Court held that a trial court cannot refuse to examine a material medical witness merely due to trial delays. Justice Shahzad Azeem set aside a Srinagar sessions judge's order under Section 315 RPC.",
-      "why": "It reinforces that trial delays do not justify discarding essential medical evidence necessary to establish an offence.",
+      "headline": "Karnataka High Court quashes case over WhatsApp message linking Wayanad landslide to cow slaughter",
+      "summary": "The Karnataka High Court quashed a criminal case against a man accused of promoting communal enmity via a WhatsApp message linking the Wayanad landslide to cow slaughter.",
+      "why": "It clarifies the threshold for the essential ingredients required to constitute an offence under Section 353(2) of the BNS.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/delay-in-trial-cannot-justify-excluding-essential-medical-evidence-jkl-high-court-directs-doctors-examination-in-section-315-rpc-case-564399"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/karnataka-high-court-quashes-case-over-whatsapp-message-linking-wayanad-landslide-to-cow-slaughter"
         }
       ]
     },
     {
       "id": "n-2026-12-30-5",
-      "headline": "Delhi High Court Refuses To Restore Advocate's LLB Degree Withdrawn For Securing Admission On False SC Certificate",
-      "summary": "The Delhi High Court refused to restore an advocate's LLB degree withdrawn by Delhi University. The petitioner had secured admission under the SC category without belonging to the community.",
-      "why": "It demonstrates that subsequent practice as an advocate does not cure fraud in obtaining an academic degree and professional qualification.",
+      "headline": "Jammu & Kashmir High Court refuses interim stay on LG’s nomination of five MLAs",
+      "summary": "The J&K and Ladakh High Court declined interim relief on Wednesday in a plea by the National Conference challenging the LG's nomination of five MLAs.",
+      "why": "It highlights judicial scrutiny regarding executive power and legislative nominations in the Union Territory of Jammu and Kashmir.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-refuses-to-restore-advocates-llb-degree-withdrawn-for-securing-admission-on-false-sc-certificate-564312"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/jammu-kashmir-high-court-refuses-interim-stay-on-lgs-nomination-of-five-mlas"
         }
       ]
     },
     {
       "id": "n-2026-12-30-6",
-      "headline": "Rubel Sheikh 'Encounter' Death: Calcutta High Court Forms Independent Forensic Team To Examine Post-Mortem Report",
-      "summary": "The Calcutta High Court directed the formation of an independent forensic team from medical colleges on December 30, 2026, to examine the post-mortem report in the death of truck driver Rubel Sheikh.",
-      "why": "It showcases judicial intervention in ensuring credible forensic investigation in disputed custodial or unnatural death cases.",
+      "headline": "S. 319 CrPC",
+      "summary": "The Allahabad High Court held that individuals exonerated during police investigations can still be summoned to face trial under Section 319 CrPC if evidence warrants it.",
+      "why": "It defines the scope and discretionary application of Section 319 CrPC to prevent a failure of justice in criminal trials.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/calcutta-high-court-rubel-sheikh-encounter-death-564395"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-section-319-crpc-persons-exonerated-investigation-summoned-564422"
         }
       ]
     },
     {
       "id": "n-2026-12-30-7",
-      "headline": "SARFAESI Act",
-      "summary": "The Chhattisgarh High Court held that orders under Section 14 of the SARFAESI Act must be executed without unnecessary delay, despite the lack of a prescribed time limit for the Executive Magistrate.",
-      "why": "It ensures timely execution of statutory recovery measures and prevents administrative delays under the SARFAESI Act.",
+      "headline": "'Allow Breathing Time': MP High Court Bars Demolitions Between 6 PM On Date Of Adverse Order And 11 AM On Next Working Day",
+      "summary": "The MP High Court barred municipal authorities from executing demolitions between 6 PM on an adverse order's date and 11 AM the next day, fining an estate officer ₹10,000.",
+      "why": "It ensures affected citizens get adequate breathing time to pursue legal remedies against adverse eviction orders.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-absence-time-limit-execution-s14-orders-doesnt-permit-tehsildars-sit-matters-564375"
+          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-directs-ujjain-development-authority-to-avoid-late-night-or-early-morning-demolitions-564420"
         }
       ]
     },
     {
       "id": "n-2026-12-30-8",
-      "headline": "Criticising Municipal Corporator Over 'Pathetic' Roads Not Defamation, FIR Can't Be Used To Curb Dissent: Gujarat High Court",
-      "summary": "The Gujarat High Court held that raising grievances against a Municipal Corporator over pathetic roads is not defamation. It quashed an FIR, ruling that public dissent cannot be stifled via criminal law.",
-      "why": "It protects free speech and public scrutiny of elected representatives against misuse of criminal law to curb dissent.",
+      "headline": "Maintenance Tribunal Can't Pass Ex Parte Order Against Senior Citizen's Son Living Abroad Without Serving Summons Through Centre: Kerala…",
+      "summary": "The Kerala High Court held that the Maintenance Tribunal cannot pass ex parte orders against relatives abroad without serving summons through the Central government under the 2007 Act.",
+      "why": "It reinforces mandatory statutory procedures for serving notice to respondents residing outside India under the Senior Citizens Act.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-fir-public-dissent-grievance-against-municipal-corporator-564390"
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-maintenance-tribunal-senior-citizens-relatives-living-abroad-564418"
         }
       ]
     },
     {
       "id": "n-2026-12-30-9",
-      "headline": "'Judge-In-The-Loop Is Mandatory': Delhi High Court Says Judges Cannot Abdicate Responsibility Of Verifying AI-Assisted Judgments",
-      "summary": "The Delhi High Court emphasized that the 'Judge-in-the-Loop' principle is mandatory. Judges can use AI for research and drafting, but bear ultimate verification responsibility and must not upload case documents to public AI platforms.",
-      "why": "It sets crucial data privacy and accountability standards for artificial intelligence integration in judicial adjudication.",
+      "headline": "POSH Act",
+      "summary": "The Kerala High Court set aside an AAI Internal Complaints Committee enquiry report because the accused was not served the original complaint copy under the POSH Act.",
+      "why": "It reinforces the absolute necessity of adhering to principles of natural justice and procedural fairness in POSH inquiries.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/judge-in-the-loop-is-mandatory-delhi-high-court-says-judges-cannot-abdicate-responsibility-of-verifying-ai-assisted-judgments-564389"
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-posh-non-service-original-complaint-564415"
         }
       ]
     },
     {
       "id": "n-2026-12-30-10",
-      "headline": "Chhattisgarh High Court Stays Woman Officer's Transfer Over Concerns About Autistic Daughter's Treatment",
-      "summary": "The Chhattisgarh High Court stayed a woman officer's transfer for 25 days. It directed a competent committee to consider her representation regarding her daughter's Autism Spectrum Disorder treatment.",
-      "why": "It highlights judicial sensitivity to familial and medical exigencies when reviewing administrative transfer orders.",
+      "headline": "Muslim Father Liable To Maintain Unmarried Daughter Even After She Attains Majority: Gujarat High Court",
+      "summary": "The Gujarat High Court held that a Muslim father is legally liable to maintain his unmarried daughter even after she attains majority.",
+      "why": "It settles the legal position on a Muslim father's maintenance obligations towards his adult, unmarried daughters.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-stays-mothers-transfer-25-days-directs-consideration-plea-against-transfer-daughter-autism-therapy-564373"
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-muslim-father-unmarried-daughter-maintenance-564394"
         }
       ]
     },
     {
       "id": "n-2026-12-30-11",
-      "headline": "Delhi High Court restrains Shein, influencer from using T-Series songs for Instagram promotion",
-      "summary": "The Delhi High Court restrained fashion brand Shein and a UK content creator from using five T-Series Bollywood songs for Instagram promotions. It also referred the copyright dispute to mediation.",
-      "why": "It highlights intellectual property rights enforcement on social media and the court's push for commercial mediation.",
+      "headline": "Allahabad High Court Grants Divorce To Couple Who Lived Together For Just 15 Days Without Remitting Case To Family Court",
+      "summary": "The Allahabad High Court granted a direct decree of divorce to a couple married for only 15 days, holding that remitting the settled matter to family court is useless.",
+      "why": "It demonstrates judicial pragmatism in dissolving irretrievably broken down marriages without forcing unnecessary remands.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/delhi-high-court-restrains-shein-influencer-from-using-t-series-songs-for-instagram-promotion"
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-grants-divorce-decree-appeal-instead-remitting-matter-family-court-564414"
         }
       ]
     },
     {
       "id": "n-2026-12-30-12",
-      "headline": "LiveLaw Gauhati High Court Annual Digest, 2026",
-      "summary": "The Gauhati High Court published its Annual Digest for 2026, compiling judgments and nominal indexes ranging from citation numbers 2026 LiveLaw (Gau) 1 to 277.",
-      "why": "It serves as an essential legal research index for practitioners tracking precedents from the Gauhati High Court.",
+      "headline": "Kerala High Court Dismisses PIL Against Lakshadweep Police Order Regulating Public Assemblies, Says Petitioner Lacks Locus",
+      "summary": "The Kerala High Court dismissed a PIL challenging a Lakshadweep Police order on public assemblies, ruling the petitioner lacked locus standi.",
+      "why": "It reiterates the strict locus standi requirements for maintaining Public Interest Litigations against administrative orders.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/all-high-courts/livelaw-gauhati-high-court-annual-digest-2026-564374"
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-pil-lakshadweep-police-order-petitioner-lacks-locus-standii-564413"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Dr. Pravin Singhal v. State",
+    "title": "Dr Pravin Singhal Vs State of NCT of Delhi",
     "court": "Delhi High Court",
-    "date": "reported 2026-12-30",
-    "facts": "On November 16, advocate Dr. Pravin Singhal allegedly created a ruckus in Court No. 1 of the Supreme Court before proceedings commenced. When reminded by a judge about mentioning timings, he shouted, questioned the CJI's integrity, and sought to distribute pamphlets containing derogatory allegations against judges.",
-    "issue": "Whether the advocate accused of disrupting Supreme Court proceedings and making objectionable remarks against judges should be granted bail.",
-    "holding": "The Delhi High Court granted bail to the advocate, noting through Justice Arun Bhardwaj that his conduct deserved serious disapproval for coming prepared with offensive pamphlets to disturb proceedings.",
-    "why": "It demonstrates how high courts balance the gravity of courtroom misconduct and contemptuous behavior with the fundamental jurisprudence of granting bail.",
+    "date": "2026-12-28",
+    "facts": "Lawyer Pravin Singhal approached a Bench comprising CJI Surya Kant and Justices Joymalya Bagchi and V Mohana on November 16 seeking an urgent hearing on alleged corruption in the judiciary. When asked to wait, Singhal refused, questioned the CJI's suitability, made derogatory remarks, and attempted to distribute pamphlets containing allegations against judges.",
+    "issue": "Whether the accused lawyer should be granted bail despite making derogatory remarks and attempting to distribute pamphlets against judges in open court.",
+    "holding": "The Delhi High Court granted bail to the accused, considering that the offences were bailable and triable by a magistrate except for Section 138 of BNS, 2023, and taking into account his period of incarceration.",
+    "why": "It sets a significant precedent on judicial restraint, bail jurisprudence for bailable offences, and the legal handling of contemptuous conduct in open court.",
     "sources": [
+      {
+        "name": "Bar & Bench",
+        "url": "https://www.barandbench.com/news/delhi-high-court-grants-bail-to-lawyer-who-made-allegations-against-cji-surya-kant-in-open-court"
+      },
       {
         "name": "LiveLaw",
         "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-grants-bail-to-advocate-accused-of-creating-ruckus-in-supreme-court-making-allegations-against-cji-surya-kant-564392"
