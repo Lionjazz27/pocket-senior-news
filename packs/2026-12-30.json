@@ -1,26 +1,39 @@
 {
   "date": "2026-12-30",
-  "updated": "2026-12-29T22:48:37.052Z",
+  "updated": "2026-12-30T08:10:16.829Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2026-12-30-1",
-      "headline": "Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings",
-      "summary": "Advocate Vishal Tiwari has moved the Supreme Court seeking a CBI probe into alleged police encounter killings in West Bengal this year. The application was filed in a pending 2023 public interest litigation on Uttar Pradesh police encounters, following the death of a truck driver in police firing while in custody.",
-      "why": "It highlights legal challenges against alleged police encounter killings and custody deaths in West Bengal.",
-      "category": "Supreme Court",
+      "headline": "Delhi High Court Grants Bail To Advocate Accused Of Creating Ruckus In Supreme Court, Making Allegations Against CJI Surya Kant",
+      "summary": "The Delhi High Court granted bail to advocate Dr. Pravin Singhal. He was accused of creating a ruckus in Supreme Court Courtroom No. 1, shouting, and distributing pamphlets with derogatory remarks against the CJI.",
+      "why": "It highlights court decorum, the limits of advocacy, and bail jurisprudence regarding misconduct within court premises.",
+      "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-probe-into-west-bengal-encounter-killings-564326"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-grants-bail-to-advocate-accused-of-creating-ruckus-in-supreme-court-making-allegations-against-cji-surya-kant-564392"
         }
       ]
     },
     {
       "id": "n-2026-12-30-2",
+      "headline": "Allahabad High Court shocked after UP think tank memo omits \"honourable\" for Supreme Court judges",
+      "summary": "The Allahabad High Court sought an explanation from Manoj Kumar Singh, CEO of the State Transformation Commission and retired IAS officer, for omitting honorifics for Supreme Court judges in an official communication.",
+      "why": "It stresses institutional respect and the proper protocol required when state officials reference members of the judiciary.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/allahabad-high-court-shocked-after-up-think-tank-memo-omits-honourable-for-supreme-court-judges"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-30-3",
       "headline": "'As If They Were His Friends': Allahabad High Court Slams UP Official Over Reference To Supreme Court Judges Without Honorifics",
-      "summary": "The Allahabad High Court sought an explanation from UP State Transformation Commission CEO Manoj Kumar Singh for omitting honorifics when referring to Supreme Court judges in an official memo. The Court also questioned his use of a non-existent official designation.",
-      "why": "It highlights judicial scrutiny over proper institutional decorum and official communications by state bureaucrats.",
+      "summary": "The Allahabad High Court slammed UP STC CEO Manoj Kumar Singh for naming three Supreme Court judges without honorifics or judicial descriptions in a September 2026 memo, and questioned his self-description as 'CEO, Uttar Pradesh Government'.",
+      "why": "It highlights judicial expectations of administrative propriety and correct official nomenclature regarding the judiciary.",
       "category": "High Courts",
       "sources": [
         {
@@ -30,148 +43,135 @@
       ]
     },
     {
-      "id": "n-2026-12-30-3",
-      "headline": "LiveLaw High Courts Daily Highlights: December 29, 2026",
-      "summary": "The Delhi High Court dismissed a public interest litigation challenging delivery, handling, and late-night fees charged by e-commerce platforms, ruling that the petition lacked public interest.",
-      "why": "It clarifies the judiciary's stance on entertaining PILs challenging commercial pricing decisions of e-commerce platforms.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-29-2026-564368"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-30-4",
-      "headline": "High Court Should Ordinarily Refrain From Exercising Contempt Jurisdiction For Breach Of Injunction When CPC Remedy Exists: Delhi High Court",
-      "summary": "The Delhi High Court held that contempt jurisdiction for breaching an interim injunction should be invoked only in exceptional circumstances when an alternative remedy under Order XXXIX Rule 2A CPC exists.",
-      "why": "It defines the procedural boundaries for invoking contempt jurisdiction alongside available remedies under the CPC.",
+      "headline": "Delay In Trial Cannot Justify Excluding Essential Medical Evidence: J&K&L High Court Directs Doctor's Examination In Attempted Foeticide…",
+      "summary": "The Jammu and Kashmir and Ladakh High Court held that a trial court cannot refuse to examine a material medical witness merely due to trial delays. Justice Shahzad Azeem set aside a Srinagar sessions judge's order under Section 315 RPC.",
+      "why": "It reinforces that trial delays do not justify discarding essential medical evidence necessary to establish an offence.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/high-court-should-ordinarily-refrain-from-exercising-contempt-jurisdiction-for-breach-of-injunction-when-cpc-remedy-exists-delhi-high-court-564310"
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/delay-in-trial-cannot-justify-excluding-essential-medical-evidence-jkl-high-court-directs-doctors-examination-in-section-315-rpc-case-564399"
         }
       ]
     },
     {
       "id": "n-2026-12-30-5",
-      "headline": "Man From Affluent Family Can't Escape Maintenance Liability By Creating Façade Of Being Disowned By Parents: Delhi High Court",
-      "summary": "The Delhi High Court upheld an order directing an affluent MDH Group member to pay ₹1.25 lakh as monthly interim maintenance to his wife. The Court rejected his defense that he was disowned by his parents.",
-      "why": "It prevents spouses from escaping maintenance obligations by creating a false facade of being disowned.",
+      "headline": "Delhi High Court Refuses To Restore Advocate's LLB Degree Withdrawn For Securing Admission On False SC Certificate",
+      "summary": "The Delhi High Court refused to restore an advocate's LLB degree withdrawn by Delhi University. The petitioner had secured admission under the SC category without belonging to the community.",
+      "why": "It demonstrates that subsequent practice as an advocate does not cure fraud in obtaining an academic degree and professional qualification.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/man-from-affluent-family-cant-escape-maintenance-liability-by-creating-faade-of-being-disowned-by-parents-delhi-high-court-564301"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-refuses-to-restore-advocates-llb-degree-withdrawn-for-securing-admission-on-false-sc-certificate-564312"
         }
       ]
     },
     {
       "id": "n-2026-12-30-6",
-      "headline": "Physical Presence Of Abettor At Crime Scene Necessary To Attract Section 114 IPC: Karnataka High Court",
-      "summary": "The Karnataka High Court reiterated that an abettor must be physically present at the crime scene during commission to attract Section 114 IPC. The Court quashed criminal proceedings against a coffee planter accused of instigating an assault.",
-      "why": "It clarifies the strict physical presence requirement for applying Section 114 of the IPC in criminal abetment cases.",
+      "headline": "Rubel Sheikh 'Encounter' Death: Calcutta High Court Forms Independent Forensic Team To Examine Post-Mortem Report",
+      "summary": "The Calcutta High Court directed the formation of an independent forensic team from medical colleges on December 30, 2026, to examine the post-mortem report in the death of truck driver Rubel Sheikh.",
+      "why": "It showcases judicial intervention in ensuring credible forensic investigation in disputed custodial or unnatural death cases.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-physical-presence-necessary-constitute-abetment-564317"
+          "url": "https://www.livelaw.in/top-stories/calcutta-high-court-rubel-sheikh-encounter-death-564395"
         }
       ]
     },
     {
       "id": "n-2026-12-30-7",
-      "headline": "Section 138 NI Act",
-      "summary": "The Gujarat High Court quashed a cheque dishonour complaint under Section 138 of the NI Act after bank records proved the entire payment was made electronically before cheque presentation.",
-      "why": "It reinforces that pre-presentation payments negate legally enforceable debt, invalidating Section 138 NI Act complaints.",
+      "headline": "SARFAESI Act",
+      "summary": "The Chhattisgarh High Court held that orders under Section 14 of the SARFAESI Act must be executed without unnecessary delay, despite the lack of a prescribed time limit for the Executive Magistrate.",
+      "why": "It ensures timely execution of statutory recovery measures and prevents administrative delays under the SARFAESI Act.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-cheque-bouncing-suppression-online-receipt-564320"
+          "url": "https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-absence-time-limit-execution-s14-orders-doesnt-permit-tehsildars-sit-matters-564375"
         }
       ]
     },
     {
       "id": "n-2026-12-30-8",
-      "headline": "'Not A Single Brick Has Been Laid': Delhi High Court Issues Contempt Notice To WCD Director Over Delay In Building Child Care Homes",
-      "summary": "The Delhi High Court issued a contempt notice to the WCD Director over delays in constructing child care homes for children in conflict with law, citing statutory obligation failures.",
-      "why": "It demonstrates strict judicial enforcement of statutory duties regarding child care infrastructure.",
+      "headline": "Criticising Municipal Corporator Over 'Pathetic' Roads Not Defamation, FIR Can't Be Used To Curb Dissent: Gujarat High Court",
+      "summary": "The Gujarat High Court held that raising grievances against a Municipal Corporator over pathetic roads is not defamation. It quashed an FIR, ruling that public dissent cannot be stifled via criminal law.",
+      "why": "It protects free speech and public scrutiny of elected representatives against misuse of criminal law to curb dissent.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/not-a-single-brick-has-been-laid-delhi-high-court-issues-contempt-notice-to-wcd-director-over-delay-in-building-child-care-homes-564300"
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-fir-public-dissent-grievance-against-municipal-corporator-564390"
         }
       ]
     },
     {
       "id": "n-2026-12-30-9",
-      "headline": "Allahabad High Court Acquits Man Sentenced To Death In 2011 Double Murder Case, Holds Prosecution Failed To Prove Guilt",
-      "summary": "The Allahabad High Court acquitted Kaleem in a 2011 double murder and abduction case, setting aside his death sentence after finding the prosecution failed to prove guilt and established an incomplete chain of circumstances.",
-      "why": "It underscores the strict standard of circumstantial evidence required to sustain a death penalty conviction.",
+      "headline": "'Judge-In-The-Loop Is Mandatory': Delhi High Court Says Judges Cannot Abdicate Responsibility Of Verifying AI-Assisted Judgments",
+      "summary": "The Delhi High Court emphasized that the 'Judge-in-the-Loop' principle is mandatory. Judges can use AI for research and drafting, but bear ultimate verification responsibility and must not upload case documents to public AI platforms.",
+      "why": "It sets crucial data privacy and accountability standards for artificial intelligence integration in judicial adjudication.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-acquits-death-row-convict-2011-double-murder-564323"
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/judge-in-the-loop-is-mandatory-delhi-high-court-says-judges-cannot-abdicate-responsibility-of-verifying-ai-assisted-judgments-564389"
         }
       ]
     },
     {
       "id": "n-2026-12-30-10",
-      "headline": "District Collector Can Act As 'Appropriate Govt' Only After State Issues Land Acquisition Notification: AP High Court Full Bench",
-      "summary": "The Andhra Pradesh High Court held that a District Collector can act as the 'appropriate Government' under the Land Acquisition Act only after the State notifies the area for a public purpose.",
-      "why": "It restricts a Collector's power to independently issue preliminary land acquisition notifications without prior state notification.",
+      "headline": "Chhattisgarh High Court Stays Woman Officer's Transfer Over Concerns About Autistic Daughter's Treatment",
+      "summary": "The Chhattisgarh High Court stayed a woman officer's transfer for 25 days. It directed a competent committee to consider her representation regarding her daughter's Autism Spectrum Disorder treatment.",
+      "why": "It highlights judicial sensitivity to familial and medical exigencies when reviewing administrative transfer orders.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-state-govt-issue-preliminary-land-acquisition-notification-564309"
+          "url": "https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-stays-mothers-transfer-25-days-directs-consideration-plea-against-transfer-daughter-autism-therapy-564373"
         }
       ]
     },
     {
       "id": "n-2026-12-30-11",
-      "headline": "Absence Of Rules Cannot Prevent Courts From Granting 'Total Support' Guardianship To Persons With Disabilities: Delhi High Court",
-      "summary": "The Delhi High Court held that courts can grant 'total support' guardianship under Section 14 of the RPwD Act, 2016, even if specific rules or guidelines for exercising the power are absent.",
-      "why": "It ensures that the absence of subordinate legislation does not defeat statutory rights of persons with disabilities.",
+      "headline": "Delhi High Court restrains Shein, influencer from using T-Series songs for Instagram promotion",
+      "summary": "The Delhi High Court restrained fashion brand Shein and a UK content creator from using five T-Series Bollywood songs for Instagram promotions. It also referred the copyright dispute to mediation.",
+      "why": "It highlights intellectual property rights enforcement on social media and the court's push for commercial mediation.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/absence-of-rules-cannot-prevent-courts-from-granting-total-support-guardianship-to-persons-with-disabilities-delhi-high-court-564308"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/delhi-high-court-restrains-shein-influencer-from-using-t-series-songs-for-instagram-promotion"
         }
       ]
     },
     {
       "id": "n-2026-12-30-12",
-      "headline": "S. 223 BNSS",
-      "summary": "The Allahabad High Court ruled that under Section 223(1) BNSS, a Magistrate must first record the complainant's and witnesses' statements before issuing notice and hearing the proposed accused.",
-      "why": "It establishes the mandatory procedural sequence for Magistrates when taking cognizance of offences under the BNSS.",
+      "headline": "LiveLaw Gauhati High Court Annual Digest, 2026",
+      "summary": "The Gauhati High Court published its Annual Digest for 2026, compiling judgments and nominal indexes ranging from citation numbers 2026 LiveLaw (Gau) 1 to 277.",
+      "why": "It serves as an essential legal research index for practitioners tracking precedents from the Gauhati High Court.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/section-223-bnss-magistrate-hear-proposed-accused-allahabad-hc-564348"
+          "url": "https://www.livelaw.in/high-court/all-high-courts/livelaw-gauhati-high-court-annual-digest-2026-564374"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Kaleem alias Kalu v. State",
-    "court": "Allahabad High Court",
+    "title": "Dr. Pravin Singhal v. State",
+    "court": "Delhi High Court",
     "date": "reported 2026-12-30",
-    "facts": "In December 2011, two persons went missing and their bodies were later recovered from a sugarcane field. The prosecution alleged they were abducted for a ₹2 lakh ransom and murdered. A trial court in 2019 convicted Kaleem under Sections 364-A and 302 IPC and Section 25 of the Arms Act, sentencing him to death, while five other accused were acquitted.",
-    "issue": "Whether the prosecution successfully established a complete chain of circumstantial evidence pointing exclusively towards the guilt of the appellant to sustain a conviction and death sentence.",
-    "holding": "The High Court found several deficiencies in the prosecution's circumstantial evidence, noted inconsistencies in the informant's statements, and observed that the ransom demand was missing from the initial missing-persons report. Holding that the prosecution failed to prove guilt and establish a complete chain of circumstances, the Court granted the appellant the benefit of doubt, acquitted him, and set aside his death sentence.",
-    "why": "It highlights judicial caution in evaluating circumstantial evidence and omissions in initial police reports in death penalty cases.",
+    "facts": "On November 16, advocate Dr. Pravin Singhal allegedly created a ruckus in Court No. 1 of the Supreme Court before proceedings commenced. When reminded by a judge about mentioning timings, he shouted, questioned the CJI's integrity, and sought to distribute pamphlets containing derogatory allegations against judges.",
+    "issue": "Whether the advocate accused of disrupting Supreme Court proceedings and making objectionable remarks against judges should be granted bail.",
+    "holding": "The Delhi High Court granted bail to the advocate, noting through Justice Arun Bhardwaj that his conduct deserved serious disapproval for coming prepared with offensive pamphlets to disturb proceedings.",
+    "why": "It demonstrates how high courts balance the gravity of courtroom misconduct and contemptuous behavior with the fundamental jurisprudence of granting bail.",
     "sources": [
       {
         "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-acquits-death-row-convict-2011-double-murder-564323"
+        "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-grants-bail-to-advocate-accused-of-creating-ruckus-in-supreme-court-making-allegations-against-cji-surya-kant-564392"
       }
     ]
   },
