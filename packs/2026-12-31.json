@@ -1,13 +1,39 @@
 {
   "date": "2026-12-31",
-  "updated": "2026-12-30T22:55:06.848Z",
-  "generator": "ai",
+  "updated": "2026-12-31T08:13:44.434Z",
+  "generator": "rules",
   "brief": [
     {
       "id": "n-2026-12-31-1",
+      "headline": "LiveLaw Supreme Court Weekly Digest: November 07-25, 2026",
+      "summary": "2026 LiveLaw (SC) 1150 to 2026 LiveLaw (SC) 1210 Arbitration Act, 1940 — Sections 30 and 33 — Error Within Jurisdiction vs. Error in Excess of Jurisdiction — Scope of Reference - Under the...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/supreme-court-judgments-and-orders-weekly-digest-november-2026-564475"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-31-2",
+      "headline": "Another Year, No Death Penalty Confirmed By Supreme Court",
+      "summary": "Last year, LiveLaw reported that the Supreme Court of India didn't confirm any death sentences. This year, too, the Court follows a similar trend. Aligned with NALSAR The Square Clinic's empirical...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/another-year-no-death-penalty-confirmed-by-supreme-court-2026-564461"
+        }
+      ]
+    },
+    {
+      "id": "n-2026-12-31-3",
       "headline": "100 Important Supreme Court Judgments Of 2026",
-      "summary": "LiveLaw's Part 1 of 100 most important Supreme Court judgments of 2026 covers the first 25 rulings, discussing issues like UAPA trial delays and Section 17A protection.",
-      "why": "Helps litigators track critical jurisprudence trends and Supreme Court interpretations on key penal and anti-corruption statutes.",
+      "summary": "Can years of delay in a trial get you bail under the UAPA? Does Section 17A protect honest officers, or shield the corrupt? In Part 1 of LiveLaw's 100 most important Supreme Court judgments of 2026,...",
+      "why": "Supreme Court rulings bind every court in India (Art. 141).",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,163 +43,122 @@
       ]
     },
     {
-      "id": "n-2026-12-31-2",
-      "headline": "Delhi High Court Grants Bail To Advocate Accused Of Creating Ruckus In Supreme Court, Making Allegations Against CJI Surya Kant",
-      "summary": "The Delhi High Court granted bail to advocate Dr. Pravin Singhal, who was accused of creating a ruckus in Supreme Court Courtroom No. 1 and making derogatory remarks against the CJI on November 16.",
-      "why": "Illustrates judicial approach to bail applications involving serious courtroom disruptions and contemptuous conduct by advocates.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-grants-bail-to-advocate-accused-of-creating-ruckus-in-supreme-court-making-allegations-against-cji-surya-kant-564392"
-        }
-      ]
-    },
-    {
-      "id": "n-2026-12-31-3",
-      "headline": "Filing Second Habeas Corpus Plea On Grounds Available During First Petition An Abuse Of Process: Allahabad High Court Imposes ₹20K Costs",
-      "summary": "The Allahabad High Court dismissed a second habeas corpus plea under the PITNDPS Act as an abuse of process because the grounds were available during the first petition, imposing ₹20,000 costs.",
-      "why": "Guides lawyers against filing repeated habeas corpus petitions without changed circumstances or fresh detention orders.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-second-habeas-corpus-plea-abuse-process-rs20k-costs-564442"
-        }
-      ]
-    },
-    {
       "id": "n-2026-12-31-4",
-      "headline": "Allahabad High Court Asks Its Administrative Side To Examine Plea For Introducing Caveat Mechanism In Criminal Cases",
-      "summary": "The Allahabad High Court asked its administrative side to examine a PIL seeking a formal caveat mechanism for criminal cases like bail applications and appeals.",
-      "why": "Highlights potential procedural reforms in criminal litigation regarding advance notice and caveat filing in High Courts.",
+      "headline": "Tamil Nadu Moves Supreme Court Against Madras High Court Quashing Backward Class Quota For Christian Communities",
+      "summary": "The Tamil Nadu Government has approached the Supreme Court challenging the order of the Madras High Court by which the inclusion of several Christian communities in the Backward Class and Most...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-plea-caveat-mechanism-criminal-cases-564441"
+          "url": "https://www.livelaw.in/top-stories/tamil-nadu-moves-supreme-court-against-madras-high-court-quashing-backward-class-quota-for-christian-communities-564458"
         }
       ]
     },
     {
       "id": "n-2026-12-31-5",
-      "headline": "J&K&L High Court Issues Notice On Plea Challenging LG's Power To Nominate MLAs Without Cabinet Advice",
-      "summary": "The J&K&L High Court issued notice on a JKNC petition challenging the LG's power to nominate five MLAs without the aid and advice of the Council of Ministers.",
-      "why": "Crucial constitutional law issue on the executive powers of Lieutenant Governors versus elected cabinets in Union Territories.",
+      "headline": "Cancer Treatment Can't Be Split Into Separate Episodes To Demand Fresh Emergency Certificates For Medical Reimbursement: P&H High Court",
+      "summary": "The Punjab and Haryana High Court has held that a pensioner's medical reimbursement claims arising from one continuous course of cancer treatment cannot be held up for want of a separate emergency...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-issues-notice-on-nc-plea-challenging-lgs-power-to-nominate-mlas-without-cabinet-aid-and-advice-564440"
+          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-cancer-treatment-is-one-continuous-course-cant-demand-fresh-emergency-certificate-for-each-admission-564457"
         }
       ]
     },
     {
       "id": "n-2026-12-31-6",
-      "headline": "District Magistrates Must Upload Reasoned Decisions Rejecting Farmer Accident Scheme Claims On Official Websites: Allahabad High Court",
-      "summary": "The Allahabad High Court directed UP DMs to upload reasoned decisions and meeting minutes rejecting Farmer Accident Scheme claims on the official website.",
-      "why": "Enforces administrative transparency and accountability, ensuring claimants know the exact reasons for benefit rejections.",
+      "headline": "Karnataka High Court Orders Urgent Clean-Up Of Jigani Lake & Installation Of CCTV Cameras To Check Waste Dumping",
+      "summary": "The Karnataka High Court has directed the authorities to urgently clear the waste dumped in and around Jigani Lake and install CCTV cameras along its periphery to check illegal dumping.A division...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-dms-upload-reasoned-decisions-farmer-accident-scheme-564439"
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-authorities-take-urgent-steps-stop-pollution-jigani-lake-564456"
         }
       ]
     },
     {
       "id": "n-2026-12-31-7",
-      "headline": "Mere Expectation Of Higher Bid In Subsequent Auction No Ground To Reject Highest Bid Above Reserve Price: Allahabad High Court",
-      "summary": "The Allahabad High Court held that expecting a higher bid in a future auction is no valid ground to reject a highest bid that exceeds the reserve price.",
-      "why": "Protects auction bidders from whimsical and arbitrary rejection of valid bids by state or public authorities.",
+      "headline": "UP Apartment Act",
+      "summary": "The Allahabad High Court has held that the Board of Management of an association of apartment owners under the U.P. Apartment (Promotion of Construction, Ownership and Maintenance) Act, 2010 is not a...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-highest-bid-above-reserve-price-subsequent-auction-564436"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-board-management-perpetual-body-564455"
         }
       ]
     },
     {
       "id": "n-2026-12-31-8",
-      "headline": "S. 319 CrPC",
-      "summary": "The Allahabad High Court clarified that persons exonerated during police investigations can be summoned as accused under Section 319 CrPC if trial evidence warrants it.",
-      "why": "Explains the scope and application of an extraordinary discretionary power to summon additional accused to prevent justice failure.",
+      "headline": "Prima Facie Basis For Alleging Mala Fides Not Enough To Quash Rape FIR Unless Proceedings Are Manifestly Malicious: Allahabad High Court",
+      "summary": "Allahabad High Court refuses to quash a rape FIR, holding that a prima facie basis for alleging mala fides does not establish manifestly malicious proceedings.",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-section-319-crpc-persons-exonerated-investigation-summoned-564422"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-mala-fides-plea-quash-rape-fir-564469"
         }
       ]
     },
     {
       "id": "n-2026-12-31-9",
-      "headline": "'Allow Breathing Time': MP High Court Bars Demolitions Between 6 PM On Date Of Adverse Order And 11 AM On Next Working Day",
-      "summary": "The Madhya Pradesh High Court barred authorities from executing demolitions between 6 PM on an adverse order date and 11 AM the next day to allow legal remedies.",
-      "why": "Protects citizens' rights to approach courts against adverse executive orders without suffering immediate coercive demolitions.",
+      "headline": "Former Punjab & Haryana High Court Judge Justice Sanjiv Berry Appointed As Lokpal",
+      "summary": "The Punjab Government has appointed Justice (Retd.) Sanjiv Berry, formerly of the Punjab & Haryana High Court, as the State's Lokpal.The notification, dated December 29, 2026, was published in an...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-directs-ujjain-development-authority-to-avoid-late-night-or-early-morning-demolitions-564420"
+          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/former-high-court-judge-of-punjab-haryana-high-court-justice-sanjiv-berry-appointed-as-lok-pal-564465"
         }
       ]
     },
     {
       "id": "n-2026-12-31-10",
-      "headline": "Maintenance Tribunal Can't Pass Ex Parte Order Against Senior Citizen's Son Living Abroad Without Serving Summons Through Centre: Kerala…",
-      "summary": "The Kerala High Court held that the Maintenance Tribunal cannot pass ex parte orders against senior citizens' relatives living abroad without serving summons through the Central government.",
-      "why": "Reinforces mandatory statutory service procedures under the Senior Citizens Act when respondents reside overseas.",
+      "headline": "Bombay High Court grants interim relief to Excel Entertainment in 'Half' distribution dispute",
+      "summary": "The Bombay High Court has granted an interim relief to Mumbai-based production company Excel Entertainment in its commercial suit against Kochi-based producer and distributor Fragrant Nature Film Creations, seeking speci",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-maintenance-tribunal-senior-citizens-relatives-living-abroad-564418"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/bombay-high-court-grants-interim-relief-to-excel-entertainment-in-half-distribution-dispute"
         }
       ]
     },
     {
       "id": "n-2026-12-31-11",
-      "headline": "POSH Act",
-      "summary": "The Kerala High Court set aside an AAI ICC enquiry report under the POSH Act because the accused was not served the original complaint copy.",
-      "why": "Highlights foundational principles of natural justice and mandatory procedural safeguards required in workplace harassment inquiries.",
+      "headline": "Oocyte 'Trafficking': Telangana High Court Grants Bail To Man Booked Based On Co-Accused's Confession, Cites No Specific Allegations",
+      "summary": "The Telangana High Court has granted regular bail to Telukuntla Sreedhar in two FIRs in connection with an alleged illegal oocyte trafficking and donation case. The single judge bench of Justice...",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-posh-non-service-original-complaint-564415"
+          "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-grants-bail-alleged-financier-sadhguru-healthcare-services-564452"
         }
       ]
     },
     {
       "id": "n-2026-12-31-12",
-      "headline": "Muslim Father Liable To Maintain Unmarried Daughter Even After She Attains Majority: Gujarat High Court",
-      "summary": "The Gujarat High Court held that a Muslim father is legally liable to maintain his unmarried daughter even after she attains majority.",
-      "why": "Clarifies the scope of maintenance rights for Muslim women under personal law regarding majority and marriage.",
+      "headline": "100% Burn Injuries Not By Themselves A Ground To Discard Dying Declaration: Allahabad High Court Upholds Murder Conviction",
+      "summary": "Allahabad High Court upholds murder conviction, observing that 100% burn injuries alone do not determine the credibility of a dying declaration.",
+      "why": "High Court rulings bind the courts below them in that state and are persuasive elsewhere.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-muslim-father-unmarried-daughter-maintenance-564394"
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-100-percent-burns-dying-declaration-credibility-564462"
         }
       ]
     }
   ],
-  "judgment": {
-    "title": "Delhi High Court Grants Bail To Advocate Accused Of Creating Ruckus In Supreme Court",
-    "court": "Delhi High Court",
-    "date": "reported 2026-12-31",
-    "facts": "Dr. Pravin Singhal, a registered advocate and former public prosecutor, allegedly came from Mumbai with pamphlets containing offensive remarks against judges. On November 16, when proceedings in Supreme Court Court No. 1 were about to commence after lunch, he sought to mention a matter. When reminded that mentioning was only allowed between 10:00 AM and 10:30 AM, he allegedly shouted, questioned the CJI's integrity, and attempted to distribute…",
-    "issue": "Whether the advocate accused of creating a ruckus in the Supreme Court, making derogatory remarks against the CJI, and attempting to distribute offensive pamphlets should be granted bail.",
-    "holding": "The Delhi High Court granted bail to the advocate, while observing that his conduct deserved serious disapproval.",
-    "why": "Crucial for criminal litigators handling bail jurisprudence and understanding how courts balance serious courtroom misconduct against liberty.",
-    "sources": [
-      {
-        "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-grants-bail-to-advocate-accused-of-creating-ruckus-in-supreme-court-making-allegations-against-cji-surya-kant-564392"
-      }
-    ]
-  },
   "items": []
 }
