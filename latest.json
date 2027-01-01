@@ -1,13 +1,13 @@
 {
   "date": "2027-01-01",
-  "updated": "2026-12-31T22:47:31.684Z",
+  "updated": "2027-01-01T08:39:57.566Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2027-01-01-1",
       "headline": "Transgender Amendment Act; Can legislature, Narrow Right That Supreme Court Has Located?",
-      "summary": "In National Legal Services Authority v. Union of India, the Supreme Court held that the right to determine one's gender identity is protected by the Constitution. Twelve years later, Parliament made the legal recognition of that identity conditional upon a medical board's recommendation. This conflict raises a…",
-      "why": "It raises a vital constitutional question on whether ordinary statutes can narrow fundamental rights located by the Supreme Court.",
+      "summary": "In National Legal Services Authority v. Union of India, the Supreme Court held that the right to determine gender identity is protected by Articles 14, 15, 16, 19(1)(a), and 21. Twelve years later, Parliament made legal recognition conditional on a medical board's recommendation, raising questions on whether the…",
+      "why": "It raises a core constitutional question on the legislature's power to narrow rights recognized by the Supreme Court under Part III.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -18,74 +18,130 @@
     },
     {
       "id": "n-2027-01-01-2",
-      "headline": "Another Year, No Death Penalty Confirmed By Supreme Court",
-      "summary": "Empirical research aligned with NALSAR The Square Clinic shows that for four consecutive years since 2023, the Supreme Court of India has not confirmed any death sentences. Last year, LiveLaw reported a similar trend where no death sentences were confirmed. This indicates a consistent pattern by the Supreme Court…",
-      "why": "It highlights a sustained judicial trend by the Supreme Court regarding the non-confirmation of death sentences.",
-      "category": "Supreme Court",
+      "headline": "Justice without mercy is cruelty: Madras High Court orders release of Sri Lankan mother of three",
+      "summary": "The Madras High Court ordered the release of a Sri Lankan woman from a special camp, noting she lived freely in India for 12 years and faced separation from her three daughters. Justice V Lakshminarayanan observed in the December 16 order that denying mercy is cruelty in a petition challenging a movement restriction…",
+      "why": "It highlights judicial intervention against arbitrary detention and deportation affecting family unity under foreign and immigration laws.",
+      "category": "High Courts",
       "sources": [
         {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/justice-without-mercy-is-cruelty-madras-high-court-orders-release-of-sri-lankan-mother-of-three"
+        },
+        {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/another-year-no-death-penalty-confirmed-by-supreme-court-2026-564461"
+          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-sri-lankan-woman-release-foreigners-camp-564490"
         }
       ]
     },
     {
       "id": "n-2027-01-01-3",
-      "headline": "Tamil Nadu Moves Supreme Court Against Madras High Court Quashing Backward Class Quota For Christian Communities",
-      "summary": "The Tamil Nadu Government approached the Supreme Court against a Madras High Court order. The High Court had declared unconstitutional the inclusion of several Christian communities in the Backward Class and Most Backward Class categories due to a lack of data on backwardness.",
-      "why": "It tests the constitutional limits of state-backed reservations and data requirements before the Supreme Court.",
+      "headline": "The politics of hate speech: How the Karnataka High Court dealt with communal and derogatory expression in 2026",
+      "summary": "The Karnataka High Court handled numerous cases in 2026 involving hate speech, provocative remarks against religious communities, caste-based abuse, and social media posts. Political leaders, journalists, and users approached the court challenging criminal cases registered against them.",
+      "why": "It reflects judicial management of contentious free speech issues involving criminal cases for communal and derogatory expressions.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/top-stories/tamil-nadu-moves-supreme-court-against-madras-high-court-quashing-backward-class-quota-for-christian-communities-564458"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/columns/litigation-columns/31-hate-speech-cases-karnataka-high-court-quashed-in-2026"
         }
       ]
     },
     {
       "id": "n-2027-01-01-4",
-      "headline": "Bidder Cannot Supplement Tender After Deadline Even With Pre-Existing Documents: J&K&L High Court Explains Procurement Rules",
-      "summary": "The Jammu and Kashmir and Ladakh High Court held that bidders cannot supplement tender documents after the submission deadline, even with pre-existing records. Justice Wasim Sadiq Nargal dismissed a plea by M/s Abdul Salam Mir Construction Company Pvt. Ltd. challenging its technical disqualification from a public…",
-      "why": "It clarifies public procurement rules regarding strict adherence to tender submission deadlines and disqualifications.",
+      "headline": "LiveLaw Calcutta High Court Annual Digest, 2026: Part 1 Of 3",
+      "summary": "The Calcutta High Court held that a GST registration cancellation order is unsustainable when the hearing and decision are made by different authorities, as per S.K.M. Timber Private Limited v. Superintendent of Central Tax.",
+      "why": "It reinforces core administrative law principles regarding the identity of hearing and deciding authorities in statutory adjudications.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/bidder-cannot-supplement-tender-after-deadline-even-with-pre-existing-documents-jkl-high-court-564505"
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-yearly-digest-2026-564522"
         }
       ]
     },
     {
       "id": "n-2027-01-01-5",
-      "headline": "S. 319 CrPC Power Must Be Exercised With Great Caution In Matrimonial Cases To Prevent Harassment Of Relatives: Allahabad High Court",
-      "summary": "The Allahabad High Court observed that the power to summon additional accused under Section 319 CrPC must be used with great caution in matrimonial cases. Justice Vinai Kumar Dwivedi noted that extraordinary powers should not be used casually to harass relatives over personal grudges.",
-      "why": "It protects relatives from malicious and casual invocations of Section 319 CrPC in matrimonial disputes.",
+      "headline": "LLB a bachelor’s degree, not postgrad course: Jammu & Kashmir High Court faults Jammu University’s approach",
+      "summary": "The Jammu and Kashmir High Court ruled that an LLB degree cannot be treated as a postgraduate qualification to deny admission to candidates with postgraduate degrees. Justice Rajnesh Oswal cited the Bar Council of India's Rules of Legal Education-2008 in Bhavanyu Bhagat v. University of Jammu.",
+      "why": "It clarifies the classification of legal education degrees under university admission criteria and Bar Council rules.",
       "category": "High Courts",
       "sources": [
         {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-section-319-crpc-caution-matrimonial-cases-564504"
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/llb-a-bachelors-degree-not-postgrad-course-jammu-kashmir-high-court-faults-jammu-universitys-approach"
         }
       ]
     },
     {
       "id": "n-2027-01-01-6",
-      "headline": "'Inequitable': Allahabad High Court Sets Aside Family Court Order Awarding Over 70% Of Husband's Take-Home Salary As Maintenance",
-      "summary": "The Allahabad High Court set aside a Family Court order that directed a man earning a monthly take-home salary of ₹10,890 to pay ₹8,000 in monthly maintenance to his wife and two children. Justice Lakshmi Kant Shukla observed that fixing maintenance at over 70% of a person's salary was inequitable and not executable.",
-      "why": "It ensures that maintenance awards remain realistic, equitable, and aligned with the payer's actual earnings.",
+      "headline": "Legal Researcher Vacancy At Rajasthan High Court, Jodhpur",
+      "summary": "The Rajasthan High Court at Jodhpur invited online applications for the post of Legal Researcher on a contractual basis to be deputed with Hon'ble Mr. Justice Maneesh Sharma.",
+      "why": "It provides a career opportunity for law graduates to work closely with a High Court judge.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-maintenance-order-over-70-percent-husbands-salary-564501"
+          "url": "https://www.livelaw.in/job-updates/legal-researcher-vacancy-at-rajasthan-high-court-jodhpur-564519"
         }
       ]
     },
     {
       "id": "n-2027-01-01-7",
+      "headline": "Mere Reference To Complainant's Caste During Monetary Dispute Not Enough To Attract SC/ST Act: Karnataka High Court",
+      "summary": "The Karnataka High Court held that a mere reference to a person's caste during a monetary dispute does not attract an offence under Section 3(1)(r) of the SC/ST (Prevention of Atrocities) Act. Justice Suraj Govindaraj noted that the insult or intimidation must be intended to target the caste.",
+      "why": "It sets a precedent on the necessary ingredients to establish an offense under the SC/ST Act during private disputes.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-scst-case-senior-executive-financial-institution-564514"
+        }
+      ]
+    },
+    {
+      "id": "n-2027-01-01-8",
+      "headline": "'Neither State Nor AAG Office Willing To Improve': MP High Court Slams Failure To Follow SC Directions On Delayed Appeals",
+      "summary": "The Madhya Pradesh High Court criticized the State and the Additional Advocate General's office over failures to handle government litigation properly. A division bench noted that authorities ignore repeated Supreme Court directions to improve functioning.",
+      "why": "It demonstrates judicial oversight on state lethargy and administrative delays in government litigation management.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-slams-state-for-failure-to-implement-supreme-court-directions-on-government-litigations-564513"
+        }
+      ]
+    },
+    {
+      "id": "n-2027-01-01-9",
+      "headline": "Courts Must Proceed Suo Motu Against Witnesses Giving False Evidence Even If Police Or Prosecutors Fail To Act: AP High Court",
+      "summary": "The Andhra Pradesh High Court held that when a witness gives false evidence on material aspects, investigating officers must move a plea under Section 340 CrPC, prosecutors must submit on it, and courts must proceed suo motu if they fail.",
+      "why": "It mandates strict judicial and prosecutorial action against perjury and false evidence during trials.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-upholds-acquittal-bribery-case-564466"
+        }
+      ]
+    },
+    {
+      "id": "n-2027-01-01-10",
+      "headline": "Gujarat High Court Denies Anticipatory Bail To Man Accused Of Questioning Fiancée's Character A Day Prior To Her Suicide",
+      "summary": "The Gujarat High Court denied anticipatory bail to a man accused of abetting his fiancée's suicide. The court noted prima facie that he repeatedly questioned her character and made allegations before her family members.",
+      "why": "It outlines judicial parameters for granting anticipatory bail in abetment of suicide cases involving character vilification.",
+      "category": "High Courts",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-anticipatory-bail-fiance-character-allegations-relevant-564512"
+        }
+      ]
+    },
+    {
+      "id": "n-2027-01-01-11",
       "headline": "Centre Notifies Appointment Of Chief Justices At Five High Courts",
-      "summary": "The Central Government notified the appointment of new Chief Justices for the High Courts of Gujarat, Delhi, Telangana, Uttarakhand, and Tripura on Thursday, December 31. Union Law Minister Arjun Ram Meghwal announced these appointments made by the President after consulting the Chief Justice of India.",
-      "why": "It marks key administrative judicial appointments across multiple High Courts in India.",
+      "summary": "The Central Government on December 31 notified the appointment of Chief Justices for the High Courts of Gujarat, Delhi, Telangana, Uttarakhand, and Tripura after consultation with the Chief Justice of India.",
+      "why": "It details key administrative changes in the leadership of major Indian High Courts.",
       "category": "High Courts",
       "sources": [
         {
@@ -95,83 +151,35 @@
       ]
     },
     {
-      "id": "n-2027-01-01-8",
-      "headline": "Adult Woman Free To Decide Where To Live, Cannot Be Compelled To Disclose Location Even To Parents: Allahabad High Court",
-      "summary": "The Allahabad High Court held that an adult woman cannot be compelled to disclose her location even to her parents. Justices Atul Sreedharan and Achal Sachdev made this observation while disposing of a habeas corpus petition filed by a father seeking his adult daughter.",
-      "why": "It reinforces the bodily autonomy and privacy rights of adult women against parental oversight.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-adult-woman-right-to-privacy-location-parents-564494"
-        }
-      ]
-    },
-    {
-      "id": "n-2027-01-01-9",
-      "headline": "Police Can't Freeze Bank Account Invoking Sections 94, 106 BNSS: Gujarat High Court",
-      "summary": "The Gujarat High Court recently observed that a bank account cannot be frozen by invoking either Section 94 or Section 106 of the Bharatiya Nagarik Suraksha Sanhita (BNSS). The court clarified the scope of these legal provisions regarding the production of documents and digital evidence.",
-      "why": "It restricts police powers under the BNSS regarding arbitrary freezing of bank accounts.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-bank-account-freeze-sections-94-106-bnss-564491"
-        }
-      ]
-    },
-    {
-      "id": "n-2027-01-01-10",
-      "headline": "Justice Without Mercy Is Cruelty: Madras High Court Orders Release Of Sri Lankan Woman From Foreigners Camp",
-      "summary": "The Madras High Court ordered the release of a Sri Lankan woman accused of possessing Indian documents from the Special Camp for Foreigners at Tiruchirappalli. Justice V Lakshminarayanan noted that the purpose of the special camp was merely to ensure presence during deportation.",
-      "why": "It upholds personal liberty against prolonged detentions of foreigners when deportation isn't immediate.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-sri-lankan-woman-release-foreigners-camp-564490"
-        }
-      ]
-    },
-    {
-      "id": "n-2027-01-01-11",
-      "headline": "LiveLaw Karnataka High Court Annual Digest 2026: Part 1 Of 3",
-      "summary": "LiveLaw published Part 1 of its Karnataka High Court Annual Digest for 2026, covering citation numbers 2026 LiveLaw (Kar) 1 to 200. The nominal index includes various commercial and criminal matters adjudicated by the High Court.",
-      "why": "It provides legal practitioners a structured index of key Karnataka High Court judgments for the year 2026.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-annual-digest2026-564476"
-        }
-      ]
-    },
-    {
       "id": "n-2027-01-01-12",
-      "headline": "Courts Must Proceed Suo Motu Against Witnesses Giving False Evidence Even If Police Or Prosecutors Fail To Act: AP High Court",
-      "summary": "The Andhra Pradesh High Court held that when a witness gives false evidence on material aspects, investigating officers and prosecutors must move pleas under Section 340 CrPC. The Court stated that it must also proceed suo motu against such witnesses in the interest of justice.",
-      "why": "It enforces accountability for perjury during trials by making court and state action mandatory against false witnesses.",
+      "headline": "Karnataka State Law University Can't Reject Complaints Of Unfair Marking Solely Because Answer Scripts Were Revalued: High Court",
+      "summary": "The Karnataka High Court held that Karnataka State Law University students can seek challenge valuation of answer scripts even after revaluation by multiple examiners, provided they apply within time, allowing petitions by BMS College of Law students.",
+      "why": "It protects students' university evaluation rights against restrictive internal revaluation rules.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-upholds-acquittal-bribery-case-564466"
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-kslu-conduct-challenge-valuation-revaluation-answer-scripts-564511"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "M/s Abdul Salam Mir Construction Company Pvt. Ltd. v. Competent Authorities / Procurement Agency",
-    "court": "Jammu and Kashmir and Ladakh High Court",
-    "date": "reported 2027-01-01",
-    "facts": "The petitioner challenged its technical disqualification from a ₹113.42-crore public works tender. It relied on a CPWD work-experience certificate which stated that specialized works were executed by an associated agency. After rejection, the petitioner produced earlier inspection certificates and running account bills to prove its own responsibility.",
-    "issue": "Can a bidder supplement its tender documents after the submission deadline by producing pre-existing records that were omitted from the original bid?",
-    "holding": "No. A bidder cannot supplement its tender documents after the submission deadline, even by producing records that existed before the tender was floated, if tender conditions do not permit post-bid supplementation.",
-    "why": "It settles procurement law regarding the strict finality of tender submission deadlines.",
+    "title": "Suresh Babu Kanakaraj v. State of Tamil Nadu",
+    "court": "Madras High Court",
+    "date": "2026-12-16",
+    "facts": "A Sri Lankan woman married an Indian citizen in 2014 and lived freely in India, having three daughters. On October 5, 2026, while boarding a ship to Sri Lanka, authorities found a Look Out Circular against her for illegally obtaining an Indian passport and confined her to a special camp in Tiruchirappalli.",
+    "issue": "Whether the court should set aside a movement restriction order confining a Sri Lankan woman to a foreigners' camp pending deportation, given her long stay and family separation.",
+    "holding": "The Madras High Court ordered the release of the Sri Lankan woman from the special camp, taking into account her separation from her three minor daughters and her free living status in India for over 12 years.",
+    "why": "It underscores the constitutional imperative of balancing immigration enforcement with humanitarian considerations and family unity.",
     "sources": [
       {
+        "name": "Bar & Bench",
+        "url": "https://www.barandbench.com/news/litigation/justice-without-mercy-is-cruelty-madras-high-court-orders-release-of-sri-lankan-mother-of-three"
+      },
+      {
         "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/jammu-kashmir/bidder-cannot-supplement-tender-after-deadline-even-with-pre-existing-documents-jkl-high-court-564505"
+        "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-sri-lankan-woman-release-foreigners-camp-564490"
       }
     ]
   },
