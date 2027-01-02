@@ -1,13 +1,52 @@
 {
   "date": "2027-01-02",
-  "updated": "2027-01-02T08:00:19.071Z",
+  "updated": "2027-01-02T14:42:56.211Z",
   "generator": "ai",
   "brief": [
     {
       "id": "n-2027-01-02-1",
+      "headline": "Hello darkness, my old Bench: How the Supreme Court learned to love the mute button in 2026",
+      "summary": "In 2026, the Supreme Court of India increasingly used a mute button for live proceedings, limiting what the public can watch or hear from the apex court.",
+      "why": "It impacts open justice and transparency in judicial proceedings.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "Bar & Bench",
+          "url": "https://www.barandbench.com/columns/litigation-columns/hello-darkness-my-old-bench-how-the-supreme-court-learned-to-love-the-mute-button-in-2026"
+        }
+      ]
+    },
+    {
+      "id": "n-2027-01-02-2",
+      "headline": "'Cockroach' Remark, Collegium Row, Contempt Pleas & More: Controversies That Rocked Supreme Court in 2026",
+      "summary": "The Supreme Court faced several controversies in 2026, including backlash over CJI Surya Kant's 'cockroaches' remark, questions on judicial propriety, and contempt actions over textbook and social media remarks.",
+      "why": "It highlights key institutional controversies involving the apex court in 2026.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/controversies-that-rocked-supreme-court-in-2026-564594"
+        }
+      ]
+    },
+    {
+      "id": "n-2027-01-02-3",
+      "headline": "LiveLaw Supreme Court Annual Digest 2026 - Advocates & Judiciary",
+      "summary": "LiveLaw published its Supreme Court Annual Digest for 2026, emphasizing advocates' professional ethics and the bar's duty to maintain institutional sanctity.",
+      "why": "It underscores the high standards expected of advocates as officers of the court.",
+      "category": "Supreme Court",
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/supreme-court/supreme-court-judgments-and-orders-annual-digest-advocates-act-and-judiciary-564588"
+        }
+      ]
+    },
+    {
+      "id": "n-2027-01-02-4",
       "headline": "Supreme Court To See 3 New CJIs In 2027, Including India's First Woman CJI; 8 Judges To Retire",
-      "summary": "In 2027, the Supreme Court will see frequent leadership changes as three new Chief Justices take office after CJI Surya Kant retires on February 9, 2027. Justice Vikram Nath is in line, followed by Justice BV Nagarathna, who will be India's first woman CJI.",
-      "why": "It outlines upcoming leadership transitions and historical milestones in the Supreme Court for 2027.",
+      "summary": "The Supreme Court will see three new Chief Justices in 2027 following CJI Surya Kant's retirement on February 9, 2027, with Justice BV Nagarathna set to become India's first woman CJI.",
+      "why": "It marks a historic leadership transition and the first woman CJI in India's history.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -17,10 +56,10 @@
       ]
     },
     {
-      "id": "n-2027-01-02-2",
+      "id": "n-2027-01-02-5",
       "headline": "Lawyers' Body Condemns Justice SC Sharma's Appointment As Delimitation Commission Head, Urges CJI To Set Norms On Post-Retirement Posts",
-      "summary": "The Lawyers' Association for Constitution objected to former Supreme Court judge Justice Satish Chandra Sharma's appointment as Delimitation Commission Chairperson. On January 2, 2027, the body urged CJI Surya Kant to set cooling-off norms for post-retirement posts.",
-      "why": "It highlights advocacy regarding judicial independence and post-retirement appointments to government bodies.",
+      "summary": "The Lawyers' Association for Constitution objected to the appointment of former SC judge Justice Satish Chandra Sharma as Delimitation Commission head, urging the CJI to frame cooling-off norms.",
+      "why": "It raises crucial questions regarding post-retirement government posts for judges.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -30,10 +69,10 @@
       ]
     },
     {
-      "id": "n-2027-01-02-3",
+      "id": "n-2027-01-02-6",
       "headline": "100 Important Supreme Court Judgments Of 2026 - Part III [51-75]",
-      "summary": "LiveLaw released its annual curated list of the 100 most important Supreme Court judgments of 2026. The cases were selected based on public importance and their role in clarifying contested questions of law.",
-      "why": "It serves as a helpful legal resource for reviewing significant judicial precedents set over the past year.",
+      "summary": "LiveLaw released Part III of its curated list of the 100 most important Supreme Court judgments of 2026, chosen for public importance and legal clarity.",
+      "why": "It provides litigators with a curated guide to significant legal precedents from 2026.",
       "category": "Supreme Court",
       "sources": [
         {
@@ -43,27 +82,10 @@
       ]
     },
     {
-      "id": "n-2027-01-02-4",
-      "headline": "No immediate relief for Reporter TV from Kerala High Court against broadcast licence cancellation",
-      "summary": "The Kerala High Court declined to grant urgent interim relief to Malayalam news channel Reporter TV on January 2, 2027. The channel challenged the Central government's decision to cancel its broadcasting licence.",
-      "why": "It highlights ongoing litigation concerning broadcast licence cancellations and media freedom in the High Court.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/litigation/no-immediate-relief-for-reporter-tv-from-kerala-high-court-against-broadcast-licence-cancellation"
-        },
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/reporter-tv-moves-kerala-high-court-challenging-centres-cancellation-broadcasting-license-564533"
-        }
-      ]
-    },
-    {
-      "id": "n-2027-01-02-5",
+      "id": "n-2027-01-02-7",
       "headline": "Supreme Court's Rebukes To High Courts, Trial Courts & Tribunals In 2026",
-      "summary": "In 2026, the Supreme Court frequently passed strictures and criticisms against the lower judiciary, tribunals, and officials regarding their orders and conduct in the administration of justice.",
-      "why": "It underscores the Supreme Court's supervisory role and expectations of accountability for subordinate courts.",
+      "summary": "In 2026, the Supreme Court frequently issued strictures and rebukes against lower judiciary officials, trial courts, and tribunals for their orders and conduct.",
+      "why": "It reflects the apex court's enforcement of judicial accountability down the line.",
       "category": "High Courts",
       "sources": [
         {
@@ -73,88 +95,62 @@
       ]
     },
     {
-      "id": "n-2027-01-02-6",
-      "headline": "Stars align at Delhi High Court to claim personality rights",
-      "summary": "The Delhi High Court saw a surge in personality rights suits in 2026 due to AI and social media anonymity. Around 30 actors, politicians, and sportspersons sought legal protection for their celebrity personality.",
-      "why": "It marks the evolving jurisprudence around personality rights and digital privacy in the Delhi High Court.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "Bar & Bench",
-          "url": "https://www.barandbench.com/news/stars-align-at-delhi-high-court-to-claim-personality-rights"
-        }
-      ]
-    },
-    {
-      "id": "n-2027-01-02-7",
-      "headline": "Punjab & Haryana High Court Orders Digital Custody Certificates With Automated Alerts For Bail Eligibility & Release Of Prisoners",
-      "summary": "The Punjab and Haryana High Court directed Punjab, Haryana, and Chandigarh to create digital, calendar-based Custody Certificates for prisoners. These live documents will link bail orders and send automatic alerts for default bail eligibility.",
-      "why": "It introduces tech-driven prison administration to prevent over-detention and streamline tracking of bail rights.",
-      "category": "High Courts",
-      "sources": [
-        {
-          "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-orders-smart-digital-custody-certificate-with-case-summary-pop-ups-hyperlinked-bail-orders-564578"
-        }
-      ]
-    },
-    {
       "id": "n-2027-01-02-8",
-      "headline": "Bidder Cannot Supplement Tender After Deadline Even With Pre-Existing Documents: J&K&L High Court Explains Procurement Rules",
-      "summary": "The Jammu and Kashmir and Ladakh High Court held that a bidder cannot supplement tender documents after the submission deadline. Justice Wasim Sadiq Nargal ruled that pre-existing records cannot be introduced later if tender rules forbid it.",
-      "why": "It clarifies strict adherence to procurement rules and tender deadlines in commercial and public law.",
+      "headline": "Jharkhand High Court Sets Aside Rape Conviction, Says Woman's Consent Cannot Be Based On Promise Of Marriage While First Marriage Subsists",
+      "summary": "The Jharkhand High Court set aside a rape conviction under IPC Section 376, holding that a married woman whose first marriage subsists cannot claim consent was obtained under a marriage promise misconception.",
+      "why": "It clarifies the legal parameters of consent under a promise of marriage when a prior marriage subsists.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/jammu-kashmir/bidder-cannot-supplement-tender-after-deadline-even-with-pre-existing-documents-jkl-high-court-564505"
+          "url": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-consent-married-woman-vitiated-promise-second-marriage-564555"
         }
       ]
     },
     {
       "id": "n-2027-01-02-9",
-      "headline": "Uttarakhand High Court Grants Bail To Three Accused In Case Alleging Fake AIIMS Appointment Letters",
-      "summary": "The Uttarakhand High Court granted bail to three accused of forging AIIMS appointment letters and collecting money in Kichha. Justice Alok Mahra observed that the forged letters were recovered and custodial interrogation was unnecessary.",
-      "why": "It details bail jurisprudence and the assessment of custodial interrogation needs in job scam cases.",
+      "headline": "Hope Of Reconciliation Does Constitute 'Sufficient Cause' For Delay In Filing Matrimonial Appeal: Jharkhand High Court",
+      "summary": "The Jharkhand High Court held that the mere hope of restoring a matrimonial relationship does not constitute sufficient cause under Section 5 of the Limitation Act to excuse a long delay in filing an appeal.",
+      "why": "It sets a precedent on limitation periods and reconciliation efforts in matrimonial disputes.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/uttarakhand-high-court/uttarakhand-high-court-grants-bail-fake-aiims-appointment-letters-564562"
+          "url": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-refuses-condone-3043day-delay-564556"
         }
       ]
     },
     {
       "id": "n-2027-01-02-10",
-      "headline": "Right To Be Forgotten: P&H High Court Directs Restricted Access To FIRs Ending In Acquittal, Discharge Or Closure",
-      "summary": "The Punjab and Haryana High Court held that access to past FIR records must be restricted when an individual has no pending cases and previous matters ended in acquittal or closure. The Court linked this to the inherent right to be forgotten.",
-      "why": "It sets a significant precedent on the right to be forgotten and privacy rights regarding past criminal records.",
+      "headline": "Dal Lake Conservation: J&K&L High Court Lists Encroachment, Other Concerns; Govt Seeks Time To Prepare Action Plan",
+      "summary": "The Jammu and Kashmir and Ladakh High Court identified 25 issues for Dal Lake conservation, including encroachments and sewage treatment, while the government prepares an action plan.",
+      "why": "It highlights active judicial intervention in environmental conservation and PIL matters.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-right-to-be-forgotten-directs-restricted-access-to-criminal-records-of-acquittal-discharged-or-whose-cases-were-closed-564573"
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/dal-lake-conservation-jkl-high-court-lists-25-concerns-government-seeks-time-to-prepare-comprehensive-action-plan-564564"
         }
       ]
     },
     {
       "id": "n-2027-01-02-11",
-      "headline": "Rajasthan High Court Cancels Bail Of Nigerian National For Skipping Trial, Notes Two Fresh NDPS Cases Against Him",
-      "summary": "The Rajasthan High Court cancelled the NDPS bail of a Nigerian national who skipped trial and faced two fresh drug cases. Justice Ravi Chirania noted the alarming increase in NDPS cases.",
-      "why": "It illustrates judicial response to bail jump and repeat offences under the NDPS Act.",
+      "headline": "'Last-Seen Evidence Not Put To Accused U/S 313 CrPC Must Be Completely Excluded': Jharkhand High Court Sets Aside Murder Conviction",
+      "summary": "The Jharkhand High Court held that incriminating circumstances like the last-seen theory not put to an accused under Section 313 CrPC must be completely excluded, setting aside a murder conviction.",
+      "why": "It reinforces procedural safeguards during the examination of an accused under Section 313 CrPC.",
       "category": "High Courts",
       "sources": [
         {
           "name": "LiveLaw",
-          "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-cancels-bail-nigerian-national-ndps-case-564575"
+          "url": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-court-sets-aside-murder-conviction-564554"
         }
       ]
     },
     {
       "id": "n-2027-01-02-12",
       "headline": "What we know about US and Israel's latest strikes on Iran",
-      "summary": "The US stated it dropped the 'Mother of All Bombs' on Iran, which is reported to be its most powerful non-nuclear munition. This occurred amid ongoing strikes involving the US and Israel against Iran.",
-      "why": "It reports on major international conflict developments involving US and Israeli military actions.",
+      "summary": "The US and Israel launched fresh strikes on Iran, with the US reporting it dropped the 'Mother of All Bombs', its most powerful non-nuclear munition.",
+      "why": "It concerns major international military developments involving the US and Israel.",
       "category": "World",
       "sources": [
         {
@@ -163,23 +159,23 @@
         },
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/a-look-at-mother-of-all-bombs-that-us-military-says-it-used-against-iran/article71882658.ece"
+          "url": "https://www.thehindu.com/news/international/us-israel-attack-iran-trump-khamenei-january-2-key-updates/article71882829.ece"
         }
       ]
     }
   ],
   "judgment": {
-    "title": "Online Custody Certificate & Right to be Forgotten Guidelines",
-    "court": "Punjab and Haryana High Court",
+    "title": "Lalman Kuswaha case",
+    "court": "Jharkhand High Court",
     "date": "reported 2027-01-02",
-    "facts": "The Punjab and Haryana High Court addressed systemic tracking of prisoners and the public availability of old criminal records. A Division Bench noted the need for digital tracking and privacy safeguards.",
-    "issue": "Whether governments should develop digital custody certificates with automated bail alerts, and whether access to closed or acquitted criminal records should be restricted under the right to be forgotten.",
-    "holding": "The Court directed Punjab, Haryana, and Chandigarh to develop an online, calendar-based digital Custody Certificate linked to court records with automated alerts for bail eligibility, and held that access to FIR records ending in acquittal, discharge, or closure must be restricted under the inherent right to be forgotten.",
-    "why": "It mandates technological reforms in prison management and enforces privacy rights by restricting access to closed criminal records.",
+    "facts": "A married woman working as a labourer on a project under the accused alleged he visited her home, promised to pay pending wages, forcibly raped her, and threatened her, leading to pregnancy.",
+    "issue": "Whether a married woman whose first marriage subsists can claim her consent to a sexual relationship was obtained under a misconception of fact based on a promise of marriage.",
+    "holding": "The Court held that a married woman whose first marriage is subsisting cannot claim consent was obtained under a misconception of fact via a marriage promise, as she cannot legally enter a second marriage without a divorce; it set aside the conviction as the prosecution failed to prove lack of consent beyond reasonable doubt.",
+    "why": "It clarifies criminal consent jurisprudence regarding promises of marriage when the complainant's first marriage is still subsisting.",
     "sources": [
       {
         "name": "LiveLaw",
-        "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-orders-smart-digital-custody-certificate-with-case-summary-pop-ups-hyperlinked-bail-orders-564578"
+        "url": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-consent-married-woman-vitiated-promise-second-marriage-564555"
       }
     ]
   },
